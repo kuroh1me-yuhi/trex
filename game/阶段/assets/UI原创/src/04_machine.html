@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>04 机器面板 · 体检报告</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+.bg { filter: brightness(.42) saturate(.7) blur(1px); }
+.veil { position:absolute; inset:0; background: linear-gradient(90deg, rgba(5,9,14,.5), rgba(5,9,14,.2) 55%, rgba(5,9,14,.55)); }
+.win { position:absolute; background: linear-gradient(180deg, rgba(9,20,28,.97), rgba(5,11,16,.97)); border:1px solid rgba(31,217,240,.45); box-shadow: 0 0 0 1px rgba(5,9,14,.9), 0 24px 60px rgba(0,0,0,.55); }
+.win::before { content:""; position:absolute; left:-1px; top:-1px; width:34px; height:2px; background:var(--edge); }
+.drag { display:grid; grid-template-columns: repeat(3, 4px); gap:3px; margin-right:10px; }
+.drag i { width:4px; height:4px; background: var(--dim); display:block; }
+.wtitle { display:flex; align-items:center; height:44px; padding:0 14px; border-bottom:1px solid rgba(31,217,240,.22); }
+.glitch-cn { font-family: var(--cn); font-size: 26px; color: var(--text); text-shadow: 2px 0 0 rgba(255,61,127,.55), -2px 0 0 rgba(31,217,240,.55); }
+.hazard { background: repeating-linear-gradient(135deg, var(--signal) 0 10px, #05090E 10px 20px); }
+.hero { position:absolute; left:14px; right:14px; top:58px; height:132px; border:1px solid rgba(255,194,66,.45); background: linear-gradient(90deg, rgba(255,194,66,.10), rgba(255,194,66,.02) 60%, transparent); }
+.hero .stripe { position:absolute; left:0; top:0; bottom:0; width:12px; }
+.chk { display:grid; grid-template-columns: 26px 62px 1fr 170px; align-items:center; height:44px; border-bottom:1px dashed rgba(31,217,240,.2); font-size:15px; }
+.chk .g { font-family: var(--mono); font-size:16px; text-align:center; }
+.chk .k { color: var(--dim); font-family: var(--mono); font-size:12px; letter-spacing:.08em; }
+.recipe { display:grid; grid-template-columns: 24px 1fr 80px 120px; align-items:center; height:38px; font-size:15px; padding:0 10px; }
+.recipe.on { background: linear-gradient(90deg, rgba(31,217,240,.22), rgba(31,217,240,.02)); clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+.recipe.on .arr { color: var(--signal); }
+.recipe .t { font-family: var(--mono); font-size: 12px; color: var(--dim); text-align:right; }
+.slot2 { width:92px; height:92px; background: linear-gradient(180deg,#0E1C27,#081119); border:1px solid rgba(31,217,240,.3); position:relative; }
+.slot2 .l { position:absolute; left:0; right:0; bottom:-22px; text-align:center; font: 12px var(--cn); color: var(--text); white-space:nowrap; }
+.slot2 .n { position:absolute; left:0; right:0; bottom:-40px; text-align:center; font: 12px var(--mono); color: var(--dim); }
+.slot2.miss { background: repeating-linear-gradient(135deg, rgba(255,194,66,.18) 0 2px, transparent 2px 9px); border:1px dashed var(--signal); }
+.slot2.miss::after { content:"✕"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font: 30px var(--mono); color: var(--signal); }
+.log div { font-family: var(--mono); font-size: 13px; padding: 7px 0; border-bottom:1px dashed rgba(31,217,240,.16); display:flex; justify-content:space-between; }
+.seg2 { display:grid; grid-template-columns: repeat(14,1fr); gap:3px; }
+.seg2 i { height:12px; transform: skewX(-18deg); background: rgba(31,217,240,.16); }
+.seg2 i.on { background: var(--power); }
+</style></head>
+<body>
+<div class="screen scan">
+  <div class="bg" style="background-image:url('file:///E:/gameset/game/阶段/assets/S10.1/S10.1_lighting_clean.png')"></div>
+  <div class="veil"></div>
+
+  <!-- 主窗口：组装机（需要电） -->
+  <div class="win" style="left:96px;top:96px;width:800px;height:880px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="glitch-cn">组装机</span>
+      <span class="micro mono c-dim" style="margin-left:12px">ASSEMBLER // 3×3 · #14 · 体检报告</span>
+      <span class="key" style="margin-left:auto">G</span>
+    </div>
+
+    <!-- 状态英雄区：异常时用警示条纹 -->
+    <div class="hero">
+      <div class="stripe hazard"></div>
+      <div class="abs" style="left:34px;top:18px">
+        <div class="micro mono c-dim">STATUS // 当前状态</div>
+        <div class="row" style="gap:12px;margin-top:6px"><span class="st lack" style="font-size:16px">缺少原料</span></div>
+        <div class="small" style="margin-top:12px;width:440px;line-height:1.5">原料不足 · 按 <span class="key lit">E</span> 把快捷栏物品送进机器，或接机械臂</div>
+      </div>
+      <div class="abs" style="right:22px;top:14px;text-align:right">
+        <div class="micro mono c-dim">PROGRESS</div>
+        <div class="h-xl c-sig" style="font-size:64px;line-height:1;margin-top:2px">0<span style="font-size:22px">%</span></div>
+        <div class="micro mono c-faint" style="margin-top:4px">配方 铁齿轮 · 2.0 s</div>
+      </div>
+    </div>
+
+    <!-- 体检清单 -->
+    <div class="abs" style="left:14px;right:14px;top:206px">
+      <div class="micro mono c-dim" style="margin-bottom:6px">DIAGNOSTIC // 体检</div>
+      <div class="chk"><span class="g c-alert">✕</span><span class="k">INPUT</span><span>铁板　<span class="mono c-dim">0 / 2</span></span><span class="seg2" style="grid-template-columns:repeat(4,1fr);gap:4px"><i></i><i></i><i></i><i></i></span></div>
+      <div class="chk"><span class="g c-alert">✕</span><span class="k">INPUT</span><span>铜线缆　<span class="mono c-dim">0 / 1</span></span><span class="seg2" style="grid-template-columns:repeat(4,1fr);gap:4px"><i></i><i></i><i></i><i></i></span></div>
+      <div class="chk"><span class="g c-ok">✓</span><span class="k">POWER</span><span>供电　<span class="mono c-sig">100%</span> <span class="mono c-dim">· 需求 150 kW</span></span>
+        <div class="seg2"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+      <div class="chk"><span class="g c-ok">✓</span><span class="k">OUTPUT</span><span>输出　空闲 <span class="mono c-dim">· 0 / 100</span></span><span></span></div>
+    </div>
+
+    <!-- 配方 -->
+    <div class="abs" style="left:14px;right:14px;top:430px">
+      <div class="micro mono c-dim" style="margin-bottom:6px">RECIPE // 配方　<span class="c-faint">[F] 切换</span></div>
+      <div class="recipe"><span class="arr c-faint">·</span><span>铜板轧制</span><span class="t">3.0 s</span><span class="t">铜矿 ×2</span></div>
+      <div class="recipe"><span class="arr c-faint">·</span><span>铁板轧制</span><span class="t">3.0 s</span><span class="t">铁矿 ×2</span></div>
+      <div class="recipe on"><span class="arr">▶</span><span style="color:var(--signal)">铁齿轮</span><span class="t">2.0 s</span><span class="t">铁板 ×2</span></div>
+      <div class="recipe"><span class="arr c-faint">·</span><span>铜线缆</span><span class="t">2.0 s</span><span class="t">铜板 ×1</span></div>
+      <div class="recipe"><span class="arr c-faint">·</span><span>采矿机</span><span class="t">8.0 s</span><span class="t">铁齿轮 ×3</span></div>
+    </div>
+
+    <!-- 连接示意：输入 → 机器 → 输出（缺料处断开） -->
+    <svg class="abs" style="left:14px;top:664px" width="772" height="150" viewBox="0 0 772 150">
+      <defs>
+        <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#05090E"/><rect width="3" height="8" fill="#FFC242" fill-opacity=".6"/></pattern>
+      </defs>
+      <!-- 输入 1、2 -->
+      <rect x="20" y="16" width="120" height="50" fill="#0E1C27" stroke="#FFC242" stroke-dasharray="4 4"/>
+      <text x="80" y="46" text-anchor="middle" fill="#FFC242" font-family="NotoSansSC-Regular, Noto Sans SC" font-size="15">铁板 0/2</text>
+      <rect x="20" y="84" width="120" height="50" fill="#0E1C27" stroke="#FFC242" stroke-dasharray="4 4"/>
+      <text x="80" y="114" text-anchor="middle" fill="#FFC242" font-family="NotoSansSC-Regular, Noto Sans SC" font-size="15">铜线缆 0/1</text>
+      <!-- 断开的传送带 -->
+      <path d="M140 41 L250 41" stroke="#FFC242" stroke-dasharray="6 6" stroke-width="2"/>
+      <path d="M140 109 L250 109" stroke="#FFC242" stroke-dasharray="6 6" stroke-width="2"/>
+      <path d="M190 30 L210 52 M210 30 L190 52" stroke="#FF3D7F" stroke-width="3"/>
+      <!-- 机器 -->
+      <rect x="250" y="26" width="200" height="98" fill="url(#hatch)" stroke="#1FD9F0" stroke-opacity=".7"/>
+      <rect x="262" y="38" width="176" height="74" fill="#0A151D" stroke="#1FD9F0" stroke-opacity=".4"/>
+      <text x="350" y="72" text-anchor="middle" fill="#E8F6FA" font-family="NotoSansSC-Regular, Noto Sans SC" font-size="20" font-weight="700">组装机</text>
+      <text x="350" y="94" text-anchor="middle" fill="#93AAB6" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">3×3 · IDLE</text>
+      <!-- 输出 -->
+      <path d="M450 75 L560 75" stroke="#1FD9F0" stroke-opacity=".5" stroke-width="2"/>
+      <path d="M552 67 L566 75 L552 83" fill="none" stroke="#1FD9F0" stroke-opacity=".7" stroke-width="2"/>
+      <rect x="570" y="46" width="110" height="58" fill="#0E1C27" stroke="#5CFFA8" stroke-opacity=".6"/>
+      <text x="625" y="80" text-anchor="middle" fill="#5CFFA8" font-family="NotoSansSC-Regular, Noto Sans SC" font-size="15">铁齿轮 0</text>
+      <text x="20" y="146" fill="#5C7180" font-family="Consolas, monospace" font-size="11">▲ 断点：传送带未接入 · 缺料时以斜纹标出，不靠颜色单独表达</text>
+    </svg>
+
+    <div class="abs row" style="left:14px;right:14px;bottom:14px;justify-content:space-between">
+      <span class="small row" style="gap:10px"><span class="key lit">E</span>送入原料 <span class="key">F</span>配方 <span class="key">Shift</span>全部取出</span>
+      <span class="micro mono c-faint">拖动标题栏 · 窗口位置自动记住</span>
+    </div>
+  </div>
+
+  <!-- 副窗口：熔炉（燃料机，不用电 → 无电力行，清单 #5） -->
+  <div class="win" style="left:920px;top:96px;width:520px;height:340px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="h-m">熔炉</span>
+      <span class="micro mono c-dim" style="margin-left:10px">FURNACE // 2×2 · #07</span>
+    </div>
+    <div class="abs" style="left:22px;top:60px;right:22px">
+      <div class="row" style="gap:12px"><span class="st run">运行中</span><span class="mono c-ok" style="font-size:18px">92%</span></div>
+      <div class="chk" style="grid-template-columns:26px 62px 1fr 120px;height:50px;margin-top:10px"><span class="g c-ok">✓</span><span class="k">FUEL</span><span>燃料　煤 × 14　<span class="mono c-dim">约 18 s</span></span><div class="seg2" style="grid-template-columns:repeat(8,1fr)"><i class="on" style="background:var(--logi)"></i><i class="on" style="background:var(--logi)"></i><i class="on" style="background:var(--logi)"></i><i class="on" style="background:var(--logi)"></i><i class="on" style="background:var(--logi)"></i><i class="on" style="background:var(--logi)"></i><i></i><i></i></div></div>
+      <div class="chk" style="grid-template-columns:26px 62px 1fr 120px;height:50px"><span class="g c-ok">✓</span><span class="k">OUTPUT</span><span>输出　铁板 × 3　<span class="mono c-dim">/ 100</span></span><span></span></div>
+      <div class="chk" style="grid-template-columns:26px 62px 1fr 120px;height:50px;border-bottom:none"><span class="g c-ok">✓</span><span class="k">HEAT</span><span>炉温　<span class="mono c-dim">正常</span></span><span></span></div>
+      <div class="small" style="margin-top:14px;color:var(--faint)">※ 燃料机不耗电：此面板不显示电力行（清单 #5）</div>
+    </div>
+  </div>
+
+  <!-- 副窗口：事件时间线 -->
+  <div class="win" style="left:920px;top:456px;width:520px;height:520px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="h-m">事件</span>
+      <span class="micro mono c-dim" style="margin-left:10px">LOG // 最近 6 条</span>
+    </div>
+    <div class="abs log" style="left:20px;right:20px;top:58px">
+      <div><span><span class="c-alert">✕</span>　组装机 #14　原料不足</span><span class="c-faint">tick 0182</span></div>
+      <div><span><span class="c-ok">✓</span>　熔炉 #07　燃料补充 +10</span><span class="c-faint">tick 0176</span></div>
+      <div><span><span class="c-sig">▲</span>　电网　供电 100%</span><span class="c-faint">tick 0170</span></div>
+      <div><span><span class="c-ok">✓</span>　组装机 #14　配方切换 → 铁齿轮</span><span class="c-faint">tick 0166</span></div>
+      <div><span><span class="c-alert">✕</span>　组装机 #14　输出卡住 · 已清空</span><span class="c-faint">tick 0151</span></div>
+      <div style="border:none"><span><span class="c-dim">·</span>　熔炉 #07　放置完成</span><span class="c-faint">tick 0140</span></div>
+    </div>
+    <div class="abs" style="left:20px;right:20px;bottom:18px">
+      <div class="micro mono c-dim" style="margin-bottom:8px">快捷操作</div>
+      <div class="row" style="gap:12px;flex-wrap:wrap">
+        <span class="tag" style="--c:var(--edge)">一键补料</span>
+        <span class="tag" style="--c:var(--signal)">清空输出</span>
+        <span class="tag" style="--c:var(--dim)">停机</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="abs micro mono c-faint" style="left:96px;top:990px">面板风格：标题栏可拖动 · 异常用斜纹 + 图标 + 文字三重表达 · 数字用等宽字</div>
+</div>
+</body></html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>03 背包 / 物品栏</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+.bg { filter: brightness(.42) saturate(.7) blur(1px); }
+.veil { position:absolute; inset:0; background: linear-gradient(90deg, rgba(5,9,14,.55), rgba(5,9,14,.25) 50%, rgba(5,9,14,.6)); }
+.win { position:absolute; background: linear-gradient(180deg, rgba(9,20,28,.97), rgba(5,11,16,.97)); border:1px solid rgba(31,217,240,.45); box-shadow: 0 0 0 1px rgba(5,9,14,.9), 0 24px 60px rgba(0,0,0,.55); }
+.win::before { content:""; position:absolute; left:-1px; top:-1px; width:34px; height:2px; background:var(--edge); }
+.win::after  { content:""; position:absolute; right:-1px; bottom:-1px; width:60px; height:60px; background: repeating-linear-gradient(135deg, rgba(255,61,127,.0) 0 6px, rgba(255,61,127,.9) 6px 8px); clip-path: polygon(100% 0, 100% 100%, 0 100%); opacity:.0; }
+.win.alert::after { opacity:1; }
+.drag { display:grid; grid-template-columns: repeat(3, 4px); gap:3px; margin-right:10px; }
+.drag i { width:4px; height:4px; background: var(--dim); display:block; }
+.wtitle { display:flex; align-items:center; height:44px; padding:0 14px; border-bottom:1px solid rgba(31,217,240,.22); }
+.ghost { position:absolute; font-family: var(--disp); font-size: 220px; line-height:1; color: transparent; -webkit-text-stroke: 1px rgba(31,217,240,.12); letter-spacing:.02em; pointer-events:none; }
+.glitch-cn { font-family: var(--cn); font-size: 26px; color: var(--text); text-shadow: 2px 0 0 rgba(255,61,127,.55), -2px 0 0 rgba(31,217,240,.55); }
+.tabs { display:flex; gap:6px; }
+.tab { font-family: var(--cn); font-size: 14px; padding: 6px 16px; color: var(--dim); border:1px solid rgba(147,170,182,.35); clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.tab.on { background: var(--edge); color: #05090E; border-color: var(--edge); }
+.grid { position:absolute; display:grid; grid-template-columns: repeat(8, 104px); grid-auto-rows: 96px; gap: 8px; }
+.slot { position:relative; background: linear-gradient(180deg, #0E1C27, #081119); border:1px solid rgba(31,217,240,.2); overflow:hidden; }
+.slot .stripe { position:absolute; left:0; top:0; bottom:0; width:4px; background: var(--c); }
+.ic { position:absolute; }
+.slot .ic { left:50%; top:10px; transform: translateX(-50%); }
+/* 遮住原截图里右下角的数量文字与格子角标 */
+.ic::after { content:""; position:absolute; right:0; bottom:0; width:46%; height:30%; background:#0B1721; }
+.slot .ct { position:absolute; right:0; bottom:0; background:#0E1C27; padding: 1px 6px 2px 8px; font: 13px var(--mono); color: var(--text); }
+.slot .no { position:absolute; left:8px; top:4px; font: 10px var(--mono); color: var(--faint); }
+.slot.empty { background: none; border:1px dashed rgba(92,113,128,.35); }
+.slot.locked { background: repeating-linear-gradient(135deg, rgba(92,113,128,.20) 0 2px, transparent 2px 9px); border-color: rgba(92,113,128,.4); }
+.slot.locked .lk { position:absolute; left:0; right:0; top:34px; text-align:center; font: 12px var(--cn); color: var(--dim); }
+.slot.sel { border:1.5px solid var(--signal); box-shadow: 0 0 18px rgba(255,194,66,.35), inset 0 0 22px rgba(255,194,66,.08); }
+.slot.sel::after { content:""; position:absolute; right:0; top:0; width:14px; height:14px; background: var(--signal); clip-path: polygon(0 0, 100% 0, 100% 100%); }
+.slot .nm { position:absolute; left:0; right:0; top:74px; text-align:center; font: 12px var(--cn); color: var(--text); white-space:nowrap; }
+.hot { position:absolute; display:flex; gap:8px; }
+.hot .h { position:relative; width:92px; height:92px; background: linear-gradient(180deg,#0E1C27,#081119); border:1px solid rgba(31,217,240,.3); }
+.hot .h .ic { position:absolute; left:50%; top:12px; transform:translateX(-50%); }
+.hot .h .ct { position:absolute; right:4px; bottom:4px; font: 12px var(--mono); color: var(--text); }
+.hot .h.sel { border-color: var(--signal); box-shadow: 0 0 14px rgba(255,194,66,.3); }
+.recent div { font-family: var(--mono); font-size: 13px; }
+.stat-row { display:flex; justify-content:space-between; align-items:center; padding: 6px 0; border-bottom: 1px dashed rgba(31,217,240,.18); font-size: 14px; }
+.cap { display:grid; grid-template-columns: repeat(40, 1fr); gap: 2px; }
+.cap i { height: 10px; background: rgba(31,217,240,.14); }
+.cap i.on { background: var(--edge); }
+.cap i.warn { background: var(--alert); }
+</style></head>
+<body>
+<div class="screen scan">
+  <div class="bg" style="background-image:url('file:///E:/gameset/game/阶段/assets/S10.1/S10.1_lighting_clean.png')"></div>
+  <div class="veil"></div>
+  <div class="ghost" style="left:86px;top:40px">BAG</div>
+
+  <!-- 主窗口：物品栏 -->
+  <div class="win" style="left:96px;top:96px;width:1000px;height:724px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="glitch-cn">物品栏</span>
+      <span class="micro mono c-dim" style="margin-left:12px">INVENTORY // 背包 24 / 40 槽</span>
+      <span class="micro mono c-faint" style="margin-left:auto;margin-right:12px">拖动标题栏可移动</span>
+      <span class="key">Tab</span>
+    </div>
+    <div class="abs" style="left:14px;top:56px;right:14px;display:flex;justify-content:space-between;align-items:center">
+      <div class="tabs"><span class="tab on">全部</span><span class="tab">材料</span><span class="tab">建筑</span><span class="tab">工具</span><span class="tab">科技</span></div>
+      <div class="row" style="gap:10px"><span class="small c-dim">⌕ 搜索</span><span class="key">/</span><span class="tab" style="color:var(--signal);border-color:rgba(255,194,66,.6)">排序 类型↓</span></div>
+    </div>
+    <div class="abs micro mono c-dim" style="left:14px;top:100px">快捷栏 10 · 背包 40 格 · 存档上限 18 叠 · <span class="c-sig">超出 16 叠不保存</span></div>
+    <div id="grid" class="grid" style="left:56px;top:124px"></div>
+    <div class="abs" style="left:14px;right:14px;bottom:56px">
+      <div class="cap" id="cap"></div>
+    </div>
+    <div class="abs row" style="left:14px;right:14px;bottom:14px;justify-content:space-between">
+      <span class="small row" style="gap:12px"><span class="key">左键</span>拿起 / 放下 <span class="key">右键</span>拆半 <span class="key">Shift</span>快速移动</span>
+      <span class="micro mono c-faint">※ 物品名称为概念占位，以 FactoryItems 数据为准</span>
+    </div>
+  </div>
+
+  <!-- 详情窗口 -->
+  <div class="win" style="left:1140px;top:96px;width:684px;height:486px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="h-m">详情</span><span class="micro mono c-dim" style="margin-left:10px">ITEM // 0x0A · 钛锭</span>
+    </div>
+    <div class="abs" style="left:24px;top:60px;width:200px;height:200px;border:1px solid rgba(255,194,66,.45);background:#0B1721;overflow:hidden">
+      <div id="big" class="ic"></div>
+      <div class="abs" style="inset:0;background:linear-gradient(135deg, rgba(255,194,66,.14), transparent 60%)"></div>
+    </div>
+    <div class="abs" style="left:250px;top:62px;right:24px">
+      <div class="h-xl" style="font-size:44px;line-height:1">钛锭</div>
+      <div class="mono small c-dim" style="margin-top:4px;letter-spacing:.14em">TITANIUM INGOT</div>
+      <div class="row" style="gap:8px;margin-top:12px">
+        <span class="tag" style="--c:var(--mat)">材料</span>
+        <span class="tag" style="--c:var(--violet)">稀有 II</span>
+        <span class="tag" style="--c:var(--ok)">可堆叠</span>
+      </div>
+      <div class="mono small" style="margin-top:14px">堆叠 <span class="c-sig">50</span> / 100　·　重量 4.5</div>
+    </div>
+    <div class="abs" style="left:24px;right:24px;top:286px">
+      <div class="stat-row"><span class="c-dim">用于</span><span>研究「极速传送带」× 2</span></div>
+      <div class="stat-row"><span class="c-dim">配方输入</span><span>合金板 ← 钛锭 1 + 铁板 2</span></div>
+      <div class="stat-row"><span class="c-dim">来源</span><span>钛矿 → 熔炼 （占位）</span></div>
+    </div>
+    <div class="abs row" style="left:24px;right:24px;bottom:18px;gap:14px;justify-content:space-between">
+      <span class="small row" style="gap:6px"><span class="key lit">E</span>放入机器</span>
+      <span class="small row" style="gap:6px"><span class="key">R</span>丢弃</span>
+      <span class="small row" style="gap:6px"><span class="key">F</span>收藏</span>
+      <span class="small row" style="gap:6px"><span class="key">Q</span>拆半</span>
+    </div>
+  </div>
+
+  <!-- 最近获得 + 负载 -->
+  <div class="win alert" style="left:1140px;top:602px;width:684px;height:218px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="h-m">最近变动</span><span class="micro mono c-dim" style="margin-left:10px">RECENT // LOG</span>
+    </div>
+    <div class="abs recent" style="left:20px;right:20px;top:56px">
+      <div class="row" style="justify-content:space-between"><span><span class="c-ok">+ 12</span>　钛锭　<span class="c-dim">采矿机 #2</span></span><span class="c-faint">tick 0179</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:6px"><span><span class="c-ok">+ 4</span>　铁板　<span class="c-dim">熔炉 #1</span></span><span class="c-faint">tick 0175</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:6px"><span><span class="c-alert">− 2</span>　铜线缆　<span class="c-dim">组装机 · 缺料</span></span><span class="c-faint">tick 0171</span></div>
+    </div>
+    <div class="abs" style="left:20px;right:20px;bottom:16px">
+      <div class="row" style="justify-content:space-between"><span class="micro mono c-dim">负载 24 / 40 槽</span><span class="micro mono c-sig">60%</span></div>
+      <div class="cap" style="grid-template-columns: repeat(40,1fr);margin-top:6px" id="cap2"></div>
+    </div>
+  </div>
+
+  <!-- 快捷栏 -->
+  <div class="hot" style="left:96px;top:884px" id="hot"></div>
+  <div class="abs micro mono c-dim" style="left:96px;top:982px">1–0 选择 · 滚轮切换 · 双击装备</div>
+</div>
+
+<script>
+const S25 = "url('file:///E:/gameset/game/阶段/assets/S25/S25_inventory.png')";
+const TYPE = { mat:'var(--mat)', bld:'var(--signal)', tech:'var(--violet)', tool:'var(--ok)' };
+// 24 件物品（名称为概念占位），顺序对应 S25 的 8×3 格
+const items = [
+ {n:'燃煤块',c:50,t:'mat'},{n:'碎石',c:50,t:'mat'},{n:'紫晶砂',c:50,t:'mat'},{n:'铁矿',c:50,t:'mat'},
+ {n:'铜矿',c:50,t:'mat'},{n:'铁板',c:60,t:'mat'},{n:'钢板',c:100,t:'mat'},{n:'石砖',c:74,t:'bld'},
+ {n:'箱体组件',c:100,t:'bld'},{n:'硅晶',c:25,t:'mat'},{n:'钛锭',c:50,t:'mat',sel:true},{n:'电路板',c:45,t:'tech'},
+ {n:'合金板',c:100,t:'mat'},{n:'铜板',c:88,t:'mat'},{n:'铁齿轮',c:64,t:'tech'},{n:'铜线缆',c:96,t:'tech'},
+ {n:'电路模块',c:18,t:'tech'},{n:'电动机',c:12,t:'tech'},{n:'芯片',c:42,t:'tech'},{n:'燃料块',c:30,t:'mat'},
+ {n:'氦气罐',c:40,t:'mat'},{n:'净水',c:100,t:'mat'},{n:'冷凝剂',c:60,t:'mat'},{n:'研究包',c:40,t:'tech'}
+];
+// 从 S25 裁切：中心 (714+68*col, 381+68*row)，裁 40×36，避开右下角数量文字
+function icon(idx, s) {
+  const col = idx % 8, row = Math.floor(idx / 8);
+  const cx = 714 + 68 * col, cy = 381 + 68 * row;
+  const x0 = cx - 20, y0 = cy - 22;
+  return `background-image:${S25};background-repeat:no-repeat;background-size:${1920*s}px ${1080*s}px;background-position:${-x0*s}px ${-y0*s}px;width:${40*s}px;height:${36*s}px;`;
+}
+const grid = document.getElementById('grid');
+for (let i = 0; i < 40; i++) {
+  const d = document.createElement('div');
+  if (i < items.length) {
+    const it = items[i];
+    d.className = 'slot' + (it.sel ? ' sel' : '');
+    d.style.setProperty('--c', TYPE[it.t]);
+    d.innerHTML = `<span class="stripe"></span><span class="no">${String(i+1).padStart(2,'0')}</span><div class="ic" style="${icon(i, 1.55)}"></div><span class="ct">${it.c}</span><span class="nm">${it.n}</span>`;
+  } else if (i >= 38) {
+    d.className = 'slot locked';
+    d.innerHTML = `<span class="no">${String(i+1).padStart(2,'0')}</span><span class="lk">锁定<br><span class="micro mono">仓储扩展 解锁</span></span>`;
+  } else {
+    d.className = 'slot empty';
+    d.innerHTML = `<span class="no">${String(i+1).padStart(2,'0')}</span>`;
+  }
+  grid.appendChild(d);
+}
+// 容量条：40 段，前 24 段为已用
+const cap = document.getElementById('cap');
+const cap2 = document.getElementById('cap2');
+for (let i = 0; i < 40; i++) { const a = document.createElement('i'); if (i < 24) a.className = 'on'; cap.appendChild(a); }
+for (let i = 0; i < 40; i++) { const b = document.createElement('i'); if (i < 24) b.className = 'on'; cap2.appendChild(b); }
+// 详情大图：钛锭
+document.getElementById('big').style.cssText = icon(10, 4.6) + 'position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);';
+// 快捷栏
+const hot = document.getElementById('hot');
+const hotIdx = [23, 17, 16, 19, 1, 3, 5, 8, 14, 15];
+const hotCnt = [40, 12, 18, 30, 50, 50, 60, 100, 64, 96];
+hotIdx.forEach((idx, k) => {
+  const d = document.createElement('div');
+  d.className = 'h' + (k === 0 ? ' sel' : '');
+  d.innerHTML = `<span class="key k" style="position:absolute;left:6px;top:6px;padding:0 6px;font-size:12px">${(k+1)%10}</span><div class="ic" style="${icon(idx, 1.6)}"></div><span class="ct">${hotCnt[k]}</span>`;
+  hot.appendChild(d);
+});
+</script>
+</body></html>

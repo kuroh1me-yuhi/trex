@@ -1,0 +1,5 @@
+﻿[2026.11.16-17.37.13:116][  0]LogWorldConsole: Display: [S12] shot demo: origin=(0,0) splitter=(7,1) merger=(17,2) tick=360 checksum=48fd13ba1400d313
+[2026.11.16-17.37.14:342][164]LogWorldConsole: Display: [S12] shot requested: E:/gameset/Saved/Screenshots/S12/S12_line.png (ui=1)
+[2026.11.16-17.37.15:857][295]LogWorldConsole: Display: [S12] shot requested: E:/gameset/Saved/Screenshots/S12/S12_flow.png (ui=0)
+[2026.11.16-17.37.16:458][349]LogWorldConsole: Display: [S12] shot files: line=E:/gameset/Saved/Screenshots/S12/S12_line.png flow=E:/gameset/Saved/Screenshots/S12/S12_flow.png
+[2026.11.16-17.37.17:254][462]LogWorldConsole: Display: [S12] shot: auto quit

@@ -1,0 +1,20 @@
+﻿L_Perf map already exists: E:\gameset\Content\Maps\L_Perf.umap (use -Force to regenerate)
+S6 perf run: /Game/Maps/L_Perf  1920x1080  offscreen
+  machines=1000 belts=2000 items/belt=2 warmup=300 measure=900
+  log: E:\gameset\build\perf\20261116-133046-S10_3_assets\run.log
+
+=== S6 P0 perf gate ===
+scenario           L_Perf_1000m_2000b
+machines / belts   1000 / 2000   items 4000   supply 100%  rejected 0
+resolution         1920x1080 (offscreen)
+measured frames    900 in 3.98 s (warmup 300)
+fps                225.91 avg | frame 4.43 ms | p50 4.44 | p95 4.86 | p99 5.46 | max 10.71 ms
+stat unit          Frame 4.41 / Game 2.05 / Draw 4.41 / RHI 0.83 / GPU 3.79 ms
+sim                0.2694 ms/step (36 steps), 0.0108 ms/frame
+view sync          32.32 ms last / 32.32 ms peak | rebuilds 1 | skips 49
+checksum           e5aaeceb00fdfa25
+gate               fps >= 60: PASS | sim <= 3 ms: PASS
+artifacts          E:\gameset\build\perf\20261116-133046-S10_3_assets
+profilegpu         E:\gameset\build\perf\20261116-133046-S10_3_assets\profilegpu.txt (306 lines)
+
+RESULT: PASS

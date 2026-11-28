@@ -1,0 +1,9 @@
+﻿LogWorldHud: Display: [S11] build palette built (22 chips)
+LogWorldTechTree: Display: [S11] tech tree built: 50 nodes (tech table 50)
+LogWorldUI: Display: [S11] world.s11shots: prefix=S11 autoQuit=1 dir=E:/gameset/Saved/Screenshots/S11
+LogWorldUI: Display: [S11] shot buildbar: build="BUILD [15/22] ASSEMBLER II  ROT 0  COST steel_plate x6, electric_motor x2, advanced_circuit x2  |  V camera  R rotate  Q demolish  E feed  F recipe  T research  F5 save  F9 load  TAB inventory" ghost="PRESS V FOR BUILD CAMERA" palette="palette=22 unlocked=14 locked=8 selected=15:15 组装机 II"
+LogCore: Display: Tracing Screenshot "S11_buildbar" taken with size: 1920 x 1080
+LogWorldUI: Display: [S11] shot techtree: header=nodes=50 unlocked=10 available=12 researching=1 locked=27 action="已开始研究「机械臂改良」（25 点）"
+LogCore: Display: Tracing Screenshot "S11_techtree" taken with size: 1920 x 1080
+LogWorldUI: Display: [S11] shot: files buildbar=E:/gameset/Saved/Screenshots/S11/S11_buildbar.png techtree=E:/gameset/Saved/Screenshots/S11/S11_techtree.png
+LogWorldUI: Display: [S11] shot: auto quit

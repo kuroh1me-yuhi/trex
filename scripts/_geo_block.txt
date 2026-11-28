@@ -1,0 +1,87 @@
+    # ---------------- base plinth (octagonal, 2 steps + glow band) ----------------
+    b = lathe_bm([(0.000, 0.0), (0.000, 0.900), (0.090, 0.900), (0.090, 0.0)], N8, a0=A8)
+    emit_obj("GEO-Base_Lower", chamfer_bm(b, 0.011), M_WS, COL, smooth=False)
+    emit_obj("GEO-Base_Glow",
+             lathe_bm([(0.090, 0.0), (0.090, 0.872), (0.125, 0.872), (0.125, 0.0)],
+                      N8, a0=A8), M_GS, COL, smooth=False)
+    b = lathe_bm([(0.125, 0.0), (0.125, 0.845), (0.215, 0.845), (0.215, 0.0)], N8, a0=A8)
+    emit_obj("GEO-Base_Mid", chamfer_bm(b, 0.009), M_W, COL, smooth=False)
+    b = lathe_bm([(0.215, 0.0), (0.215, 0.800), (0.248, 0.800), (0.248, 0.0)], N8, a0=A8)
+    emit_obj("GEO-Base_Pad", chamfer_bm(b, 0.006), M_WD, COL, smooth=False)
+
+    # ---------------- main column : single octagonal housing ----------------
+    emit_obj("GEO-Housing",
+             lathe_bm([(0.240, 0.0), (0.240, 0.755), (1.950, 0.755), (1.950, 0.0)],
+                      N8, a0=A8), M_W, COL, smooth=False)
+
+    # corner posts framing every facet
+    for k in range(8):
+        a = 22.5 + 45.0 * k
+        emit_obj("GEO-Corner_Post_%02d" % k,
+                 box_bm(0.058, 0.058, 1.560, bevel=0.006), M_WS, COL,
+                 matrix=M_front(a, 0.748, 1.070), smooth=False)
+
+    # glowing sight slits (front facet carries the hatch)
+    for k in range(8):
+        a = 45.0 * k
+        if abs(a - 270.0) < 1.0:
+            continue
+        emit_obj("GEO-Sight_Slit_%02d" % k,
+                 box_bm(0.052, 0.060, 0.660, bevel=0.007), M_G, COL,
+                 matrix=M_front(a, 0.712, 0.870), smooth=False)
+
+    # ---------------- bolted mid flange ----------------
+    b = lathe_bm([(1.258, 0.0), (1.258, 0.800), (1.310, 0.800),
+                  (1.332, 0.762), (1.332, 0.0)], N8, a0=A8)
+    emit_obj("GEO-Mid_Flange", chamfer_bm(b, 0.006), M_WS, COL, smooth=False)
+    for k in range(8):
+        a = 45.0 * k
+        emit_obj("GEO-Flange_Bolt_%02d" % k,
+                 box_bm(0.052, 0.046, 0.030, bevel=0.004), M_Y, COL,
+                 matrix=M_front(a, 0.782, 1.288), smooth=False)
+
+    # ---------------- head cap ----------------
+    emit_obj("GEO-Head_Cap",
+             lathe_bm([(1.950, 0.0), (1.950, 0.600), (2.420, 0.600),
+                       (2.482, 0.545), (2.560, 0.470), (2.560, 0.0)], N8, a0=A8),
+             M_W, COL, smooth=False)
+    emit_obj("GEO-Shoulder_Glow",
+             lathe_bm(washer(0.602, 0.752, 1.950, 1.972), N8, closed=True, a0=A8),
+             M_GS, COL, smooth=False)
+    emit_obj("GEO-Head_Band",
+             lathe_bm(washer(0.603, 0.616, 2.300, 2.362), N8, closed=True, a0=A8),
+             M_Y, COL, smooth=False)
+
+    # ---------------- crown ----------------
+    emit_obj("GEO-Crown_Glow",
+             lathe_bm(washer(0.338, 0.378, 2.556, 2.568), N8, closed=True, a0=A8),
+             M_GS, COL, smooth=False)
+
+    for k in range(6):
+        a = 60.0 * k
+        m = M_xy(0.300 * cos(radians(a)), 0.300 * sin(radians(a)))
+        emit_obj("GEO-Rod_Housing_%02d" % k,
+                 lathe_bm(cyl(0.078, 2.560, 2.880, 0.014), 32), M_W, COL, matrix=m)
+        emit_obj("GEO-Rod_Cap_%02d" % k,
+                 lathe_bm([(2.875, 0.0), (2.875, 0.040), (2.898, 0.052),
+                           (3.076, 0.052), (3.100, 0.040), (3.100, 0.0)], 32),
+                 M_G, COL, matrix=m)
+
+    emit_obj("GEO-Hub_Housing", lathe_bm(cyl(0.125, 2.560, 3.020, 0.018), 32), M_WS, COL)
+    emit_obj("GEO-Hub_Glow",
+             lathe_bm(washer(0.127, 0.142, 2.720, 2.790), 32, closed=True), M_G, COL)
+    emit_obj("GEO-Hub_Tip",
+             lathe_bm([(3.016, 0.0), (3.016, 0.076), (3.052, 0.062),
+                       (3.100, 0.038), (3.100, 0.0)], 32), M_G, COL)
+
+    # ---------------- front access hatch (-Y facet of the housing) ----------------
+    emit_obj("GEO-Hatch_Frame",
+             box_bm(0.372, 0.070, 0.560, bevel=0.008), M_Y, COL,
+             matrix=M_xy(0.0, -0.733, 0.870), smooth=False)
+    emit_obj("GEO-Hatch_Plate",
+             box_bm(0.300, 0.086, 0.480, bevel=0.009), M_WS, COL,
+             matrix=M_xy(0.0, -0.746, 0.870), smooth=False)
+    emit_obj("GEO-Hatch_Handle",
+             box_bm(0.078, 0.030, 0.026, bevel=0.005), M_Y, COL,
+             matrix=M_xy(0.0, -0.800, 1.056), smooth=False)
+

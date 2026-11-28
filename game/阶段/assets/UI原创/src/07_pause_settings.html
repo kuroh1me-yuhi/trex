@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>07 暂停 / 设置</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+.bg { filter: blur(5px) brightness(.4) saturate(.6); transform: scale(1.02); }
+.veil { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 40%, rgba(5,9,14,.25), rgba(5,9,14,.78)); }
+.win { position:absolute; background: linear-gradient(180deg, rgba(9,20,28,.97), rgba(5,11,16,.97)); border:1px solid rgba(31,217,240,.45); box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+.win::before { content:""; position:absolute; left:-1px; top:-1px; width:34px; height:2px; background:var(--edge); }
+.drag { display:grid; grid-template-columns: repeat(3, 4px); gap:3px; margin-right:10px; }
+.drag i { width:4px; height:4px; background: var(--dim); display:block; }
+.wtitle { display:flex; align-items:center; height:44px; padding:0 14px; border-bottom:1px solid rgba(31,217,240,.22); }
+.glitch-cn { font-family: var(--cn); font-size: 26px; color: var(--text); text-shadow: 2px 0 0 rgba(255,61,127,.55), -2px 0 0 rgba(31,217,240,.55); }
+.hazard { background: repeating-linear-gradient(135deg, var(--signal) 0 10px, #05090E 10px 20px); }
+.pbtn { height: 52px; display:flex; align-items:center; padding:0 18px; margin-top: 8px; font-family: var(--cn); font-size: 20px; color: var(--text); border:1px solid rgba(31,217,240,.25); background: rgba(9,20,28,.8); clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); }
+.pbtn .k { margin-left:auto; }
+.pbtn.on { background: var(--signal); color:#05090E; border-color: var(--signal); }
+.pbtn.on .k .key { border-color:#05090E; color:#05090E; }
+.nav { width: 200px; }
+.nav .it { height: 44px; display:flex; align-items:center; padding: 0 16px; font-family: var(--cn); font-size: 17px; color: var(--dim); border-left: 2px solid transparent; }
+.nav .it.on { color: var(--edge); border-left-color: var(--edge); background: linear-gradient(90deg, rgba(31,217,240,.14), transparent); }
+.set { display:grid; grid-template-columns: 1fr 360px; align-items:center; min-height: 52px; border-bottom: 1px dashed rgba(31,217,240,.18); padding: 6px 0; }
+.set .t { font-family: var(--cn); font-size: 18px; }
+.set .d { font-family: var(--cn); font-size: 13px; color: var(--dim); margin-top: 4px; }
+.tg { width: 62px; height: 26px; border:1px solid var(--edge); position:relative; clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.tg::after { content:""; position:absolute; top:4px; width:16px; height:14px; background: var(--edge); left: 42px; }
+.tg.off { border-color: var(--faint); }
+.tg.off::after { left: 4px; background: var(--faint); }
+.opt { display:flex; }
+.opt span { flex:1; text-align:center; font-family: var(--cn); font-size: 15px; padding: 7px 0; color: var(--dim); border:1px solid rgba(147,170,182,.35); margin-left: -1px; clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.opt span.on { background: var(--signal); color:#05090E; border-color: var(--signal); }
+.bar { height: 10px; background: rgba(31,217,240,.14); position:relative; }
+.bar i { position:absolute; left:0; top:0; bottom:0; background: var(--edge); transform: skewX(-20deg); }
+.preview { border:1px solid rgba(255,194,66,.45); background: rgba(9,20,28,.9); padding: 16px 20px; margin: 12px 0 18px; position:relative; }
+.preview::after { content:""; position:absolute; right:-1px; bottom:-1px; width:64px; height:2px; background: var(--signal); }
+.ptitle { font-family: var(--cn); font-size: 46px; line-height: 1; font-weight: 700; color: var(--text); text-shadow: 2px 0 0 rgba(255,61,127,.5), -2px 0 0 rgba(31,217,240,.5); }
+.pwd { font-family: var(--disp); font-size: 22px; letter-spacing: .14em; color: var(--edge); }
+</style></head>
+<body>
+<div class="screen scan">
+  <div class="bg abs" style="inset:0;background-image:url('file:///E:/gameset/game/阶段/assets/S10.1/S10.1_lighting_clean.png');background-size:cover"></div>
+  <div class="veil abs" style="inset:0"></div>
+
+  <!-- 暂停菜单（左） -->
+  <div class="win" style="left:96px;top:96px;width:380px;height:820px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="micro mono c-dim">PAUSE // 世界已冻结</span>
+    </div>
+    <div class="abs hazard" style="left:0;right:0;top:44px;height:6px;opacity:.85"></div>
+    <div class="abs" style="left:22px;top:72px">
+      <div class="ptitle" style="font-size:72px">暂停</div>
+      <div class="pwd" style="margin-top:4px">PAUSED</div>
+      <div class="micro mono c-dim" style="margin-top:12px">TICK 0182 · 时间 0.0× · 自动存档 槽位 03</div>
+    </div>
+    <div class="abs" style="left:22px;right:22px;top:250px">
+      <div class="pbtn on">继续<span class="k"><span class="key">Esc</span></span></div>
+      <div class="pbtn">存档<span class="k"><span class="key">F5</span></span></div>
+      <div class="pbtn">载入<span class="k"><span class="key">F9</span></span></div>
+      <div class="pbtn">键位<span class="k"><span class="key">F1</span></span></div>
+      <div class="pbtn">设置<span class="k"><span class="key">F10</span></span></div>
+      <div class="pbtn">返回主菜单<span class="k"></span></div>
+      <div class="pbtn" style="color:var(--alert);border-color:rgba(255,61,127,.5)">退出游戏<span class="k"></span></div>
+    </div>
+    <div class="abs micro mono c-faint" style="left:22px;right:22px;bottom:18px;line-height:1.6">退出需二次确认 · 未保存进度会在图标上标出</div>
+  </div>
+
+  <!-- 设置（右） -->
+  <div class="win" style="left:520px;top:96px;width:1304px;height:820px">
+    <div class="wtitle">
+      <span class="drag"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="glitch-cn">设置</span>
+      <span class="micro mono c-dim" style="margin-left:12px">SETTINGS // 界面</span>
+      <span class="micro mono c-faint" style="margin-left:auto;margin-right:12px">改动即时生效 · 预览在右上</span>
+      <span class="key">Esc</span>
+    </div>
+
+    <div class="abs nav" style="left:0;top:44px;bottom:0;border-right:1px solid rgba(31,217,240,.18)">
+      <div class="micro mono c-dim" style="padding:18px 16px 10px">CATEGORY</div>
+      <div class="it">画面</div>
+      <div class="it">操作</div>
+      <div class="it">音频</div>
+      <div class="it on">界面 · UI</div>
+      <div class="it">无障碍</div>
+      <div class="it" style="color:var(--faint)">开发者（已收起）</div>
+    </div>
+
+    <!-- 预览 -->
+    <div class="abs" style="left:236px;right:24px;top:58px">
+      <div class="preview">
+        <div class="row" style="justify-content:space-between;align-items:flex-end">
+          <div>
+            <div class="micro mono c-dim">PREVIEW // 当前风格：激进</div>
+            <div class="ptitle" style="margin-top:6px">重启宇宙 <span style="font-family:var(--disp);font-size:44px;color:var(--signal);letter-spacing:.04em">WORLD</span></div>
+          </div>
+          <div class="mono" style="font-size:40px;color:var(--signal);line-height:1">1,024 <span style="font-size:16px;color:var(--dim)">kW</span></div>
+        </div>
+        <div class="small" style="margin-top:8px">数字与标签用等宽字，正文用 Noto Sans SC，标题允许错位与斜切。</div>
+      </div>
+    </div>
+
+    <div class="abs" style="left:236px;right:24px;top:196px">
+      <div class="set"><div><div class="t">UI 风格强度</div><div class="d">克制：贴近 S27 科幻实用主义 · 标准：混排字体 · 激进：斜切、错位、霓虹多色</div></div>
+        <div class="opt"><span>克制</span><span>标准</span><span class="on">激进</span></div></div>
+      <div class="set"><div><div class="t">故障 / 扫描特效</div><div class="d">标题色散、扫描线、命中闪烁。关闭后保留静态样式</div></div>
+        <div class="tg"></div></div>
+      <div class="set"><div><div class="t">故障强度</div><div class="d">仅在「故障特效」开启时生效</div></div>
+        <div class="bar" style="margin-right:6px"><i style="width:70%"></i></div></div>
+      <div class="set"><div><div class="t">减少动效</div><div class="d">打开后停止闪烁与扫描，适合长时间游玩或前庭敏感</div></div>
+        <div class="tg off"></div></div>
+      <div class="set"><div><div class="t">标题字体</div><div class="d">混排：Bahnschrift 数字 + Noto 汉字；统一：只用 Noto</div></div>
+        <div class="opt"><span class="on">混排</span><span>统一</span></div></div>
+      <div class="set"><div><div class="t">窗口可拖动 <span class="micro mono c-sig">清单 #6</span></div><div class="d">背包、机器状况、事件等窗口可拖动，位置自动记住</div></div>
+        <div class="tg"></div></div>
+      <div class="set"><div><div class="t">电力行只显示在用电机器上 <span class="micro mono c-sig">清单 #5</span></div><div class="d">燃料机、熔炉等不耗电机器不显示供电行</div></div>
+        <div class="tg"></div></div>
+      <div class="set"><div><div class="t">信号环慢放</div><div class="d">按住 Tab 时世界慢放到 0.2×；关闭则不慢放</div></div>
+        <div class="tg"></div></div>
+      <div class="set"><div><div class="t">按键提示</div><div class="d">键帽 或 手柄图标（自动跟随最近使用的设备）</div></div>
+        <div class="opt"><span class="on">键帽</span><span>手柄</span><span>自动</span></div></div>
+      <div class="set" style="border-bottom:none"><div><div class="t">基础字号</div><div class="d">影响 HUD 与菜单；改动后即时预览</div></div>
+        <div class="opt"><span>小</span><span class="on">标准</span><span>大</span></div></div>
+    </div>
+
+    <div class="abs" style="left:16px;bottom:22px;width:176px;display:flex;flex-direction:column;gap:10px">
+      <span class="small row" style="gap:8px"><span class="key">↑</span><span class="key">↓</span>选择</span>
+      <span class="small row" style="gap:8px"><span class="key lit">Enter</span>切换</span>
+      <span class="small row" style="gap:8px"><span class="key">←</span><span class="key">→</span>调整</span>
+      <span class="micro mono c-faint" style="line-height:1.6;margin-top:6px">本稿以「激进」为默认风格；每项可单独关闭</span>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,6 @@
+﻿response_id,tester_id,date,build,scenario,q1_continue,q2_recommend,q3_clarity,q4_blockers,q5_top_fix,assisted,valid,notes
+Q-01,PT-01,,Windows-Development-2026-11-16,,,,,,,,,
+Q-02,PT-02,,Windows-Development-2026-11-16,,,,,,,,,
+Q-03,PT-03,,Windows-Development-2026-11-16,,,,,,,,,
+Q-04,PT-04,,Windows-Development-2026-11-16,,,,,,,,,
+Q-05,PT-05,,Windows-Development-2026-11-16,,,,,,,,,

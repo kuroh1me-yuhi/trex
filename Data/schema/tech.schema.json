@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://world.local/schemas/tech.schema.json",
+  "title": "World technology table",
+  "description": "科技 DAG。三条路线（power/logistics/materials），每个节点用研究点解锁配方；配方解锁总集合必须覆盖 recipes.json 中的每一条（见 validate_data.py）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "startingUnlocks", "techs"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "startingUnlocks": { "$ref": "#/definitions/unlocks" },
+    "techs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/tech" }
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{1,47}$"
+    },
+    "unlockList": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": { "$ref": "#/definitions/id" }
+    },
+    "unlocks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recipes"],
+      "properties": {
+        "recipes": { "$ref": "#/definitions/unlockList" }
+      }
+    },
+    "tech": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "route", "cost", "prerequisites", "unlocks"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "route": { "enum": ["power", "logistics", "materials"] },
+        "cost": {
+          "description": "研究点消耗。",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "prerequisites": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": { "$ref": "#/definitions/id" }
+        },
+        "unlocks": { "$ref": "#/definitions/unlocks" },
+        "notes": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "destination": "/Game/Imported/Free/Kenney",
+  "models": [
+    {
+      "glb": "machine.glb",
+      "requested_name": "SM_Kenney_Machine",
+      "asset_path": "/Game/Imported/Free/Kenney/machine/StaticMeshes/SM_Kenney_Machine.SM_Kenney_Machine",
+      "triangles": 267,
+      "vertices": 347,
+      "bounds_extent_cm": [
+        60.0,
+        75.0,
+        64.99
+      ],
+      "bounds_size_cm": [
+        120.0,
+        150.0,
+        129.98
+      ],
+      "materials": [
+        "/Game/Imported/Free/Kenney/machine/Materials/colormap.colormap"
+      ]
+    },
+    {
+      "glb": "conveyor-long.glb",
+      "requested_name": "SM_Kenney_ConveyorLong",
+      "asset_path": "/Game/Imported/Free/Kenney/conveyor-long/StaticMeshes/SM_Kenney_ConveyorLong.SM_Kenney_ConveyorLong",
+      "triangles": 196,
+      "vertices": 176,
+      "bounds_extent_cm": [
+        100.0,
+        50.0,
+        20.0
+      ],
+      "bounds_size_cm": [
+        200.0,
+        100.0,
+        40.0
+      ],
+      "materials": [
+        "/Game/Imported/Free/Kenney/conveyor-long/Materials/colormap.colormap"
+      ]
+    },
+    {
+      "glb": "scanner-high.glb",
+      "requested_name": "SM_Kenney_ScannerHigh",
+      "asset_path": "/Game/Imported/Free/Kenney/scanner-high/StaticMeshes/SM_Kenney_ScannerHigh.SM_Kenney_ScannerHigh",
+      "triangles": 240,
+      "vertices": 268,
+      "bounds_extent_cm": [
+        24.2,
+        88.7,
+        63.5
+      ],
+      "bounds_size_cm": [
+        48.4,
+        177.4,
+        127.0
+      ],
+      "materials": [
+        "/Game/Imported/Free/Kenney/scanner-high/Materials/colormap.colormap"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "/Game/Imported/Free/Kenney/machine/Textures/colormap.colormap",
+      "class": "Texture2D",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/machine/Materials/colormap.colormap",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/machine/StaticMeshes/SM_Kenney_Machine.SM_Kenney_Machine",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/conveyor-long/Textures/colormap.colormap",
+      "class": "Texture2D",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/conveyor-long/Materials/colormap.colormap",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/conveyor-long/StaticMeshes/SM_Kenney_ConveyorLong.SM_Kenney_ConveyorLong",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/scanner-high/Textures/colormap.colormap",
+      "class": "Texture2D",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/scanner-high/Materials/colormap.colormap",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "path": "/Game/Imported/Free/Kenney/scanner-high/StaticMeshes/SM_Kenney_ScannerHigh.SM_Kenney_ScannerHigh",
+      "class": "StaticMesh"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,70 @@
+{
+ "id": "assembler",
+ "base_id": "assembler",
+ "name_cn": "组装机",
+ "variant": "t1",
+ "footprint_cells": [
+  3,
+  3
+ ],
+ "tile_m": 1.0,
+ "inset_m": 0.05,
+ "footprint_xy_m": [
+  2.9,
+  2.9
+ ],
+ "lods": {
+  "LOD0": {
+   "tris": 2032,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -1.43,
+    1.45,
+    -1.43,
+    1.43,
+    0.0,
+    2.94
+   ],
+   "size_xyz": [
+    2.88,
+    2.86,
+    2.94
+   ],
+   "uv_present": true,
+   "material_slots": 1,
+   "file": "SM_assembler_LOD0.glb",
+   "bytes": 7728996,
+   "sha256": "7b87305a8baba76762d560a172df0c6719aee5fd9bc927ba3eafaab30f4b0bfa",
+   "detail_parts_skipped": 0,
+   "budget_tris": 6000,
+   "within_budget": true
+  },
+  "LOD1": {
+   "tris": 1688,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -1.43,
+    1.45,
+    -1.43,
+    1.43,
+    0.0,
+    2.94
+   ],
+   "size_xyz": [
+    2.88,
+    2.86,
+    2.94
+   ],
+   "uv_present": true,
+   "material_slots": 1,
+   "file": "SM_assembler_LOD1.glb",
+   "bytes": 7708116,
+   "sha256": "445a98a643239f0a3be4dcce9e48c05d1c2e0cd7968ae82c15b7c6066e564026",
+   "detail_parts_skipped": 12,
+   "budget_tris": 1500,
+   "within_budget": false
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "FileVersion": 3,
+ "EngineAssociation": "5.8",
+ "Category": "",
+ "Description": "project NULL - large-scale automation factory game",
+ "Modules": [
+  {
+   "Name": "WorldCore",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactorySim",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactorySave",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactoryUI",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactoryAudio",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactoryGame",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "FactoryTools",
+   "Type": "Editor",
+   "LoadingPhase": "Default"
+  }
+ ],
+ "Plugins": [
+  {
+   "Name": "PythonScriptPlugin",
+   "Enabled": true
+  },
+  {
+   "Name": "EditorScriptingUtilities",
+   "Enabled": true
+  },
+  {
+   "Name": "UnrealAgentLink",
+   "Enabled": true
+  },
+  {
+   "Name": "ModelContextProtocol",
+   "Enabled": true
+  },
+  {
+   "Name": "AllToolsets",
+   "Enabled": true
+  },
+  {
+   "Name": "PCG",
+   "Enabled": true
+  },
+  {
+   "Name": "Volumetrics",
+   "Enabled": true
+  }
+ ]
+}

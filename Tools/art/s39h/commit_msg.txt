@@ -1,0 +1,7 @@
+S39h: 中间版主角模型交付（双臂下垂，未绑骨，Gate1未通过）
+
+- 新增 hifi 双臂两段刚体摆放脚本与导出/预览脚本（Tools/art/s39h/）
+- 导出 char_mid_arms_down.glb（本地，不入库），规格 char_mid_spec.json，自检 S39h 自检.json
+- 正交带刻度尺预览 mid_ortho_front/side_ruler.png
+- 完成报告：阻塞原因、T-pose 基模与参考角色不一致的发现、中间版说明
+- 未做 Gate2 减面烘焙与 Gate3 绑骨；未启动 UE，未改 Source/

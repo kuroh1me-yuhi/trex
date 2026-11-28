@@ -1,0 +1,39 @@
+# world - lightweight CI. Engine compilation and packaging cannot run on
+# GitHub-hosted runners (no UE 5.8.4); a self-hosted Windows runner is planned
+# for nightly packaging, see game/11 实现方案.md section 12.
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sim-tests:
+    name: 核心 C++ 构建与测试（引擎无关）
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: 校验数据表
+        run: python3 Tools/validate_data.py --check
+
+      - name: 校验生成头是否与数据一致
+        run: python3 Tools/gen_data_header.py --check
+
+      - name: 配置（CMake + Ninja）
+        run: cmake -S Tools/simtests -B build/simtests -G Ninja -DCMAKE_BUILD_TYPE=Release
+
+      - name: 构建
+        run: cmake --build build/simtests
+
+      - name: 测试
+        run: ctest --test-dir build/simtests --output-on-failure
+
+      # S1 数据校验与生成头一致性已接入；S7 起夜间 UE 打包交给自托管 runner（nightly.yml）。

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>05 科技星图</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+.starbg { position:absolute; inset:0; background: radial-gradient(ellipse at 40% 45%, #0A1A24 0%, #05090E 70%); }
+.topbar { position:absolute; left:0; right:0; top:0; height:92px; border-bottom:1px solid rgba(31,217,240,.25); background: linear-gradient(180deg, rgba(5,9,14,.92), rgba(5,9,14,.6)); }
+.ghost { position:absolute; font-family: var(--disp); font-size: 150px; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(31,217,240,.10); letter-spacing: .03em; pointer-events:none; white-space:nowrap; }
+.chip { display:inline-flex; align-items:center; gap:8px; font-family: var(--cn); font-size: 15px; padding: 6px 14px; border:1px solid rgba(147,170,182,.35); color: var(--text); clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.chip.on { background: var(--edge); color:#05090E; border-color: var(--edge); }
+.dot { width:9px; height:9px; transform: rotate(45deg); display:inline-block; }
+.detail { position:absolute; left:1256px; top:112px; width:600px; height:880px; background: linear-gradient(180deg, rgba(9,20,28,.97), rgba(5,11,16,.97)); border:1px solid rgba(255,194,66,.5); box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+.detail::before { content:""; position:absolute; right:-1px; top:-1px; width:60px; height:2px; background: var(--signal); }
+.cost-seg { display:grid; grid-template-columns: repeat(10, 1fr); gap:4px; }
+.cost-seg i { height: 16px; transform: skewX(-16deg); background: rgba(255,194,66,.14); border: 1px solid rgba(255,194,66,.3); }
+.row2 { display:flex; justify-content:space-between; align-items:center; padding: 10px 0; border-bottom: 1px dashed rgba(31,217,240,.18); font-size: 15px; }
+.legend div { display:flex; align-items:center; gap:10px; font-size: 13px; color: var(--dim); margin-top: 8px; }
+.glitch-cn { font-family: var(--cn); font-size: 28px; color: var(--text); text-shadow: 2px 0 0 rgba(255,61,127,.5), -2px 0 0 rgba(31,217,240,.5); }
+</style></head>
+<body>
+<div class="screen scan">
+  <div class="starbg"></div>
+  <svg id="map" class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+
+  <div class="ghost" style="left:40px;top:120px">POWER</div>
+  <div class="ghost" style="left:70px;top:620px">LOGISTICS</div>
+  <div class="ghost" style="left:760px;top:800px">MATERIALS</div>
+
+  <div class="topbar abs">
+    <div class="abs" style="left:40px;top:20px">
+      <div class="glitch-cn">科技星图</div>
+      <div class="micro mono c-dim" style="margin-top:4px">TECH MAP // SECTOR 07 · 13 节点 · 已解锁 6</div>
+    </div>
+    <div class="abs row" style="left:430px;top:30px;gap:8px">
+      <span class="chip on">全部</span>
+      <span class="chip"><span class="dot" style="background:var(--power)"></span>电力</span>
+      <span class="chip"><span class="dot" style="background:var(--logi)"></span>物流</span>
+      <span class="chip"><span class="dot" style="background:var(--mat)"></span>材料</span>
+      <span class="chip"><span class="dot" style="background:var(--edge)"></span>其他</span>
+    </div>
+    <div class="abs" style="right:40px;top:18px;text-align:right">
+      <div class="micro mono c-dim">研究点</div>
+      <div class="h-xl c-sig" style="font-size:40px;line-height:1">42</div>
+    </div>
+  </div>
+
+  <!-- 详情面板 -->
+  <div class="detail">
+    <div class="abs" style="left:26px;top:20px;right:26px">
+      <div class="micro mono c-dim">NODE // 石料加工 · STONE</div>
+      <div class="row" style="justify-content:space-between;align-items:flex-end;margin-top:6px">
+        <div class="h-xl" style="font-size:52px;line-height:1">石料加工</div>
+        <span class="tag" style="--c:var(--mat)">材料</span>
+      </div>
+      <div class="row" style="gap:10px;margin-top:14px"><span class="st idle" style="font-size:15px">研究中</span><span class="mono c-sig">0 / 10</span><span class="small">· 完成后自动解锁</span></div>
+    </div>
+    <div class="abs" style="left:26px;right:26px;top:150px">
+      <div class="cost-seg"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="micro mono c-faint" style="margin-top:6px">PROGRESS · 每段 1 点 · 研究点 10</div>
+    </div>
+    <div class="abs" style="left:26px;right:26px;top:236px">
+      <div class="row2"><span class="c-dim">前置</span><span><span class="c-ok">✓</span> 仓储基础</span></div>
+      <div class="row2"><span class="c-dim">解锁配方</span><span>石砖烧制</span></div>
+      <div class="row2"><span class="c-dim">解锁建筑</span><span>石料破碎机（占位）</span></div>
+      <div class="row2"><span class="c-dim">研究耗时</span><span class="mono">24 s · 按研究点速度</span></div>
+    </div>
+    <div class="abs" style="left:26px;right:26px;top:444px">
+      <div class="micro mono c-dim" style="margin-bottom:8px">这一项会给你什么</div>
+      <div class="small" style="line-height:1.7;color:var(--text)">▸ 石料可加工为石砖<br>▸ 为「金属加工」开门<br>▸ 材料星群的第一个锚点</div>
+    </div>
+    <div class="abs" style="left:26px;right:26px;top:600px">
+      <div class="micro mono c-dim" style="margin-bottom:12px">ROUTE // 研究路线（材料星群）</div>
+      <div class="row" style="gap:0;align-items:center;justify-content:space-between">
+        <div class="tag" style="--c:var(--ok)">✓ 仓储基础</div>
+        <span class="c-faint">──</span>
+        <div class="tag" style="--c:var(--mat);color:var(--signal);border-color:var(--signal)">◎ 石料加工</div>
+        <span class="c-faint">──</span>
+        <div class="tag" style="--c:var(--dim)">◇ 石砖烧制</div>
+        <span class="c-faint">──</span>
+        <div class="tag" style="--c:var(--dim)">◇ 金属加工</div>
+      </div>
+      <div class="small" style="margin-top:12px;color:var(--dim)">断链提示：前置未完成时，后续节点以虚线与斜纹标出。</div>
+    </div>
+    <div class="abs" style="left:26px;right:26px;bottom:88px;height:1px;background:rgba(31,217,240,.2)"></div>
+    <div class="abs row" style="left:26px;right:26px;bottom:34px;justify-content:space-between">
+      <span class="row" style="gap:10px"><span class="key lit">Enter</span><span>开始研究</span></span>
+      <span class="row" style="gap:10px"><span class="key">Esc</span><span>返回</span></span>
+      <span class="row" style="gap:10px"><span class="key">Space</span><span>暂停</span></span>
+    </div>
+  </div>
+
+  <!-- 图例：形状 + 文字双重编码（色盲可读） -->
+  <div class="abs legend" style="left:40px;bottom:36px">
+    <div><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--edge)"></span>已解锁　<span class="mono">✓</span></div>
+    <div><span style="display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--edge)"></span>可研究　<span class="mono">20 点</span></div>
+    <div><span style="display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--mat)"></span>研究中　<span class="mono">0 / 10</span></div>
+    <div><span style="display:inline-block;width:9px;height:9px;transform:rotate(45deg);border:1px dashed #5C7180"></span>锁定　<span class="mono">前置未完成</span></div>
+  </div>
+  <div class="abs micro mono c-faint" style="right:1290px;bottom:36px;text-align:right">颜色 = 路线　形状 = 状态　文字 = 数值</div>
+</div>
+
+<script>
+const ROUTE = { power:'#FFA338', logi:'#4DE6B2', mat:'#94ADFF', acc:'#1FD9F0' };
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.getElementById('map');
+function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; }
+// 确定性随机（星空不随刷新变化）
+let seed = 20260305;
+const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+// 网格 + 星点
+const grid = el('g', {stroke:'#1FD9F0', 'stroke-opacity':.06});
+for (let x = 0; x <= 1920; x += 96) el('line', {x1:x, y1:96, x2:x, y2:1080}, grid);
+for (let y = 96; y <= 1080; y += 96) el('line', {x1:0, y1:y, x2:1920, y2:y}, grid);
+for (let i = 0; i < 320; i++) {
+  el('circle', {cx: rnd()*1220, cy: 96 + rnd()*984, r: .4 + rnd()*1.3, fill: rnd() > .8 ? '#FFC242' : '#E8F6FA', 'fill-opacity': .12 + rnd()*.55});
+}
+// 扫描带
+el('rect', {x:0, y:520, width:1220, height:6, fill:'#1FD9F0', 'fill-opacity':.06});
+
+// 13 个节点
+const N = [
+ {id:'pw', cn:'电力基础', en:'POWER',     r:'power', s:'ok',   x:220, y:300, pre:[]},
+ {id:'df', cn:'基础防御', en:'DEFENSE',   r:'acc',   s:'ok',   x:380, y:200, pre:['pw']},
+ {id:'at', cn:'自动炮塔', en:'TURRET',    r:'acc',   s:'ok',   x:560, y:150, pre:['df']},
+ {id:'dl', cn:'电路',     en:'CIRCUIT',   r:'power', s:'lock', x:640, y:300, pre:['pw']},
+ {id:'dj', cn:'电动机',   en:'MOTOR',     r:'power', s:'lock', x:900, y:280, pre:['dl']},
+ {id:'lg', cn:'物流基础', en:'LOGISTICS', r:'logi',  s:'ok',   x:250, y:560, pre:[]},
+ {id:'hb', cn:'高速传送带', en:'BELT',    r:'logi',  s:'can',  x:460, y:480, pre:['lg'], cost:20},
+ {id:'xb', cn:'极速传送带', en:'EXPRESS', r:'logi',  s:'lock', x:690, y:420, pre:['hb']},
+ {id:'cc', cn:'仓储基础', en:'STORAGE',   r:'logi',  s:'ok',   x:460, y:700, pre:['lg']},
+ {id:'sl', cn:'石料加工', en:'STONE',     r:'mat',   s:'run',  x:700, y:660, pre:['cc'], prog:0, max:10, sel:true},
+ {id:'jj', cn:'金属加工', en:'METAL',     r:'mat',   s:'lock', x:930, y:560, pre:['sl']},
+ {id:'lg2', cn:'炼钢',   en:'STEEL',      r:'mat',   s:'lock', x:1110, y:440, pre:['jj']},
+ {id:'yj', cn:'研究基础', en:'RESEARCH',  r:'acc',   s:'lock', x:1040, y:800, pre:['lg2','dj']}
+];
+const byId = Object.fromEntries(N.map(n => [n.id, n]));
+const done = n => n.s === 'ok';
+// 连线：已解锁两端 → 实线；否则虚线
+N.forEach(n => n.pre.forEach(p => {
+  const a = byId[p], b = n;
+  const live = done(a) && done(b);
+  el('line', {x1:a.x, y1:a.y, x2:b.x, y2:b.y, stroke: live ? ROUTE[b.r] : '#5C7180',
+    'stroke-opacity': live ? .75 : .45, 'stroke-width': live ? 1.6 : 1, 'stroke-dasharray': live ? '' : '5 6'});
+}));
+// 节点
+N.forEach(n => {
+  const c = ROUTE[n.r];
+  const g = el('g', {});
+  if (n.s === 'ok') {
+    el('circle', {cx:n.x, cy:n.y, r:19, fill:'none', stroke:c, 'stroke-opacity':.35}, g);
+    el('circle', {cx:n.x, cy:n.y, r:11, fill:c}, g);
+    el('text', {x:n.x, y:n.y+4, 'text-anchor':'middle', fill:'#05090E', 'font-size':12, 'font-weight':700, 'font-family':'Consolas, monospace'}, g).textContent = '✓';
+  } else if (n.s === 'can') {
+    el('circle', {cx:n.x, cy:n.y, r:24, fill:'none', stroke:c, 'stroke-opacity':.5, 'stroke-dasharray':'3 4'}, g);
+    el('circle', {cx:n.x, cy:n.y, r:10, fill:'#05090E', stroke:c, 'stroke-width':2.5}, g);
+  } else if (n.s === 'run') {
+    el('circle', {cx:n.x, cy:n.y, r:24, fill:'none', stroke:'rgba(255,255,255,.14)', 'stroke-width':3}, g);
+    el('circle', {cx:n.x, cy:n.y, r:11, fill:'#05090E', stroke:c, 'stroke-width':2.5}, g);
+    el('circle', {cx:n.x, cy:n.y, r:4, fill:c}, g);
+  } else {
+    el('rect', {x:n.x-8, y:n.y-8, width:16, height:16, transform:`rotate(45 ${n.x} ${n.y})`, fill:'#0A151D', stroke:'#5C7180', 'stroke-dasharray':'3 3'}, g);
+  }
+  // 标签
+  const lc = n.s === 'lock' ? '#93AAB6' : '#E8F6FA';
+  el('text', {x:n.x+30, y:n.y-2, fill: n.sel ? '#FFC242' : lc, 'font-family':'NotoSansSC-Regular, Noto Sans SC', 'font-size':17, 'font-weight':700}, g).textContent = n.cn;
+  let sub = n.en;
+  if (n.s === 'can') sub = `可研究 · ${n.cost} 点`;
+  if (n.s === 'run') sub = `研究中 · ${n.prog} / ${n.max}`;
+  el('text', {x:n.x+30, y:n.y+14, fill: n.s === 'can' || n.s === 'run' ? c : '#5C7180', 'font-family':'Consolas, monospace', 'font-size':11, 'letter-spacing':1.2}, g).textContent = sub;
+  if (n.sel) {
+    // 选中：四角斜切框
+    const x0 = n.x - 36, y0 = n.y - 34, x1 = n.x + 190, y1 = n.y + 30;
+    el('path', {d:`M${x0+12} ${y0} L${x1} ${y0} L${x1} ${y1-12} L${x1-12} ${y1} L${x0} ${y1} L${x0} ${y0+12} Z`, fill:'none', stroke:'#FFC242', 'stroke-width':1.2, 'stroke-opacity':.9}, g);
+  }
+});
+// 路线星群名（空心大字）已在 HTML 中；此处给星群连线的虚色带
+el('path', {d:'M120 230 Q 260 130 520 170', fill:'none', stroke:ROUTE.power, 'stroke-opacity':.10, 'stroke-width':18}, svg);
+el('path', {d:'M180 600 Q 380 760 600 720 T 880 560', fill:'none', stroke:ROUTE.logi, 'stroke-opacity':.07, 'stroke-width':22}, svg);
+</script>
+</body></html>

@@ -1,0 +1,33 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" WorldEditor Win64 Development -Project="E:\gameset\World.uproject" -WaitMutex -FromMsBuild -NoUBA
+Log file: C:\Users\user\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (20 physical cores, 20 logical cores)
+  Executing up to 20 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (E:\gameset).
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Building WorldEditor...
+===== Toolchain Information =====
+Using ISPC compiler (D:\ue\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35229 toolchain (F:\tools\VSBuildTools\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from FactorySave unity file: Migration.cpp, SaveBinary.cpp, SaveReader.cpp, SaveWriter.cpp
+[Adaptive Build] Excluded from FactorySim unity file: DataTablesSmoke.cpp, Flow.cpp, Inserter.cpp, PipeNetwork.cpp, SimWorld.cpp
+[Adaptive Build] Excluded from FactoryGame unity file: BuildSystem.cpp, S7Demo.cpp, P1Demo.cpp, T2Demo.cpp, PlaySetup.cpp, FactoryFreeModelCommands.cpp, FactoryMenuCommands.cpp, FactoryMenuWidget.cpp, FactoryPlayerController.cpp, FactorySaveSlots.cpp, S7SelfTest.cpp, SimSubsystem.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 20 physical cores, 20 logical cores
+  Memory 31.36 GB physical, 31.56 GB/41.36 GB committed
+  UBA Storage capacity 40 GB
+[1/4] Compile [x64] FactoryFreeModelCommands.cpp [NoUba]
+[2/4] Link [x64] UnrealEditor-FactoryGame.lib [NoUba]
+  ￕ�ￔￚﾴﾴﾽﾨ﾿￢ E:/gameset/Intermediate/Build/Win64/x64/UnrealEditor/Development/FactoryGame/UnrealEditor-FactoryGame.lib ﾺￍﾶￔￏ￳ E:/gameset/Intermediate/Build/Win64/x64/UnrealEditor/Development/FactoryGame/UnrealEditor-FactoryGame.exp
+[3/4] Link [x64] UnrealEditor-FactoryGame.dll [NoUba]
+[4/4] WriteMetadata WorldEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 4.38 seconds
+Output binary: D:\ue\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 5.09 seconds
+Trace written to file C:\Users\user\AppData\Local\UnrealBuildTool\Trace.uba with size 3.8kb
+EXIT=0 

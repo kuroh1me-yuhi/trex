@@ -1,0 +1,14 @@
+# 文本统一 LF。本仓库不收录二进制资产，因此不需要 Git LFS 规则；
+# 资源文件（Content/、Plugins/、Art/）按 README「仓库范围」单独提供。
+* text=auto eol=lf
+
+# 工程 / 构建描述文件按文本处理
+*.uproject text eol=lf
+*.ini      text eol=lf
+*.cs       text eol=lf
+*.md       text eol=lf
+*.json     text eol=lf
+*.py       text eol=lf
+
+# 文档中的少量图片按二进制处理
+*.png binary

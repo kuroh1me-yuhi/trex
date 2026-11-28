@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>01 HUD 常态</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+/* 旧 HUD 所在区域用实色面板完全覆盖（只为出概念图，不代表最终布局） */
+.pulse   { left: 24px;  top: 20px;  width: 476px; height: 138px; }
+.compass { left: 548px; top: 20px;  width: 770px; height: 52px; }
+.mission { left: 1336px; top: 20px; width: 560px; height: 96px; }
+.hotbar  { left: 436px; top: 1010px; width: 1048px; height: 62px; }
+.toast   { left: 1496px; top: 250px; width: 400px; height: 66px; }
+.cells { position: absolute; left: 444px; top: 1016px; display: flex; gap: 8px; }
+.cells .cell { width: 96px; height: 50px; }
+.cells .cell .k { position: absolute; left: 6px; top: 5px; }
+.cells .cell .n { position: absolute; left: 0; right: 0; top: 14px; text-align: center; font-size: 12px; color: var(--text); }
+.cells .cell .c { position: absolute; right: 6px; bottom: 4px; font: 12px var(--mono); color: var(--dim); }
+.tagwrap { position: absolute; }
+.lead { position: absolute; width: 1px; background: var(--edge); opacity: .8; }
+.chev { display: inline-block; width: 16px; height: 10px; background: var(--faint); clip-path: polygon(0 0, 70% 0, 100% 50%, 70% 100%, 0 100%, 30% 50%); margin-right: 4px; }
+.chev.on { background: var(--edge); }
+.chev.done { background: var(--ok); }
+.pips i { display: inline-block; width: 12px; height: 12px; background: var(--ok); transform: rotate(45deg); margin-right: 6px; }
+.pips i.off { background: var(--faint); }
+</style></head>
+<body>
+<div class="screen scan">
+  <div class="bg" style="background-image:url('file:///E:/gameset/game/阶段/assets/S27/S27_hud.png')"></div>
+
+  <!-- 左上：产线脉搏（电力 / 生命 / 威胁 + 心跳线） -->
+  <div class="panel pulse solid"><div class="in">
+    <div class="row" style="justify-content:space-between">
+      <div class="row" style="gap:8px"><span class="h-m c-edge">产线脉搏</span><span class="lbl">PULSE</span></div>
+      <span class="st run">稳定</span>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <span class="lbl" style="width:34px">电力</span>
+      <div class="seg grow" style="--c:var(--power)">
+        <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+      </div>
+      <span class="h-xl c-sig" style="font-size:34px;width:86px;text-align:right;line-height:1">100<span style="font-size:16px">%</span></span>
+    </div>
+    <div class="row" style="margin-top:6px;justify-content:space-between">
+      <div class="row" style="gap:12px">
+        <span class="lbl" style="width:34px">生命</span>
+        <span class="pips"><i></i><i></i><i></i></span><span class="num">3 / 3</span>
+      </div>
+      <div class="row" style="gap:12px">
+        <span class="lbl">威胁</span><span class="pips"><i class="off"></i></span><span class="num c-dim">0</span>
+      </div>
+    </div>
+    <div class="row" style="margin-top:8px;justify-content:space-between">
+      <span class="micro mono">TICK 0182 · 机器 14 · 管道 4 · 流量 0</span>
+      <span class="micro mono c-sig">▲ 1000 / 500 kW</span>
+    </div>
+    <!-- 心跳线：产出越多，脉冲越密 -->
+    <svg class="abs" style="right:12px;top:10px" width="92" height="22" viewBox="0 0 92 22">
+      <polyline points="0,14 12,14 18,14 22,6 27,18 32,10 36,14 60,14 66,8 70,14 92,14" fill="none" stroke="#1FD9F0" stroke-width="1.4"/>
+    </svg>
+  </div></div>
+
+  <!-- 顶部中央：罗盘条（方位 + 探索点） -->
+  <div class="panel compass solid"><div class="in" style="padding:6px 10px">
+    <svg width="748" height="36" viewBox="0 0 748 36">
+      <g stroke="#5C7180" stroke-width="1">
+        <!-- 刻度：每 16px 一根，中间长刻 -->
+        <path d="M0 6V14M16 6V14M32 6V14M48 6V14M64 6V14M80 6V14M96 6V14M112 6V14M128 6V14M144 6V14M160 6V14M176 6V14M192 6V14M208 6V14M224 6V14M240 6V14M256 6V14M272 6V14M288 6V14M304 6V14M320 6V14M336 6V14M352 6V14M368 6V14M384 6V14M400 6V14M416 6V14M432 6V14M448 6V14M464 6V14M480 6V14M496 6V14M512 6V14M528 6V14M544 6V14M560 6V14M576 6V14M592 6V14M608 6V14M624 6V14M640 6V14M656 6V14M672 6V14M688 6V14M704 6V14M720 6V14M736 6V14M752 6V14M768 6V14M784 6V14"/>
+        <path d="M0 6H788" stroke="#1FD9F0" stroke-opacity=".35"/>
+      </g>
+      <!-- 当前朝向：中心黄色指针 -->
+      <path d="M374 0L380 8L368 8Z" fill="#FFC242"/>
+      <text x="374" y="30" text-anchor="middle" fill="#E8F6FA" font-family="Bahnschrift, NotoCN" font-size="13" letter-spacing="2">N  ·  000°</text>
+      <text x="22" y="30" fill="#93AAB6" font-family="Consolas" font-size="11">W 270</text>
+      <text x="726" y="30" fill="#93AAB6" font-family="Consolas" font-size="11" text-anchor="end">E 090</text>
+      <!-- 探索点标记 -->
+      <g transform="translate(486,0)"><path d="M0 12L5 18L0 24L-5 18Z" fill="#4DE6B2"/><text x="10" y="22" fill="#4DE6B2" font-family="Consolas" font-size="11">POI·A 120m</text></g>
+      <g transform="translate(606,0)"><path d="M0 12L5 18L0 24L-5 18Z" fill="#FFA338"/><text x="10" y="22" fill="#FFA338" font-family="Consolas" font-size="11">POI·B 300m</text></g>
+    </svg>
+  </div></div>
+
+  <!-- 右上：目标轨道（下一解锁 + 引导进度） -->
+  <div class="panel mission solid"><div class="in">
+    <div class="row" style="justify-content:space-between">
+      <span class="lbl">NEXT UNLOCK · 下一解锁</span>
+      <span class="key lit">F2 收起</span>
+    </div>
+    <div class="h-m" style="margin-top:6px;text-transform:none;letter-spacing:.04em">石料加工 <span class="c-sig">（10 点）</span> <span class="small" style="font-family:var(--cn);letter-spacing:0">→ 石砖烧制</span></div>
+    <div class="row" style="margin-top:8px;justify-content:space-between">
+      <div class="row" style="gap:0"><span class="chev done"></span><span class="chev on"></span><span class="chev"></span><span class="chev"></span></div>
+      <span class="small">引导 1/4 · 进入俯视建造视角</span>
+    </div>
+  </div></div>
+
+  <!-- 准心：1px 线 + 间隙 + 中心点；交互时张开 -->
+  <svg class="abs" style="left:944px;top:524px" width="32" height="32" viewBox="0 0 32 32">
+    <path d="M16 2V9M16 23V30M2 16H9M23 16H30" stroke="#E8F6FA" stroke-width="1"/>
+    <rect x="15.5" y="15.5" width="1" height="1" fill="#1FD9F0"/>
+  </svg>
+  <!-- 命中提示：准心下方一行 -->
+  <div class="abs" style="left:0;right:0;top:572px;text-align:center">
+    <span class="tag" style="--c:var(--edge);height:26px;padding:0 12px;font-size:13px">▣ 采矿机 · 打开机器面板 <span class="key lit" style="margin-left:6px">E</span></span>
+  </div>
+
+  <!-- 世界标签：挂在机器上方（状态 + 数值），一眼读完 -->
+  <div class="lead" style="left:640px;top:632px;height:52px"></div>
+  <div class="abs" style="left:520px;top:600px"><span class="tag" style="--c:var(--signal)"><span class="st lack">缺少原料</span> <span class="mono small">组装机 0/2</span></span></div>
+
+  <div class="lead" style="left:1000px;top:656px;height:30px"></div>
+  <div class="abs" style="left:900px;top:626px"><span class="tag" style="--c:var(--ok)"><span class="st run">运行</span> <span class="mono small c-ok">熔炉 92%</span></span></div>
+
+  <div class="lead" style="left:1290px;top:610px;height:50px;background:var(--alert)"></div>
+  <div class="abs" style="left:1196px;top:586px"><span class="tag" style="--c:var(--alert)"><span class="st stop">输出已满</span> <span class="mono small">炼钢炉 · 清空</span></span></div>
+
+  <!-- 右侧浮动提示（研究完成） -->
+  <div class="panel toast solid"><div class="in" style="padding:10px 14px 10px 18px">
+    <div class="row" style="gap:8px"><span class="c-sig mono">◆</span><span class="h-s">研究完成</span><span class="small">石料加工</span></div>
+    <div class="row small" style="margin-top:4px;justify-content:space-between"><span>解锁：石砖烧制 · 科技星图</span><span class="key lit">N</span></div>
+  </div></div>
+  <div class="abs" style="left:1496px;top:250px;width:4px;height:66px;background:var(--signal)"></div>
+
+  <!-- 底部快捷栏（10 格：数字键 + 名称 + 数量） -->
+  <div class="panel hotbar solid"><div class="in" style="padding:0"></div></div>
+  <div class="cells">
+    <div class="cell sel"><span class="key lit k">1</span><span class="n">研究包</span><span class="c">40</span></div>
+    <div class="cell"><span class="key k">2</span><span class="n">电路板</span><span class="c">20</span></div>
+    <div class="cell"><span class="key k">3</span><span class="n">钢板</span><span class="c">10</span></div>
+    <div class="cell"><span class="key k">4</span><span class="n">电动机</span><span class="c">6</span></div>
+    <div class="cell"><span class="key k">5</span><span class="n">石砖</span><span class="c">20</span></div>
+    <div class="cell"><span class="key k">6</span><span class="n">铜板</span><span class="c">20</span></div>
+    <div class="cell"><span class="key k">7</span><span class="n">铁板</span><span class="c">80</span></div>
+    <div class="cell"><span class="key k">8</span><span class="n">铁齿轮</span><span class="c">60</span></div>
+    <div class="cell"><span class="key k">9</span><span class="n">铜线缆</span><span class="c">50</span></div>
+    <div class="cell"><span class="key k">0</span><span class="n">石料</span><span class="c">50</span></div>
+  </div>
+
+  <!-- 左下：情境提示（只在需要时出现） -->
+  <div class="abs" style="left:24px;top:1030px" >
+    <span class="row small" style="gap:8px"><span class="key">Tab</span>按住打开信号环 <span class="c-faint">·</span> <span class="key">LB</span>手柄</span>
+  </div>
+</div>
+</body></html>

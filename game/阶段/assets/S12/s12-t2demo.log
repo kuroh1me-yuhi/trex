@@ -1,0 +1,11 @@
+﻿[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] layout: origin found by land scan
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: m1 status=missing_input supply=100% progress=0/3000 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: m2 status=missing_input supply=100% progress=0/3000 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: refinery status=missing_input supply=100% progress=0/4000 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: i3 status=blocked supply=100% progress=0/0 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: i5 status=blocked supply=100% progress=0/0 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: splitter status=missing_input supply=0% progress=0/0 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] crafters: merger status=missing_input supply=0% progress=0/0 plates=0 motors=0 circuits=0
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] origin=(0,0) tick=1600 plates=36 overflow=12 motors=12 circuits=24 itemsProduced=72 rejected=0 checksum=9e2fd4c16674cedd
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] PASS: fixed layout + fixed feed + deterministic checksum
+[2026.11.16-17.38.14:712][  0]LogWorldConsole: Display: [S12][T2DEMO] RESULT: PASS

@@ -1,0 +1,8 @@
+body 0 1
+frame 1 1
+pipe 2 1
+grille 3 1
+plinth 0 0
+signal 1 0
+hazard 2 0
+screen 3 0

@@ -1,0 +1,3 @@
+﻿[2026.11.16-17.34.05:833][  0]LogWorldSim: Display: [S8][P1DEMO] [S7] result: chest=3/3 oreExtracted=8 produced=14 beltTransfers=9 power=500kW/350kW supply=100% unpowered=0 wires=20 tick=256 checksum=7a200e3bf897d10e
+[2026.11.16-17.34.05:833][  0]LogWorldSim: Display: [S8][P1DEMO] result: s7Chest=3/3 techs=2 shots=6 kills=2/2 isolatedShots=0 shield=100->50 hp=2 saves=3 checksum=251c214bb0cba975
+[2026.11.16-17.34.05:833][  0]LogWorldSim: Display: [S8][P1DEMO] RESULT: PASS

@@ -1,0 +1,1664 @@
+﻿Log file open, 11/17/26 02:50:36
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogProfilingDebugging: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogWindows: Started CrashReportClient (pid=6060)
+LogWindows: Enabling Tpause support
+LogWindows: Custom abort handler registered for crash reporting.
+LogInit: Running DelayedAutoRegister Phase StartOfEnginePreInit
+LogInit: Display: Running engine for game: World
+LogCore: UTS: Unreal Trace Server launched successfully
+LogTrace: Initializing trace...
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogCore: No trace connection. Tracing to in-memory cache.
+LogTrace: Display: Control listening on port 1985
+LogTrace: Finished trace initialization.
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.8-CL-58902052"
+LogCsvProfiler: Display: Metadata set : engineversion="5.8.4-58902052+++UE5+Release-5.8"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.8.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 10 (21H2) [10.0.19044.3324] "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) Ultra 7 255HX"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : compacttset="0"
+LogCsvProfiler: Display: Metadata set : commandline="" E:\gameset\World.uproject -game -RenderOffscreen -ForceRes -ResX=1920 -ResY=1080 -nosplash -nosound -unattended -s7 -ExecCmds="world.freemodelshot S13.1_FreeModels 700 1" -log -abslog=E:\gameset\build\s13.1\shot-s7.log""
+LogCsvProfiler: Display: Metadata set : loginid="84cc367142d3dea09e3802a2ded5cbac"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogModuleManager: InternalLoadLibrary: 'StorageServerClient' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-StorageServerClient.dll')
+LogModuleManager: InternalLoadLibrary: 'CookOnTheFly' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-CookOnTheFly.dll')
+LogModuleManager: InternalLoadLibrary: 'StreamingFile' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-StreamingFile.dll')
+LogModuleManager: InternalLoadLibrary: 'NetworkFile' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NetworkFile.dll')
+LogModuleManager: InternalLoadLibrary: 'PakFile' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PakFile.dll')
+LogModuleManager: InternalLoadLibrary: 'RSA' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-RSA.dll')
+LogModuleManager: InternalLoadLibrary: 'SandboxFile' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SandboxFile.dll')
+LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+LogInit: Running DelayedAutoRegister Phase FileSystemReady
+LogInit: Running DelayedAutoRegister Phase TaskGraphSystemReady
+LogStats: Stats thread started at 0.234261
+LogInit: Running DelayedAutoRegister Phase StatSystemReady
+LogModuleManager: InternalLoadLibrary: 'CoreUObject' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-CoreUObject.dll')
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogModuleManager: InternalLoadLibrary: 'Engine' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Engine.dll')
+LogModuleManager: InternalLoadLibrary: 'UniversalObjectLocator' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-UniversalObjectLocator.dll')
+LogModuleManager: InternalLoadLibrary: 'Renderer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Renderer.dll')
+LogModuleManager: InternalLoadLibrary: 'AnimGraphRuntime' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AnimGraphRuntime.dll')
+LogModuleManager: InternalLoadLibrary: 'SlateRHIRenderer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SlateRHIRenderer.dll')
+LogModuleManager: InternalLoadLibrary: 'Landscape' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Landscape.dll')
+LogModuleManager: InternalLoadLibrary: 'RHICore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-RHICore.dll')
+LogModuleManager: InternalLoadLibrary: 'RenderCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-RenderCore.dll')
+LogModuleManager: InternalLoadLibrary: 'TextureCompressor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureCompressor.dll')
+LogModuleManager: InternalLoadLibrary: 'OpenColorIOWrapper' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-OpenColorIOWrapper.dll')
+LogModuleManager: InternalLoadLibrary: 'Virtualization' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Virtualization.dll')
+LogModuleManager: InternalLoadLibrary: 'MessageLog' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MessageLog.dll')
+LogModuleManager: InternalLoadLibrary: 'AudioEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioEditor.dll')
+LogModuleManager: InternalLoadLibrary: 'PropertyEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PropertyEditor.dll')
+LogModuleManager: InternalLoadLibrary: 'AudioExtensions' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioExtensions.dll')
+LogModuleManager: InternalLoadLibrary: 'SignalProcessing' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SignalProcessing.dll')
+LogModuleManager: InternalLoadLibrary: 'AudioMixerCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioMixerCore.dll')
+LogModuleManager: InternalLoadLibrary: 'AnimationModifiers' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AnimationModifiers.dll')
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-B595CF124BE344E4DE5D51B77D6C6C25
+         Session CrashGUID >====================================================
+LogConfig: No local boot hotfix file found at: [E:/gameset/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+LogInit: Running DelayedAutoRegister Phase IniSystemReady
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogModuleManager: InternalLoadLibrary: 'TelemetryUtils' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TelemetryUtils.dll')
+LogPluginManager: Looking for build plugins target receipt
+LogPluginManager: Found matching target receipt: E:/gameset/Binaries/Win64/WorldEditor.target
+LogPluginManager: Looking for enabled plugins target receipt
+LogConfig: Display: Loading VulkanPC ini files took 0.03 seconds
+LogConfig: Display: Loading Android ini files took 0.03 seconds
+LogPluginManager: Found matching target receipt: E:/gameset/Binaries/Win64/WorldEditor.target
+LogConfig: Display: Loading IOS ini files took 0.03 seconds
+LogConfig: Display: Loading Mac ini files took 0.03 seconds
+LogConfig: Display: Loading Unix ini files took 0.04 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.04 seconds
+LogConfig: Display: Loading Windows ini files took 0.04 seconds
+LogConfig: Display: Loading TVOS ini files took 0.04 seconds
+LogConfig: Display: Loading Linux ini files took 0.04 seconds
+LogPluginManager: Mounting Engine plugin AudioInsightsRuntime
+LogPluginManager: Mounting Engine plugin AudioModulationInsights
+LogPluginManager: Mounting Engine plugin BaseMaterial
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin AudioInsights
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosInsights
+LogPluginManager: Mounting Engine plugin ChaosVD
+LogPluginManager: Mounting Engine plugin CmdLinkServer
+LogPluginManager: Mounting Engine plugin Dataflow
+LogPluginManager: Mounting Engine plugin DerivedDataBuildController
+LogPluginManager: Mounting Engine plugin EnhancedInput
+LogPluginManager: Mounting Engine plugin Fab
+LogPluginManager: Mounting Engine plugin IoStoreInsights
+LogPluginManager: Mounting Engine plugin MassInsights
+LogPluginManager: Mounting Engine plugin MeshPainting
+LogPluginManager: Mounting Engine plugin PCG
+LogPluginManager: Mounting Engine plugin Mutable
+LogPluginManager: Mounting Engine plugin RenderTraceInsights
+LogPluginManager: Mounting Engine plugin RenderGraphInsights
+LogPluginManager: Mounting Engine plugin UbaController
+LogPluginManager: Mounting Engine plugin TraceUtilities
+LogPluginManager: Mounting Engine plugin WorldMetrics
+LogPluginManager: Mounting Engine plugin XGEController
+LogPluginManager: Mounting Engine plugin CameraShakePreviewer
+LogPluginManager: Mounting Engine plugin EngineCameras
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin CompositeCore
+LogPluginManager: Mounting Engine plugin InterchangeEditor
+LogPluginManager: Mounting Engine plugin InterchangeAssets
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Mounting Engine plugin NNEDenoiser
+LogPluginManager: Mounting Engine plugin MetaHumanSDK
+LogPluginManager: Mounting Engine plugin NNERuntimeORT
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AndroidFileServer
+LogPluginManager: Mounting Engine plugin AndroidPermission
+LogPluginManager: Mounting Engine plugin AndroidMoviePlayer
+LogPluginManager: Mounting Engine plugin AppleMoviePlayer
+LogPluginManager: Mounting Engine plugin AppleImageUtils
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin ArchVisCharacter
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin AudioWidgets
+LogPluginManager: Mounting Engine plugin ChunkDownloader
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin CustomMeshComponent
+LogPluginManager: Mounting Engine plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin ComputeFramework
+LogPluginManager: Mounting Engine plugin GeometryCache
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GooglePAD
+LogPluginManager: Mounting Engine plugin GoogleCloudMessaging
+LogPluginManager: Mounting Engine plugin HairStrands
+LogPluginManager: Mounting Engine plugin GeometryScripting
+LogPluginManager: Mounting Engine plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin InputDebugging
+LogPluginManager: Mounting Engine plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin LocationServicesBPLibrary
+LogPluginManager: Mounting Engine plugin Metasound
+LogPluginManager: Mounting Engine plugin MobilePatchingUtils
+LogPluginManager: Mounting Engine plugin MsQuic
+LogPluginManager: Mounting Engine plugin ModelViewViewModel
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyBindingUtils
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin RigVM
+LogPluginManager: Mounting Engine plugin SkeletalMerging
+LogPluginManager: Mounting Engine plugin ResonanceAudio
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin StateTree
+LogPluginManager: Mounting Engine plugin WaveTable
+LogPluginManager: Mounting Engine plugin Synthesis
+LogPluginManager: Mounting Engine plugin WebMMoviePlayer
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin WindowsMoviePlayer
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting Engine plugin CLionSourceCodeAccess
+LogPluginManager: Mounting Engine plugin DumpGPUServices
+LogPluginManager: Mounting Engine plugin GitSourceControl
+LogPluginManager: Mounting Engine plugin GPUReshape
+LogPluginManager: Mounting Engine plugin NamingTokens
+LogPluginManager: Mounting Engine plugin N10XSourceCodeAccess
+LogPluginManager: Mounting Engine plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting Engine plugin PixWinPlugin
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PlasticSourceControl
+LogPluginManager: Mounting Engine plugin PropertyAccessNode
+LogPluginManager: Mounting Engine plugin RiderSourceCodeAccess
+LogPluginManager: Mounting Engine plugin ProjectLauncher
+LogPluginManager: Mounting Engine plugin RenderDocPlugin
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin NullSourceCodeAccess
+LogPluginManager: Mounting Engine plugin SubversionSourceControl
+LogPluginManager: Mounting Engine plugin UObjectPlugin
+LogPluginManager: Mounting Engine plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting Engine plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin AdvancedRenamer
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin BackChannel
+LogPluginManager: Mounting Engine plugin Buoyancy
+LogPluginManager: Mounting Engine plugin ChaosCaching
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosUserDataPT
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin ControlRigPhysics
+LogPluginManager: Mounting Engine plugin EditorDataStorage
+LogPluginManager: Mounting Engine plugin EditorDataStorageFeatures
+LogPluginManager: Mounting Engine plugin EditorTRSGizmo
+LogPluginManager: Mounting Engine plugin EditorPerformance
+LogPluginManager: Mounting Engine plugin EditorTelemetry
+LogPluginManager: Mounting Engine plugin Fracture
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GeometryDataflow
+LogPluginManager: Mounting Engine plugin GeometryFlow
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin GizmoFramework
+LogPluginManager: Mounting Engine plugin GlobalConfigurationData
+LogPluginManager: Mounting Engine plugin HttpInsights
+LogPluginManager: Mounting Engine plugin Landmass
+LogPluginManager: Mounting Engine plugin LevelSequenceNavigatorBridge
+LogPluginManager: Mounting Engine plugin LocalizableMessage
+LogPluginManager: Mounting Engine plugin LowLevelNetTrace
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin MutableAssetUserData
+LogPluginManager: Mounting Engine plugin NFORDenoise
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin RuntimeTelemetry
+LogPluginManager: Mounting Engine plugin SequenceNavigator
+LogPluginManager: Mounting Engine plugin SkeletalReduction
+LogPluginManager: Mounting Engine plugin ToolPresets
+LogPluginManager: Mounting Engine plugin Water
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin UdpMessaging
+LogPluginManager: Mounting Engine plugin LauncherChunkInstaller
+LogPluginManager: Mounting Engine plugin InterchangeTests
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin VariantManager
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin GLTFExporter
+LogPluginManager: Mounting Engine plugin Takes
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin Paper2D
+LogPluginManager: Mounting Engine plugin AnimationData
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin ACLPlugin
+LogPluginManager: Mounting Engine plugin AnimatorKit
+LogPluginManager: Mounting Engine plugin BlendSpaceMotionAnalysis
+LogPluginManager: Mounting Engine plugin ControlRigModules
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin DeformerGraph
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin GameplayInsights
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin EaseCurveTool
+LogPluginManager: Mounting Engine plugin PhysicsControl
+LogPluginManager: Mounting Engine plugin RigLogic
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin TweeningUtils
+LogPluginManager: Mounting Engine plugin SkeletalMeshModelingTools
+LogPluginManager: Mounting Engine plugin BlueprintHeaderView
+LogPluginManager: Mounting Engine plugin BlueprintMaterialTextureNodes
+LogPluginManager: Mounting Engine plugin ConsoleVariables
+LogPluginManager: Mounting Engine plugin ChangelistReview
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin ColorGrading
+LogPluginManager: Mounting Engine plugin CurveEditorTools
+LogPluginManager: Mounting Engine plugin CryptoKeys
+LogPluginManager: Mounting Engine plugin EditorDebugTools
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin EngineAssetDefinitions
+LogPluginManager: Mounting Engine plugin FacialAnimation
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin MacGraphicsSwitching
+LogPluginManager: Mounting Engine plugin MeshLODToolset
+LogPluginManager: Mounting Engine plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting Engine plugin MaterialAnalyzer
+LogPluginManager: Mounting Engine plugin MaterialAssetWizard
+LogPluginManager: Mounting Engine plugin ModelingToolsEditorMode
+LogPluginManager: Mounting Engine plugin SequencerAnimTools
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin PluginBrowser
+LogPluginManager: Mounting Engine plugin SpeedTreeImporter
+LogPluginManager: Mounting Engine plugin StylusInput
+LogPluginManager: Mounting Engine plugin UVEditor
+LogPluginManager: Mounting Engine plugin UMGWidgetPreview
+LogPluginManager: Mounting Engine plugin Cascade
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin WorldPartitionHLODUtilities
+LogPluginManager: Mounting Engine plugin NiagaraInsights
+LogPluginManager: Mounting Engine plugin AlembicImporter
+LogPluginManager: Mounting Engine plugin NiagaraSimCaching
+LogPluginManager: Mounting Engine plugin NiagaraPreviewContent
+LogPluginManager: Mounting Engine plugin AndroidMedia
+LogPluginManager: Mounting Engine plugin AvfMedia
+LogPluginManager: Mounting Engine plugin ImgMedia
+LogPluginManager: Mounting Engine plugin MediaCompositing
+LogPluginManager: Mounting Engine plugin MediaPlate
+LogPluginManager: Mounting Engine plugin MediaPlayerEditor
+LogPluginManager: Mounting Engine plugin MP4Utilities
+LogPluginManager: Mounting Engine plugin TmvMedia
+LogPluginManager: Mounting Engine plugin WebMMedia
+LogPluginManager: Mounting Engine plugin WmfMedia
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin SequenceValidator
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin EOSShared
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin AutomatedPerfTestTools
+LogPluginManager: Mounting Engine plugin SQLiteCore
+LogPluginManager: Mounting Engine plugin XInputDevice
+LogPluginManager: Mounting Engine plugin ConcertMain
+LogPluginManager: Mounting Engine plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting Engine plugin InterchangeAxfAssets
+LogPluginManager: Mounting Engine plugin OnlineSubsystemIOS
+LogPluginManager: Mounting Engine plugin FileSandbox
+LogPluginManager: Mounting Engine plugin BaseCharacterFXEditor
+LogPluginManager: Mounting Engine plugin Scribble
+LogPluginManager: Mounting Engine plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting Engine plugin PortableObjectFileDataSource
+LogPluginManager: Mounting Engine plugin LightMixer
+LogPluginManager: Mounting Engine plugin ObjectMixer
+LogPluginManager: Mounting Engine plugin ConcertSyncClient
+LogPluginManager: Mounting Engine plugin ConcertSyncCore
+LogPluginManager: Mounting Engine plugin ConcertSharedSlate
+LogModuleManager: InternalLoadLibrary: 'XGEController' ('D:/ue/UE_5.8/Engine/Plugins/XGEController/Binaries/Win64/UnrealEditor-XGEController.dll')
+LogModuleManager: InternalLoadLibrary: 'PerforceSourceControl' ('D:/ue/UE_5.8/Engine/Plugins/Developer/PerforceSourceControl/Binaries/Win64/UnrealEditor-PerforceSourceControl.dll')
+LogModuleManager: InternalLoadLibrary: 'SourceControl' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SourceControl.dll')
+SourceControl: Revision control is disabled
+SourceControl: Revision control is disabled
+LogModuleManager: InternalLoadLibrary: 'PlasticSourceControl' ('D:/ue/UE_5.8/Engine/Plugins/Developer/PlasticSourceControl/Binaries/Win64/UnrealEditor-PlasticSourceControl.dll')
+SourceControl: Revision control is disabled
+LogModuleManager: InternalLoadLibrary: 'PlatformCrypto' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PlatformCrypto/Binaries/Win64/UnrealEditor-PlatformCrypto.dll')
+LogModuleManager: InternalLoadLibrary: 'PlatformCryptoTypes' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PlatformCrypto/Binaries/Win64/UnrealEditor-PlatformCryptoTypes.dll')
+LogModuleManager: InternalLoadLibrary: 'PlatformCryptoContext' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PlatformCrypto/Binaries/Win64/UnrealEditor-PlatformCryptoContext.dll')
+LogModuleManager: InternalLoadLibrary: 'PythonScriptPluginPreload' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PythonScriptPlugin/Binaries/Win64/UnrealEditor-PythonScriptPluginPreload.dll')
+LogInit: Running DelayedAutoRegister Phase EarliestPossiblePluginsLoaded
+LogModuleManager: InternalLoadLibrary: 'ChaosCloth' ('D:/ue/UE_5.8/Engine/Plugins/ChaosCloth/Binaries/Win64/UnrealEditor-ChaosCloth.dll')
+LogModuleManager: InternalLoadLibrary: 'PCGCompute' ('D:/ue/UE_5.8/Engine/Plugins/PCG/Binaries/Win64/UnrealEditor-PCGCompute.dll')
+LogModuleManager: InternalLoadLibrary: 'CompositeCore' ('D:/ue/UE_5.8/Engine/Plugins/Compositing/CompositeCore/Binaries/Win64/UnrealEditor-CompositeCore.dll')
+LogConfig: Applying CVar settings from Section [/Script/CompositeCore.CompositeCorePluginSettings] File [Engine]
+LogModuleManager: InternalLoadLibrary: 'InterchangeAssets' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Assets/Binaries/Win64/UnrealEditor-InterchangeAssets.dll')
+LogModuleManager: InternalLoadLibrary: 'NNEDenoiserShaders' ('D:/ue/UE_5.8/Engine/Plugins/NNE/NNEDenoiser/Binaries/Win64/UnrealEditor-NNEDenoiserShaders.dll')
+LogModuleManager: InternalLoadLibrary: 'ChunkDownloader' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ChunkDownloader/Binaries/Win64/UnrealEditor-ChunkDownloader.dll')
+LogModuleManager: InternalLoadLibrary: 'ExampleDeviceProfileSelector' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ExampleDeviceProfileSelector/Binaries/Win64/UnrealEditor-ExampleDeviceProfileSelector.dll')
+LogModuleManager: InternalLoadLibrary: 'ComputeFramework' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ComputeFramework/Binaries/Win64/UnrealEditor-ComputeFramework.dll')
+LogModuleManager: InternalLoadLibrary: 'HairStrandsCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/HairStrands/Binaries/Win64/UnrealEditor-HairStrandsCore.dll')
+LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=278MiB, MaxMemoryAvailable=42353MiB
+LogModuleManager: InternalLoadLibrary: 'WindowsDeviceProfileSelector' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/WindowsDeviceProfileSelector/Binaries/Win64/UnrealEditor-WindowsDeviceProfileSelector.dll')
+LogModuleManager: InternalLoadLibrary: 'GPUReshape' ('D:/ue/UE_5.8/Engine/Plugins/Developer/GPUReshape/Binaries/Win64/UnrealEditor-GPUReshape.dll')
+LogModuleManager: InternalLoadLibrary: 'PixWinPlugin' ('D:/ue/UE_5.8/Engine/Plugins/Developer/PixWinPlugin/Binaries/Win64/UnrealEditor-PixWinPlugin.dll')
+LogWindows: Failed to load 'WinPixGpuCapturer.dll' (GetLastError=126)
+LogWindows: File 'WinPixGpuCapturer.dll' does not exist
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogModuleManager: InternalLoadLibrary: 'RenderDocPlugin' ('D:/ue/UE_5.8/Engine/Plugins/Developer/RenderDocPlugin/Binaries/Win64/UnrealEditor-RenderDocPlugin.dll')
+LogConfig: Applying CVar settings from Section [/Script/RenderDocPlugin.RenderDocPluginSettings] File [Engine]
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogModuleManager: InternalLoadLibrary: 'Buoyancy' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/Buoyancy/Binaries/Win64/UnrealEditor-Buoyancy.dll')
+LogModuleManager: InternalLoadLibrary: 'NFORDenoise' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/NFORDenoise/Binaries/Win64/UnrealEditor-NFORDenoise.dll')
+LogNFORDenoise: NFORDenoise function starting up
+LogModuleManager: InternalLoadLibrary: 'RuntimeTelemetry' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/RuntimeTelemetry/Binaries/Win64/UnrealEditor-RuntimeTelemetry.dll')
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogModuleManager: InternalLoadLibrary: 'Analytics' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Analytics.dll')
+LogStudioTelemetry: Started StudioTelemetry Session
+LogModuleManager: InternalLoadLibrary: 'Water' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/Water/Binaries/Win64/UnrealEditor-Water.dll')
+LogModuleManager: InternalLoadLibrary: 'LauncherChunkInstaller' ('D:/ue/UE_5.8/Engine/Plugins/Portal/LauncherChunkInstaller/Binaries/Win64/UnrealEditor-LauncherChunkInstaller.dll')
+LogModuleManager: InternalLoadLibrary: 'DatasmithContent' ('D:/ue/UE_5.8/Engine/Plugins/Enterprise/DatasmithContent/Binaries/Win64/UnrealEditor-DatasmithContent.dll')
+LogModuleManager: InternalLoadLibrary: 'VariantManagerContent' ('D:/ue/UE_5.8/Engine/Plugins/Enterprise/VariantManagerContent/Binaries/Win64/UnrealEditor-VariantManagerContent.dll')
+LogModuleManager: InternalLoadLibrary: 'GLTFExporter' ('D:/ue/UE_5.8/Engine/Plugins/Enterprise/GLTFExporter/Binaries/Win64/UnrealEditor-GLTFExporter.dll')
+LogModuleManager: InternalLoadLibrary: 'AISupportModule' ('D:/ue/UE_5.8/Engine/Plugins/AI/AISupport/Binaries/Win64/UnrealEditor-AISupportModule.dll')
+LogModuleManager: InternalLoadLibrary: 'ACLPlugin' ('D:/ue/UE_5.8/Engine/Plugins/Animation/ACLPlugin/Binaries/Win64/UnrealEditor-ACLPlugin.dll')
+LogModuleManager: InternalLoadLibrary: 'OptimusSettings' ('D:/ue/UE_5.8/Engine/Plugins/Animation/DeformerGraph/Binaries/Win64/UnrealEditor-OptimusSettings.dll')
+LogModuleManager: InternalLoadLibrary: 'NiagaraShader' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraShader.dll')
+LogModuleManager: InternalLoadLibrary: 'NiagaraVertexFactories' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraVertexFactories.dll')
+LogModuleManager: InternalLoadLibrary: 'ExrReaderGpu' ('D:/ue/UE_5.8/Engine/Plugins/Media/ImgMedia/Binaries/Win64/UnrealEditor-ExrReaderGpu.dll')
+LogModuleManager: InternalLoadLibrary: 'TmvMediaShaders' ('D:/ue/UE_5.8/Engine/Plugins/Media/TmvMedia/Binaries/Win64/UnrealEditor-TmvMediaShaders.dll')
+LogModuleManager: InternalLoadLibrary: 'WmfMedia' ('D:/ue/UE_5.8/Engine/Plugins/Media/WmfMedia/Binaries/Win64/UnrealEditor-WmfMedia.dll')
+LogModuleManager: InternalLoadLibrary: 'Media' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Media.dll')
+LogModuleManager: InternalLoadLibrary: 'EOSShared' ('D:/ue/UE_5.8/Engine/Plugins/Online/EOSShared/Binaries/Win64/UnrealEditor-EOSShared.dll')
+LogEOSShared: Loaded "D:/ue/UE_5.8/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+LogEOSShared: FEOSSDKManager::Initialize Initializing EOSSDK Version:1.19.2.1-58105819
+LogModuleManager: InternalLoadLibrary: 'OnlineServicesInterface' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineServices/Binaries/Win64/UnrealEditor-OnlineServicesInterface.dll')
+LogModuleManager: InternalLoadLibrary: 'OnlineServicesCommon' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineServices/Binaries/Win64/UnrealEditor-OnlineServicesCommon.dll')
+LogModuleManager: InternalLoadLibrary: 'OnlineServicesCommonEngineUtils' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineServices/Binaries/Win64/UnrealEditor-OnlineServicesCommonEngineUtils.dll')
+LogModuleManager: InternalLoadLibrary: 'OnlineSubsystem' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineSubsystem/Binaries/Win64/UnrealEditor-OnlineSubsystem.dll')
+LogModuleManager: InternalLoadLibrary: 'HTTP' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-HTTP.dll')
+LogModuleManager: InternalLoadLibrary: 'SSL' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SSL.dll')
+LogInit: Using libcurl 8.15.0
+LogInit:  - built for Windows
+LogInit:  - supports SSL with OpenSSL/1.1.1t
+LogInit:  - supports HTTP deflate (compression) using libz 1.3
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_TLSAUTH_SRP
+LogInit:      CURL_VERSION_HTTP2
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - CVarHttpReuseConnectionEnabled = true  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: CreateHttpThread using FCurlMultiPollEventLoopHttpThread
+LogInit: Creating http thread with maximum 251 concurrent requests
+LogModuleManager: InternalLoadLibrary: 'XMPP' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-XMPP.dll')
+LogModuleManager: InternalLoadLibrary: 'WebSockets' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WebSockets.dll')
+LogModuleManager: InternalLoadLibrary: 'OnlineSubsystemNULL' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineSubsystemNull/Binaries/Win64/UnrealEditor-OnlineSubsystemNull.dll')
+LogModuleManager: InternalLoadLibrary: 'Sockets' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Sockets.dll')
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: Created online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+LogModuleManager: InternalLoadLibrary: 'OnlineSubsystemUtils' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineSubsystemUtils/Binaries/Win64/UnrealEditor-OnlineSubsystemUtils.dll')
+LogModuleManager: InternalLoadLibrary: 'OnlineBlueprintSupport' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineSubsystemUtils/Binaries/Win64/UnrealEditor-OnlineBlueprintSupport.dll')
+LogModuleManager: InternalLoadLibrary: 'InterchangeAxFAssets' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/InterchangeAxF/Assets/Binaries/Win64/UnrealEditor-InterchangeAxFAssets.dll')
+LogInit: ExecutableName: UnrealEditor.exe
+LogInit: Build: ++UE5+Release-5.8-CL-58902052
+LogInit: Platform=WindowsEditor
+LogInit: MachineId=84cc367142d3dea09e3802a2ded5cbac
+LogInit: DeviceId=
+LogInit: Engine Version: 5.8.4-58902052+++UE5+Release-5.8
+LogInit: Compatible Engine Version: 5.8.0-55116800+++UE5+Release-5.8
+LogInit: Net CL: 55116800
+LogInit: OS: Windows 10 (21H2) [10.0.19044.3324] (), CPU: Intel(R) Core(TM) Ultra 7 255HX, GPU: GameViewer Virtual Display Adapter
+LogInit: CPU Model ID: 6c62, microcode revision: 11b
+LogInit: Compiled (64-bit): Oct  6 2026 00:34:06
+LogInit: Architecture: x64
+LogInit: Compiled with Visual C++: 19.44.35229.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.8
+LogInit: Command Line: -RenderOffscreen -ForceRes -ResX=1920 -ResY=1080 -nosplash -nosound -unattended -s7 -ExecCmds="world.freemodelshot S13.1_FreeModels 700 1" -log -abslog=E:\gameset\build\s13.1\shot-s7.log -game
+LogInit: Base Directory: D:/ue/UE_5.8/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogInit: This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+LogDevObjectVersion: Number of dev versions registered: 36
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 49
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 268
+LogDevObjectVersion:   FortniteValkyrie (8DBC2C5B-54A7-43E0-A768-FCBB7DA29060): 8
+LogDevObjectVersion:   FortniteSeason (5B4C06B7-2463-4AF8-805B-BF70CDF5D0DD): 15
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 20
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 11
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 123
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 68
+LogDevObjectVersion:   UE5-SpecialProject (59DA5D52-1232-4948-B878-597870B8E98B): 9
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   Dev-NaniteResearch (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogDevObjectVersion:   Dev-ComputeFramework (6304A3E7-0059-4F59-8CFC-21BD7721FD4E): 0
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC.
+LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+LogInit: Object subsystem initialized
+LogConfig: Set CVar [[con.DebugEarlyDefault:1]]
+LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:176][  0]LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:176][  0]LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+[2026.11.16-18.50.37:176][  0]LogConfig: Set CVar [[r.setres:1280x720]]
+[2026.11.16-18.50.37:176][  0]LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+[2026.11.16-18.50.37:177][  0]LogConfig: Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.11.16-18.50.37:177][  0]LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+[2026.11.16-18.50.37:177][  0]LogConfig: CVar [[r.Occlusion.SingleRHIThreadStall:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:177][  0]LogConfig: Set CVar [[r.Nanite.Streaming.ReservedResources:1]]
+[2026.11.16-18.50.37:177][  0]LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - dummy variable created
+[2026.11.16-18.50.37:177][  0]LogConfig: CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]] deferred - dummy variable created
+[2026.11.16-18.50.37:178][  0]LogConfig: Set CVar [[r.PSOPrecache.GlobalShaders:1]]
+[2026.11.16-18.50.37:178][  0]LogConfig: Set CVar [[r.VRS.EnableSoftware:1]]
+[2026.11.16-18.50.37:179][  0]LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
+[2026.11.16-18.50.37:180][  0]LogConfig: Set CVar [[r.ReflectionCapture.Runtime:1]]
+[2026.11.16-18.50.37:180][  0]LogConfig: Set CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.11.16-18.50.37:180][  0]LogConfig: Set CVar [[r.VolumetricFog:0]]
+[2026.11.16-18.50.37:180][  0]LogConfig: Set CVar [[r.VolumetricCloud:0]]
+[2026.11.16-18.50.37:180][  0]LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:181][  0]LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:181][  0]LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+[2026.11.16-18.50.37:181][  0]LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+[2026.11.16-18.50.37:181][  0]LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+[2026.11.16-18.50.37:181][  0]LogConfig: CVar [[r.Occlusion.SingleRHIThreadStall:1]] deferred - dummy variable created
+[2026.11.16-18.50.37:182][  0]LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - dummy variable created
+[2026.11.16-18.50.37:183][  0]LogConfig: CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]] deferred - dummy variable created
+[2026.11.16-18.50.37:183][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2026.11.16-18.50.37:183][  0]LogConfig: CVar [[VisualizeCalibrationColorMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationColor.PPM_DefaultCalibrationColor]] deferred - dummy variable created
+[2026.11.16-18.50.37:183][  0]LogConfig: CVar [[VisualizeCalibrationGrayscaleMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale.PPM_DefaultCalibrationGrayscale]] deferred - dummy variable created
+[2026.11.16-18.50.37:183][  0]LogConfig: Set CVar [[r.GPUCrashDebugging:0]]
+[2026.11.16-18.50.37:183][  0]LogConfig: CVar [[MaxSkinBones:(Default=65536,PerPlatform=(("Mobile", 256)))]] deferred - dummy variable created
+[2026.11.16-18.50.37:183][  0]LogConfig: Set CVar [[r.Shaders.RemoveUnusedInterpolators:1]]
+[2026.11.16-18.50.37:183][  0]LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
+[2026.11.16-18.50.37:183][  0]LogConfig: Set CVar [[r.Substrate.RoughDiffuse:1]]
+[2026.11.16-18.50.37:184][  0]LogConfig: Set CVar [[r.Substrate.ShadingQuality:1]]
+[2026.11.16-18.50.37:184][  0]LogConfig: Set CVar [[r.Substrate.TileCoord8bits:0]]
+[2026.11.16-18.50.37:184][  0]LogConfig: Set CVar [[r.Substrate.Glints:1]]
+[2026.11.16-18.50.37:184][  0]LogConfig: Set CVar [[r.Substrate.ClosuresPerPixel:4]]
+[2026.11.16-18.50.37:184][  0]LogConfig: Set CVar [[r.Refraction.Blur:1]]
+[2026.11.16-18.50.37:185][  0]LogConfig: Set CVar [[r.DynamicGlobalIlluminationMethod:0]]
+[2026.11.16-18.50.37:185][  0]LogConfig: Set CVar [[r.ReflectionMethod:2]]
+[2026.11.16-18.50.37:185][  0]LogConfig: Set CVar [[r.Shadow.Virtual.Enable:0]]
+[2026.11.16-18.50.37:185][  0]LogConfig: Set CVar [[r.Nanite.ProjectEnabled:0]]
+[2026.11.16-18.50.37:185][  0]LogConfig: Set CVar [[r.RayTracing:0]]
+[2026.11.16-18.50.37:186][  0]LogConfig: Set CVar [[r.GenerateMeshDistanceFields:0]]
+[2026.11.16-18.50.37:186][  0]LogConfig: Set CVar [[r.DefaultFeature.Bloom:1]]
+[2026.11.16-18.50.37:186][  0]LogConfig: Set CVar [[r.DefaultFeature.AmbientOcclusion:1]]
+[2026.11.16-18.50.37:187][  0]LogConfig: Set CVar [[r.DefaultFeature.AmbientOcclusionStaticFraction:0]]
+[2026.11.16-18.50.37:187][  0]LogConfig: Set CVar [[r.DefaultFeature.MotionBlur:0]]
+[2026.11.16-18.50.37:187][  0]LogConfig: Set CVar [[r.SupportSkyAtmosphereAffectsHeightFog:1]]
+[2026.11.16-18.50.37:187][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2026.11.16-18.50.37:187][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2026.11.16-18.50.37:187][  0]LogConfig: Set CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.11.16-18.50.37:188][  0]LogConfig: Set CVar [[s.AsyncLoadingThreadEnabled:1]]
+[2026.11.16-18.50.37:189][  0]LogConfig: Set CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.11.16-18.50.37:189][  0]LogConfig: Set CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.11.16-18.50.37:189][  0]LogConfig: Set CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.11.16-18.50.37:190][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.11.16-18.50.37:191][  0]LogConfig: Set CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.11.16-18.50.37:191][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.11.16-18.50.37:191][  0]LogConfig: CVar [[s.MaxPackageSummarySize:16384]] deferred - dummy variable created
+[2026.11.16-18.50.37:191][  0]LogConfig: Set CVar [[s.FlushStreamingOnExit:1]]
+[2026.11.16-18.50.37:191][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__SoundBase]] deferred - dummy variable created
+[2026.11.16-18.50.37:192][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__MaterialInterface]] deferred - dummy variable created
+[2026.11.16-18.50.37:192][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__DeviceProfileManager]] deferred - dummy variable created
+[2026.11.16-18.50.37:192][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2026.11.16-18.50.37:193][  0]LogConfig: Set CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.11.16-18.50.37:193][  0]LogConfig: Set CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.11.16-18.50.37:194][  0]LogConfig: Set CVar [[gc.AllowParallelGC:1]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.CreateGCClusters:1]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.MinGCClusterSize:5]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.AssetClustreringEnabled:0]]
+[2026.11.16-18.50.37:195][  0]LogConfig: Set CVar [[gc.ActorClusteringEnabled:0]]
+[2026.11.16-18.50.37:196][  0]LogConfig: Set CVar [[gc.VerifyUObjectsAreNotFGCObjects:0]]
+[2026.11.16-18.50.37:196][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2026.11.16-18.50.37:196][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Average",ToolTip="Simulates average internet conditions")]] deferred - dummy variable created
+[2026.11.16-18.50.37:196][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Bad",ToolTip="Simulates laggy internet conditions")]] deferred - dummy variable created
+[2026.11.16-18.50.37:196][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="BufferBloat",ToolTip="Simulates a connection affected by buffer bloat (in and out)")]] deferred - dummy variable created
+[2026.11.16-18.50.37:196][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [Engine]
+[2026.11.16-18.50.37:196][  0]LogConfig: CVar [[DefaultASTCQualityBySpeed:2]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[DefaultASTCQualityBySize:3]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[DefaultASTCQualityBySizeHQ:4]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:WidgetBlueprint]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GroupActor]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MetaData]] deferred - dummy variable created
+[2026.11.16-18.50.37:197][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ObjectRedirector]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NavMeshRenderingComponent]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ReflectionCaptureComponent]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:TextRenderComponent]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:Font]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MaterialExpression]] deferred - dummy variable created
+[2026.11.16-18.50.37:198][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraEmitter]] deferred - dummy variable created
+[2026.11.16-18.50.37:199][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraScript]] deferred - dummy variable created
+[2026.11.16-18.50.37:200][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleEmitter]] deferred - dummy variable created
+[2026.11.16-18.50.37:200][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleLODLevel]] deferred - dummy variable created
+[2026.11.16-18.50.37:200][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleModule]] deferred - dummy variable created
+[2026.11.16-18.50.37:201][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SubUVAnimation]] deferred - dummy variable created
+[2026.11.16-18.50.37:201][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SoundNode]] deferred - dummy variable created
+[2026.11.16-18.50.37:201][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GameplayEffectUIData]] deferred - dummy variable created
+[2026.11.16-18.50.37:201][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:AmbientSound]] deferred - dummy variable created
+[2026.11.16-18.50.37:202][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:WidgetBlueprint]] deferred - dummy variable created
+[2026.11.16-18.50.37:202][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:GroupActor]] deferred - dummy variable created
+[2026.11.16-18.50.37:202][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MetaData]] deferred - dummy variable created
+[2026.11.16-18.50.37:202][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:ObjectRedirector]] deferred - dummy variable created
+[2026.11.16-18.50.37:202][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.AllowStaticLighting]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.MaterialEditor.LWCTruncateMode]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.VelocityOutputPass]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.SelectiveBasePassOutputs]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.DBuffer]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.Mobile.DBuffer]] deferred - dummy variable created
+[2026.11.16-18.50.37:203][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Symbols]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.GenerateSymbols]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.WriteSymbols]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.AllowUniqueSymbols]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.ExtraData]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Optimize]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.CompileShadersForDevelopment]] deferred - dummy variable created
+[2026.11.16-18.50.37:204][  0]LogConfig: CVar [[VersionedIntRValues:r.MobileHDR]] deferred - dummy variable created
+[2026.11.16-18.50.37:205][  0]LogConfig: CVar [[VersionedIntRValues:r.UsePreExposure]] deferred - dummy variable created
+[2026.11.16-18.50.37:205][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resx="1920"
+[2026.11.16-18.50.37:205][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resy="1080"
+[2026.11.16-18.50.37:205][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.SkeletalMeshLODBias:0]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.ViewDistanceScale:1.0]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.FXAA.Quality:4]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TemporalAA.Quality:2]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TSR.History.R11G11B10:1]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TSR.History.ScreenPercentage:200]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TSR.History.UpdateQuality:3]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TSR.ShadingRejection.Flickering:1]]
+[2026.11.16-18.50.37:205][  0]LogConfig: Set CVar [[r.TSR.RejectionAntiAliasingQuality:2]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.TSR.ReprojectionField:1]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.TSR.Resurrection:1]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.LightFunctionQuality:1]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.ShadowQuality:5]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.11.16-18.50.37:206][  0]LogConfig: Set CVar [[r.Shadow.MaxResolution:2048]]
+[2026.11.16-18.50.37:207][  0]LogConfig: Set CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.11.16-18.50.37:207][  0]LogConfig: Set CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.11.16-18.50.37:207][  0]LogConfig: Set CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.11.16-18.50.37:208][  0]LogConfig: Set CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.11.16-18.50.37:208][  0]LogConfig: Set CVar [[r.DistanceFieldShadowing:1]]
+[2026.11.16-18.50.37:208][  0]LogConfig: Set CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.11.16-18.50.37:208][  0]LogConfig: Set CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.CapsuleShadows:1]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:4096]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:-1.5]]
+[2026.11.16-18.50.37:210][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving:-1.5]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocal:0.0]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocalMoving:1.0]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountDirectional:8]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayDirectional:4]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountLocal:8]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayLocal:4]]
+[2026.11.16-18.50.37:211][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MarkCoarsePagesLocal:1]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.NumSamplesPerPixel:4]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.DownsampleMode:2]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.ScreenTraces.Quality:1]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.FrontLayerTranslucency.Allow:1]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.FrontLayerTranslucency.SpecularOnly:1]]
+[2026.11.16-18.50.37:212][  0]LogConfig: Set CVar [[r.MegaLights.FrontLayerTranslucency.SoftShadows:0]]
+[2026.11.16-18.50.37:213][  0]LogConfig: Set CVar [[r.MegaLights.FrontLayerTranslucency.TexturedRectLights:0]]
+[2026.11.16-18.50.37:213][  0]LogConfig: Set CVar [[r.MegaLights.Spatial.UseHistorySpatialVariance:1]]
+[2026.11.16-18.50.37:213][  0]LogConfig: Set CVar [[r.MegaLights.Volume.GridPixelSize:8]]
+[2026.11.16-18.50.37:213][  0]LogConfig: Set CVar [[r.MegaLights.Volume.GridSizeZ:128]]
+[2026.11.16-18.50.37:214][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2026.11.16-18.50.37:214][  0]LogConfig: Set CVar [[r.DistanceFieldAO:1]]
+[2026.11.16-18.50.37:214][  0]LogConfig: Set CVar [[r.SkylightIntensityMultiplier:1.0]]
+[2026.11.16-18.50.37:214][  0]LogConfig: Set CVar [[r.AOQuality:2]]
+[2026.11.16-18.50.37:214][  0]LogConfig: Set CVar [[r.Lumen.DiffuseIndirect.Allow:1]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.Lumen.FinalGatherMethod:1]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.LumenScene.SurfaceCache.AtlasSize:4096]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.LumenScene.SurfaceCache.CardTexelDensityScale:100]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.LumenScene.SurfaceCache.CardMinResolution:2]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.LumenScene.SurfaceCache.CardMaxResolution:512]]
+[2026.11.16-18.50.37:215][  0]LogConfig: Set CVar [[r.LumenScene.DirectLighting.MaxLightsPerTile:8]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.LumenScene.DirectLighting.UpdateFactor:32]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.UpdateFactor:64]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.ProbeSpacing:4]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:4]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.Lumen.TraceMeshSDFs.Allow:1]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution:32]]
+[2026.11.16-18.50.37:216][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget:150]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:16]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.NumAdaptiveProbes:8]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TracingOctahedronResolution:8]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:0]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.StochasticInterpolation:0]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.FullResolutionJitterWidth:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TwoSidedFoliageBackfaceDiffuse:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal.FullResDepth:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.SliceCount:2]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.HZB:0]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.ForegroundSampleRejectPower:1]]
+[2026.11.16-18.50.37:217][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.FoliageOcclusionStrength:.7]]
+[2026.11.16-18.50.37:218][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:32]]
+[2026.11.16-18.50.37:219][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TraceFromVolume:1]]
+[2026.11.16-18.50.37:219][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.ShareRadianceCacheWithOpaque:0]]
+[2026.11.16-18.50.37:219][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.SpatialFilter:1]]
+[2026.11.16-18.50.37:219][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TracingOctahedronResolution:3]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.ProbeResolution:8]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.GridResolution:24]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.NumProbesToTraceBudget:100]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.Lumen.HardwareRayTracing.HitLighting.Allowed:1]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.RayTracing.Scene.BuildMode:1]]
+[2026.11.16-18.50.37:220][  0]LogConfig: Set CVar [[r.RayTracing.Geometry.SkeletalMeshes:1]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.MeshCardRepresentation.SkeletalMesh:1]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.RayTracing.DynamicGeometry.MaxUpdatePrimitivesPerFrame:-1]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.SSR.Quality:3]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.Lumen.Reflections.Allow:1]]
+[2026.11.16-18.50.37:221][  0]LogConfig: Set CVar [[r.Lumen.Reflections.DownsampleFactor:1]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.Reflections.MaxRoughnessToTraceForFoliage:0.4]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.MaxRoughnessToEvaluateRoughSpecularForFoliage:0.8]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.NumSamples:5]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.MinWeight:0]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:1]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Enable:0]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.MotionBlurQuality:4]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.MotionBlur.HalfResGather:0]]
+[2026.11.16-18.50.37:223][  0]LogConfig: Set CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.DepthOfFieldQuality:2]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.RenderTargetPoolMin:400]]
+[2026.11.16-18.50.37:224][  0]LogConfig: Set CVar [[r.LensFlareQuality:2]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.SceneColorFringeQuality:1]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.EyeAdaptationQuality:2]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.BloomQuality:5]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.Bloom.ScreenPercentage:50.000]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.FastBlurThreshold:100]]
+[2026.11.16-18.50.37:225][  0]LogConfig: Set CVar [[r.Upscale.Quality:3]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.LightShaftQuality:1]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.Filter.SizeScale:1]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.LUT.Shaper:0]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.LUT.Size:32]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.Tonemapper.Quality:5]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.DOF.Gather.ResolutionDivisor:2         ; lower gathering resolution]]
+[2026.11.16-18.50.37:226][  0]LogConfig: Set CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.11.16-18.50.37:227][  0]LogConfig: Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.11.16-18.50.37:228][  0]LogConfig: Set CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.11.16-18.50.37:229][  0]LogConfig: Set CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.11.16-18.50.37:229][  0]LogConfig: Set CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.11.16-18.50.37:229][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.Streaming.MipBias:0]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.Streaming.Boost:1]]
+[2026.11.16-18.50.37:230][  0]LogConfig: Set CVar [[r.MaxAnisotropy:8]]
+[2026.11.16-18.50.37:231][  0]LogConfig: Set CVar [[r.VT.MaxAnisotropy:8]]
+[2026.11.16-18.50.37:231][  0]LogConfig: Set CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.11.16-18.50.37:231][  0]LogConfig: Set CVar [[r.Streaming.PoolSize:1000]]
+[2026.11.16-18.50.37:231][  0]LogConfig: Set CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.11.16-18.50.37:231][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2026.11.16-18.50.37:231][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolume.Dim:64]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.RefractionQuality:2]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.SceneColorFormat:4]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.DetailMode:3]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolume.Blur:1]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.11.16-18.50.37:232][  0]LogConfig: Set CVar [[r.SSS.Scale:1]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.SSS.SampleSet:2]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.SSS.Quality:1]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.SSS.HalfRes:0]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.SSGI.Quality:3]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.11.16-18.50.37:233][  0]LogConfig: Set CVar [[r.ParticleLightQuality:2]]
+[2026.11.16-18.50.37:234][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.11.16-18.50.37:234][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.11.16-18.50.37:234][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.11.16-18.50.37:235][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.11.16-18.50.37:235][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.11.16-18.50.37:235][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.11.16-18.50.37:236][  0]LogConfig: Set CVar [[r.Fog.SeparateComposition:-1	; Allow fog separate composition when FSSS is enabled.]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[fx.Niagara.QualityLevel:3]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[r.Refraction.OffsetQuality:1]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.Allowed:1]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.DownsampleFactor:2]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.MaxStepCount:256]]
+[2026.11.16-18.50.37:237][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.Shadows.Resolution:512]]
+[2026.11.16-18.50.37:238][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.Shadows.Precision:0]]
+[2026.11.16-18.50.37:238][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.UseExistenceMask:0]]
+[2026.11.16-18.50.37:238][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2026.11.16-18.50.37:238][  0]LogConfig: Set CVar [[foliage.DensityScale:1.0]]
+[2026.11.16-18.50.37:238][  0]LogConfig: Set CVar [[grass.DensityScale:1.0]]
+[2026.11.16-18.50.37:238][  0]LogConfig: CVar [[pcg.Quality:3]] deferred - dummy variable created
+[2026.11.16-18.50.37:239][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2026.11.16-18.50.37:239][  0]LogConfig: Set CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.11.16-18.50.37:239][  0]LogConfig: Set CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.11.16-18.50.37:240][  0]LogConfig: Set CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.11.16-18.50.37:240][  0]LogConfig: Set CVar [[r.AnisotropicMaterials:1]]
+[2026.11.16-18.50.37:241][  0]LogConfig: Applying CVar settings from Section [LandscapeQuality@3] File [Scalability]
+[2026.11.16-18.50.37:241][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.11.16-18.50.37:241][  0]LogHAL: Display: Platform has ~ 32 GB [33673961472 / 34359738368 / 32], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.11.16-18.50.37:241][  0]LogDeviceProfileManager: Going up to parent DeviceProfile [Windows]
+[2026.11.16-18.50.37:241][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.11.16-18.50.37:241][  0]LogDeviceProfileManager: Pushing Device Profile CVar: [[UI.SlateSDFText.RasterizationMode:Bitmap -> Msdf]]
+[2026.11.16-18.50.37:242][  0]LogDeviceProfileManager: Pushing Device Profile CVar: [[UI.SlateSDFText.ResolutionLevel:2 -> 2]]
+[2026.11.16-18.50.37:242][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.11.16-18.50.37:242][  0]LogConfig: Set CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.11.16-18.50.37:242][  0]LogConfig: Set CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.11.16-18.50.37:242][  0]LogConfig: Applying CVar settings from Section [Startup_Windows] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.11.16-18.50.37:242][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2026.11.16-18.50.37:242][  0]LogConfig: Set CVar [[WindowsApplication.UseWorkerThreadForRawInput:0]]
+[2026.11.16-18.50.37:242][  0]LogConfig: Set CVar [[r.PSOPrecache.KeepInMemoryForActiveMaterials:1]]
+[2026.11.16-18.50.37:242][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [E:/gameset/Saved/Config/WindowsEditor/Editor.ini]
+[2026.11.16-18.50.37:243][  0]LogConfig: Set CVar [[SplineComponent.OnlyUpdateActiveSpline:0]]
+[2026.11.16-18.50.37:243][  0]LogInit: Computer: DESKTOP-HU9RGCA
+[2026.11.16-18.50.37:243][  0]LogInit: User: user
+[2026.11.16-18.50.37:243][  0]LogInit: CPU Page size=4096, Cores=20
+[2026.11.16-18.50.37:244][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.11.16-18.50.37:244][  0]LogInit: Gaming Handheld Device: 0
+[2026.11.16-18.50.37:244][  0]LogMemory: Process is running as part of a Windows Job with separate resource limits
+[2026.11.16-18.50.37:245][  0]LogMemory: Memory total: Physical=31.4GB (32GB approx) Virtual=41.4GB
+[2026.11.16-18.50.37:245][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.11.16-18.50.37:245][  0]LogMemory: Process Physical Memory: 578.51 MB used, 578.52 MB peak
+[2026.11.16-18.50.37:245][  0]LogMemory: Process Virtual Memory: 543.64 MB used, 543.64 MB peak
+[2026.11.16-18.50.37:246][  0]LogMemory: Physical Memory: 23076.07 MB used,  9037.92 MB free, 32113.99 MB total
+[2026.11.16-18.50.37:246][  0]LogMemory: Virtual Memory: 31804.64 MB used,  10549.36 MB free, 42353.99 MB total
+[2026.11.16-18.50.37:246][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.11.16-18.50.37:246][  0]LogModuleManager: InternalLoadLibrary: 'IoStoreOnDemandCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-IoStoreOnDemandCore.dll')
+[2026.11.16-18.50.37:246][  0]LogModuleManager: InternalLoadLibrary: 'BandwidthDebugDelegates' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-BandwidthDebugDelegates.dll')
+[2026.11.16-18.50.37:247][  0]LogModuleManager: InternalLoadLibrary: 'ClientBandwidthDebugVisualizer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ClientBandwidthDebugVisualizer.dll')
+[2026.11.16-18.50.37:247][  0]LogModuleManager: InternalLoadLibrary: 'BandwidthMeasurementTool' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-BandwidthMeasurementTool.dll')
+[2026.11.16-18.50.37:247][  0]LogModuleManager: InternalLoadLibrary: 'DownlinkBandwidthManager' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DownlinkBandwidthManager.dll')
+[2026.11.16-18.50.37:247][  0]LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.11.16-18.50.37:247][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.11.16-18.50.37:248][  0]LogModuleManager: InternalLoadLibrary: 'WindowsPlatformFeatures' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WindowsPlatformFeatures.dll')
+[2026.11.16-18.50.37:248][  0]LogModuleManager: InternalLoadLibrary: 'GameplayMediaEncoder' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GameplayMediaEncoder.dll')
+[2026.11.16-18.50.37:248][  0]LogModuleManager: InternalLoadLibrary: 'AVEncoder' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AVEncoder.dll')
+[2026.11.16-18.50.37:248][  0]LogModuleManager: InternalLoadLibrary: 'Chaos' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Chaos.dll')
+[2026.11.16-18.50.37:248][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GeometryCore.dll')
+[2026.11.16-18.50.37:248][  0]LogSpline: Registered spline type: TypeId=0x54E3AD22, Impl=MultiSpline, Value=Vector
+[2026.11.16-18.50.37:250][  0]LogModuleManager: InternalLoadLibrary: 'ChaosSolverEngine' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ChaosSolverEngine.dll')
+[2026.11.16-18.50.37:250][  0]LogChaosDD: Chaos Debug Draw Startup
+[2026.11.16-18.50.37:250][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2026.11.16-18.50.37:251][  0]LogInit: Using OS detected language (zh-CN).
+[2026.11.16-18.50.37:251][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.11.16-18.50.37:251][  0]LogTextLocalizationManager: No specific localization for 'zh-CN' exists, so 'zh-Hans' will be used for the language.
+[2026.11.16-18.50.37:396][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Editor/zh/Editor.locres' could not be opened for reading!
+[2026.11.16-18.50.37:396][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Keywords/zh/Keywords.locres' could not be opened for reading!
+[2026.11.16-18.50.37:397][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Category/zh/Category.locres' could not be opened for reading!
+[2026.11.16-18.50.37:398][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/ToolTips/zh/ToolTips.locres' could not be opened for reading!
+[2026.11.16-18.50.37:398][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/PropertyNames/zh/PropertyNames.locres' could not be opened for reading!
+[2026.11.16-18.50.37:398][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/zh/Engine.locres' could not be opened for reading!
+[2026.11.16-18.50.37:399][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/zh/OnlineSubsystem.locres' could not be opened for reading!
+[2026.11.16-18.50.37:399][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/zh/OnlineSubsystemUtils.locres' could not be opened for reading!
+[2026.11.16-18.50.37:399][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/IOS/OnlineSubsystemIOS/Content/Localization/OnlineSubsystemIOS/zh/OnlineSubsystemIOS.locres' could not be opened for reading!
+[2026.11.16-18.50.37:400][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Content/Localization/OnlineSubsystemGooglePlay/zh/OnlineSubsystemGooglePlay.locres' could not be opened for reading!
+[2026.11.16-18.50.37:456][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.11.16-18.50.37:458][  0]LogModuleManager: InternalLoadLibrary: 'Settings' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Settings.dll')
+[2026.11.16-18.50.37:458][  0]LogModuleManager: InternalLoadLibrary: 'InputCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-InputCore.dll')
+[2026.11.16-18.50.37:458][  0]LogSlate: New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+[2026.11.16-18.50.37:458][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.11.16-18.50.37:480][  0]LogInit: Running DelayedAutoRegister Phase PreRHIInit
+[2026.11.16-18.50.37:732][  0]LogRHI: Using Default RHI: D3D12
+[2026.11.16-18.50.37:733][  0]LogRHI: Using Highest Feature Level of D3D12: SM5
+[2026.11.16-18.50.37:733][  0]LogRHI: Loading RHI module D3D12RHI
+[2026.11.16-18.50.37:734][  0]LogModuleManager: InternalLoadLibrary: 'D3D12RHI' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-D3D12RHI.dll')
+[2026.11.16-18.50.37:734][  0]LogD3D12RHI: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+[2026.11.16-18.50.37:734][  0]LogRHI: Checking if RHI D3D12 with Feature Level SM5 is supported by your system.
+[2026.11.16-18.50.37:735][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 Laptop GPU (VendorId: 10de, DeviceId: 2d59, SubSysId: 3ac81043, Revision: 00a1
+[2026.11.16-18.50.37:735][  0]LogD3D12RHI:   Max supported Feature Level 12_2, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+[2026.11.16-18.50.37:736][  0]LogD3D12RHI:   Adapter has 7899MB of dedicated video memory, 0MB of dedicated system memory, and 18304MB of shared system memory, 1 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:false
+[2026.11.16-18.50.37:736][  0]LogD3D12RHI:   Driver Version: 621.24 (internal:32.0.16.2124, unified:621.24)
+[2026.11.16-18.50.37:736][  0]LogD3D12RHI:      Driver Date: 11-7-2026
+[2026.11.16-18.50.37:752][  0]LogD3D12RHI: Intel Extensions Framework enabled (version: 4.8.0).
+[2026.11.16-18.50.37:752][  0]LogD3D12RHI: Intel Extensions Framework unloaded
+[2026.11.16-18.50.37:752][  0]LogD3D12RHI: Found D3D12 adapter 1: Intel(R) Graphics (VendorId: 8086, DeviceId: 7d67, SubSysId: 3ac81043, Revision: 0006
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:   Max supported Feature Level 12_1, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:   Adapter has 128MB of dedicated video memory, 0MB of dedicated system memory, and 18304MB of shared system memory, 0 output[s], TileBased:false UMA:true CacheCoherentUMA:false GPU Upload Heaps:false
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:   Driver Version: 32.0.101.8826 (internal:32.0.101.8826, unified:101.8826)
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:      Driver Date: 5-29-2026
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI: Found D3D12 adapter 2: Microsoft Basic Render Driver (VendorId: 1414, DeviceId: 008c, SubSysId: 0000, Revision: 0000
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:   Max supported Feature Level 12_1, shader model 6.2, binding tier 3, wave ops supported, atomic64 unsupported
+[2026.11.16-18.50.37:753][  0]LogD3D12RHI:   Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 18304MB of shared system memory, 0 output[s], TileBased:false UMA:true CacheCoherentUMA:true GPU Upload Heaps:false
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI:   D3D10Warp Version: 10.0.19041.2788
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI: Found D3D12 adapter 3: NVIDIA GeForce RTX 5060 Laptop GPU (VendorId: 10de, DeviceId: 2d59, SubSysId: 3ac81043, Revision: 00a1
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI:   Max supported Feature Level 12_2, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI:   Adapter has 7899MB of dedicated video memory, 0MB of dedicated system memory, and 18304MB of shared system memory, 0 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:false
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI:   Driver Version: 621.24 (internal:32.0.16.2124, unified:621.24)
+[2026.11.16-18.50.37:754][  0]LogD3D12RHI:      Driver Date: 11-7-2026
+[2026.11.16-18.50.37:755][  0]LogD3D12RHI: DirectX Agility SDK runtime found.
+[2026.11.16-18.50.37:755][  0]LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+[2026.11.16-18.50.37:755][  0]LogRHI: RHI D3D12 with Feature Level SM5 is supported and will be used.
+[2026.11.16-18.50.37:810][  0]LogD3D12RHI: Integrated GPU (iGPU): false
+[2026.11.16-18.50.37:810][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM5
+[2026.11.16-18.50.37:819][  0]LogD3D12RHI: NVIDIA Architecture=432
+[2026.11.16-18.50.37:819][  0]LogRHI: Display: Timeout Detection and Recovery (TDR) summary: 
+	- TDR settings OK - Level: Recover, Delay: 2, DdiDelay: 5
+[2026.11.16-18.50.37:820][  0]LogWindows: Attached monitors:
+[2026.11.16-18.50.37:821][  0]LogWindows:     resolution: 2736x1264, work area: (0, 0) -> (2736, 1224), device: '\\.\DISPLAY9' [PRIMARY]
+[2026.11.16-18.50.37:821][  0]LogWindows: Found 1 attached monitors.
+[2026.11.16-18.50.37:822][  0]LogWindows: Gathering driver information using Windows Setup API
+[2026.11.16-18.50.37:822][  0]LogRHI: RHI Adapter Info:
+[2026.11.16-18.50.37:823][  0]LogRHI:             Name: NVIDIA GeForce RTX 5060 Laptop GPU
+[2026.11.16-18.50.37:823][  0]LogRHI:   Driver Version: 621.24 (internal:32.0.16.2124, unified:621.24)
+[2026.11.16-18.50.37:823][  0]LogRHI:      Driver Date: 11-7-2026
+[2026.11.16-18.50.37:823][  0]LogRHI: Performing driver check for denylisted drivers.
+[2026.11.16-18.50.37:824][  0]LogD3D12RHI:     GPU DeviceId: 0x2d59 (for the marketing name, search the web for "GPU Device Id")
+[2026.11.16-18.50.37:824][  0]LogD3D12RHI: InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+[2026.11.16-18.50.37:894][  0]LogNvidiaAftermath: Aftermath initialized
+[2026.11.16-18.50.37:895][  0]LogD3D12RHI: Emitting draw events for PIX profiling.
+[2026.11.16-18.50.37:961][  0]LogNvidiaAftermath: Aftermath enabled. Active feature flags: 
+[2026.11.16-18.50.37:961][  0]LogD3D12RHI: ID3D12Device1 is supported.
+[2026.11.16-18.50.37:962][  0]LogD3D12RHI: ID3D12Device2 is supported.
+[2026.11.16-18.50.37:962][  0]LogD3D12RHI: ID3D12Device3 is supported.
+[2026.11.16-18.50.37:962][  0]LogD3D12RHI: ID3D12Device4 is supported.
+[2026.11.16-18.50.37:962][  0]LogD3D12RHI: ID3D12Device5 is supported.
+[2026.11.16-18.50.37:963][  0]LogD3D12RHI: ID3D12Device6 is supported.
+[2026.11.16-18.50.37:963][  0]LogD3D12RHI: ID3D12Device7 is supported.
+[2026.11.16-18.50.37:963][  0]LogD3D12RHI: ID3D12Device8 is supported.
+[2026.11.16-18.50.37:963][  0]LogD3D12RHI: ID3D12Device9 is supported.
+[2026.11.16-18.50.37:963][  0]LogD3D12RHI: ID3D12Device10 is supported.
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: ID3D12Device11 is supported.
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: ID3D12Device12 is supported.
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: Bindless is supported. MaxNonSamplerDescriptors: 1000000, MaxSamplerDescriptors: 2048
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: Stencil ref from pixel shader is not supported
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: Raster order views are supported
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI: Wave Operations are supported (wave size: min=32 max=32).
+[2026.11.16-18.50.37:964][  0]LogD3D12RHI:      Legacy Barriers Present in Build: Yes
+[2026.11.16-18.50.37:965][  0]LogD3D12RHI:    Enhanced Barriers Present in Build: Yes
+[2026.11.16-18.50.37:965][  0]LogD3D12RHI:      Enhanced Barriers Driver Support: Yes
+[2026.11.16-18.50.37:965][  0]LogD3D12RHI: Preferred Barrier Implementation Type: Legacy
+[2026.11.16-18.50.37:965][  0]LogD3D12RHI:         Chosen Barrier Implementation: D3D12LegacyBarriers
+[2026.11.16-18.50.37:965][  0]LogD3D12RHI: Mesh shader tier 1.0 is supported
+[2026.11.16-18.50.37:966][  0]LogD3D12RHI: AtomicInt64OnTypedResource is supported
+[2026.11.16-18.50.37:966][  0]LogD3D12RHI: AtomicInt64OnGroupShared is supported
+[2026.11.16-18.50.37:967][  0]LogD3D12RHI: AtomicInt64OnDescriptorHeapResource is supported
+[2026.11.16-18.50.37:967][  0]LogD3D12RHI: Shader Model 6.6 atomic64 is supported
+[2026.11.16-18.50.37:967][  0]LogD3D12RHI: Work Graphs are supported
+[2026.11.16-18.50.38:008][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000021A11FC3C00)
+[2026.11.16-18.50.38:008][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000021A11FC3EC0)
+[2026.11.16-18.50.38:009][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x0000021A11FC4180)
+[2026.11.16-18.50.38:009][  0]LogD3D12RHI: Display: Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+[2026.11.16-18.50.38:009][  0]LogD3D12RHI: Display: Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+[2026.11.16-18.50.38:009][  0]LogD3D12RHI: Skipped NVAPI RT queries since we the feature level is below SM6
+[2026.11.16-18.50.38:009][  0]LogRHI: Texture pool is 3021 MB (70% of 4316 MB)
+[2026.11.16-18.50.38:010][  0]LogD3D12RHI: Async texture creation enabled
+[2026.11.16-18.50.38:010][  0]LogD3D12RHI: RHI has support for 64 bit atomics
+[2026.11.16-18.50.38:020][  0]LogVRS: Current RHI supports per-draw and screenspace Variable Rate Shading
+[2026.11.16-18.50.38:023][  0]LogRHI: Render tracing channels set: 'Submission' -> 0xf
+[2026.11.16-18.50.38:023][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="D3D12"
+[2026.11.16-18.50.38:023][  0]LogCsvProfiler: Display: Metadata set : rhiname="D3D12"
+[2026.11.16-18.50.38:024][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM5"
+[2026.11.16-18.50.38:024][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM5"
+[2026.11.16-18.50.38:024][  0]LogCsvProfiler: Display: Metadata set : gpu="NVIDIA GeForce RTX 5060 Laptop GPU"
+[2026.11.16-18.50.38:024][  0]LogCsvProfiler: Display: Metadata set : gpudriver="621.24"
+[2026.11.16-18.50.38:024][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.11.16-18.50.38:024][  0]LogModuleManager: InternalLoadLibrary: 'TargetPlatform' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TargetPlatform.dll')
+[2026.11.16-18.50.38:024][  0]LogModuleManager: InternalLoadLibrary: 'DesktopPlatform' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DesktopPlatform.dll')
+[2026.11.16-18.50.38:028][  0]Launching UnrealBuildTool... [D:/ue/UE_5.8/Engine/Build/BatchFiles/Build.bat -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="E:/gameset/World.uproject" -log="E:/gameset/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps]
+[2026.11.16-18.50.38:028][  0]LogModuleManager: InternalLoadLibrary: 'TurnkeySupport' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TurnkeySupport.dll')
+[2026.11.16-18.50.38:351][  0]LogTargetPlatformManager: UBT AutoSDK ReturnCode: 0
+[2026.11.16-18.50.38:351][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormat' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormat.dll')
+[2026.11.16-18.50.38:351][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatASTC' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatASTC.dll')
+[2026.11.16-18.50.38:352][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatDXT' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatDXT.dll')
+[2026.11.16-18.50.38:352][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatETC2' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatETC2.dll')
+[2026.11.16-18.50.38:352][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatIntelISPCTexComp' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatIntelISPCTexComp.dll')
+[2026.11.16-18.50.38:352][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatOodle' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatOodle.dll')
+[2026.11.16-18.50.38:353][  0]LogModuleManager: InternalLoadLibrary: 'TextureFormatUncompressed' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureFormatUncompressed.dll')
+[2026.11.16-18.50.38:353][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.11.16-18.50.38:353][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.11.16-18.50.38:354][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.11.16-18.50.38:354][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.11.16-18.50.38:354][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.11.16-18.50.38:354][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+[2026.11.16-18.50.38:355][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+[2026.11.16-18.50.38:355][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.11.16-18.50.38:355][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.11.16-18.50.38:356][  0]LogModuleManager: InternalLoadLibrary: 'WindowsTargetPlatform' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WindowsTargetPlatform.dll')
+[2026.11.16-18.50.38:356][  0]LogModuleManager: InternalLoadLibrary: 'WindowsTargetPlatformSettings' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WindowsTargetPlatformSettings.dll')
+[2026.11.16-18.50.38:370][  0]LogModuleManager: InternalLoadLibrary: 'WindowsTargetPlatformControls' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WindowsTargetPlatformControls.dll')
+[2026.11.16-18.50.38:370][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.11.16-18.50.38:371][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.11.16-18.50.38:371][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.11.16-18.50.38:371][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.11.16-18.50.38:371][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.11.16-18.50.38:371][  0]LogModuleManager: InternalLoadLibrary: 'AudioFormatOPUS' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioFormatOpus.dll')
+[2026.11.16-18.50.38:372][  0]LogModuleManager: InternalLoadLibrary: 'AudioFormatOGG' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioFormatOgg.dll')
+[2026.11.16-18.50.38:372][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.11.16-18.50.38:372][  0]LogModuleManager: InternalLoadLibrary: 'AudioFormatADPCM' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioFormatADPCM.dll')
+[2026.11.16-18.50.38:372][  0]LogModuleManager: InternalLoadLibrary: 'AudioFormatBINK' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioFormatBink.dll')
+[2026.11.16-18.50.38:372][  0]LogModuleManager: InternalLoadLibrary: 'AudioFormatRAD' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioFormatRad.dll')
+[2026.11.16-18.50.38:373][  0]LogModuleManager: InternalLoadLibrary: 'ShaderFormatD3D' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ShaderFormatD3D.dll')
+[2026.11.16-18.50.38:392][  0]LogModuleManager: InternalLoadLibrary: 'ShaderFormatOpenGL' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ShaderFormatOpenGL.dll')
+[2026.11.16-18.50.38:396][  0]LogModuleManager: InternalLoadLibrary: 'VulkanShaderFormat' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-VulkanShaderFormat.dll')
+[2026.11.16-18.50.38:396][  0]LogModuleManager: InternalLoadLibrary: 'ShaderFormatVectorVM' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ShaderFormatVectorVM.dll')
+[2026.11.16-18.50.38:397][  0]LogRendererCore: Ray tracing is disabled. Reason: disabled through project setting (r.RayTracing=0).
+[2026.11.16-18.50.38:397][  0]LogModuleManager: InternalLoadLibrary: 'DerivedDataCache' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DerivedDataCache.dll')
+[2026.11.16-18.50.38:399][  0]LogDerivedDataCache: ProjectPak: Pak cache file E:/gameset/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.11.16-18.50.38:399][  0]LogDerivedDataCache: InstalledProjectPak: Pak cache file E:/gameset/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.16-18.50.38:596][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1666 MiB)
+[2026.11.16-18.50.38:596][  0]LogDerivedDataCache: EnterprisePak: Pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.16-18.50.38:598][  0]LogZenServiceInstance: Found environment variable UE-LocalDataCachePath=E:\UE\DDC
+[2026.11.16-18.50.38:599][  0]LogZenServiceInstance: Found environment variable UE-LocalDataCachePath=E:\UE\DDC
+[2026.11.16-18.50.38:599][  0]LogZenServiceInstance: Found local data cache path=E:\UE\DDC
+[2026.11.16-18.50.38:599][  0]LogZenServiceInstance: Display: Launching zen utility 'D:/ue/UE_5.8/Engine/Binaries/Win64/zen.exe service status'.
+[2026.11.16-18.50.39:705][  0]LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+[2026.11.16-18.50.39:706][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/5.8/Saved/Zen/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.16-18.50.39:706][  0]LogZenServiceInstance: InTree version at 'D:/ue/UE_5.8/Engine/Binaries/Win64/zenserver.exe' is '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.16-18.50.39:707][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.16-18.50.39:707][  0]LogZenServiceInstance: Installed version at 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.16-18.50.39:707][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.11.16-18.50.39:708][  0]LogZenServiceInstance: No current process using the data dir found, launching a new instance
+[2026.11.16-18.50.39:708][  0]LogZenServiceInstance: Display: Launching executable 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'E:/UE/DDC/Zen', args '--port 8558 --data-dir E:\UE\DDC\Zen --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --restrict-content-types --allow-external-oidctoken-exe=false --plugins-config "C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugins_v1.json" --security-config-path "C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/security-config.json" --owner-pid 19300  --child-id Zen_19300_Startup'
+[2026.11.16-18.50.41:786][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.11.16-18.50.41:786][  0]LogZenServiceInstance: Local ZenServer AutoLaunch initialization completed in 2.081 seconds
+[2026.11.16-18.50.41:786][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+[2026.11.16-18.50.41:786][  0]LogDerivedDataCache: Local: Found environment variable UE-LocalDataCachePath=E:\UE\DDC
+[2026.11.16-18.50.41:788][  0]LogDerivedDataCache: E:/UE/DDC: Speed tests took 0.00 seconds.
+[2026.11.16-18.50.41:788][  0]LogDerivedDataCache: Display: E:/UE/DDC: Performance: Latency=0.01ms. RandomReadSpeed=2308.06MBs, RandomWriteSpeed=716.74MBs. Assigned SpeedClass 'Local'
+[2026.11.16-18.50.41:789][  0]LogDerivedDataCache: Local: Using data cache path E:/UE/DDC: Writable
+[2026.11.16-18.50.41:789][  0]LogDerivedDataCache: ZenShared: Disabled because Host is set to 'None'
+[2026.11.16-18.50.41:789][  0]LogDerivedDataCache: Shared: Disabled because no path is configured.
+[2026.11.16-18.50.41:790][  0]LogDerivedDataCache: Cloud: Disabled because Host is set to 'None'
+[2026.11.16-18.50.41:790][  0]LogModuleManager: InternalLoadLibrary: 'ShaderPreprocessor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ShaderPreprocessor.dll')
+[2026.11.16-18.50.41:791][  0]LogShaderCompilers: Guid format shader working directory is 42 characters bigger than the processId version (E:/gameset/Intermediate/Shaders/WorkingDirectory/19300/).
+[2026.11.16-18.50.41:791][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/user/AppData/Local/Temp/UnrealShaderWorkingDir/53DF3BC74B5FA08740562B861ACC96B7/'.
+[2026.11.16-18.50.41:791][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.11.16-18.50.41:792][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.11.16-18.50.41:792][  0]LogShaderCompilers: Display: Using 10 local workers for shader compilation
+[2026.11.16-18.50.41:792][  0]LogModuleManager: InternalLoadLibrary: 'MetalShaderFormat' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MetalShaderFormat.dll')
+[2026.11.16-18.50.41:799][  0]LogShaderCompilers: Display: Compiling shader autogen file: E:/gameset/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.11.16-18.50.41:799][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.11.16-18.50.42:147][  0]LogInit: Running DelayedAutoRegister Phase ShaderTypesReady
+[2026.11.16-18.50.42:315][  0]LogSlate: Using FreeType 2.14.1
+[2026.11.16-18.50.42:315][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.11.16-18.50.42:316][  0]LogModuleManager: InternalLoadLibrary: 'ImageWrapper' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ImageWrapper.dll')
+[2026.11.16-18.50.42:317][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png]
+[2026.11.16-18.50.42:318][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png]
+[2026.11.16-18.50.42:370][  0]LogModuleManager: InternalLoadLibrary: 'NullInstallBundleManager' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NullInstallBundleManager.dll')
+[2026.11.16-18.50.42:371][  0]LogInit: Using OS detected language (zh-CN).
+[2026.11.16-18.50.42:371][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.11.16-18.50.42:371][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the language.
+[2026.11.16-18.50.42:371][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the locale.
+[2026.11.16-18.50.42:372][  0]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.11.16-18.50.42:372][  0]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.11.16-18.50.42:372][  0]LogModuleManager: InternalLoadLibrary: 'AssetRegistry' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AssetRegistry.dll')
+[2026.11.16-18.50.42:373][  0]LogAssetRegistry: ActiveMountsLoading is disabled.
+[2026.11.16-18.50.42:373][  0]LogAssetRegistry: FAssetRegistry took 0.0005 seconds to start up
+[2026.11.16-18.50.42:375][  0]LogInit: Running DelayedAutoRegister Phase PreObjectSystemReady
+[2026.11.16-18.50.42:584][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.11.16-18.50.42:584][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.11.16-18.50.42:614][  0]LogDeviceProfileManager: Active device profile: [0000021A4787A500][0000021A3B44C800 82] WindowsEditor
+[2026.11.16-18.50.42:614][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.11.16-18.50.42:615][  0]LogInit: Running DelayedAutoRegister Phase DeviceProfileManagerReady
+[2026.11.16-18.50.42:616][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.16-18.50.42:619][  0]LogPackageLocalizationCache: Processed 89 localized package path(s) for 1 prioritized culture(s) in 0.002395 seconds
+[2026.11.16-18.50.42:620][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2026.11.16-18.50.42:620][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.11.16-18.50.42:620][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.11.16-18.50.42:693][  0]LogModuleManager: InternalLoadLibrary: 'DirectoryWatcher' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DirectoryWatcher.dll')
+[2026.11.16-18.50.42:766][  0]LogModuleManager: InternalLoadLibrary: 'MeshUtilities' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MeshUtilities.dll')
+[2026.11.16-18.50.42:771][  0]LogModuleManager: InternalLoadLibrary: 'MaterialBaking' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MaterialBaking.dll')
+[2026.11.16-18.50.42:771][  0]LogModuleManager: InternalLoadLibrary: 'MeshMergeUtilities' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MeshMergeUtilities.dll')
+[2026.11.16-18.50.42:771][  0]LogModuleManager: InternalLoadLibrary: 'MeshReductionInterface' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MeshReductionInterface.dll')
+[2026.11.16-18.50.42:772][  0]LogModuleManager: InternalLoadLibrary: 'QuadricMeshReduction' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-QuadricMeshReduction.dll')
+[2026.11.16-18.50.42:772][  0]LogModuleManager: InternalLoadLibrary: 'ProxyLODMeshReduction' ('D:/ue/UE_5.8/Engine/Plugins/Editor/ProxyLODPlugin/Binaries/Win64/UnrealEditor-ProxyLODMeshReduction.dll')
+[2026.11.16-18.50.42:774][  0]LogModuleManager: InternalLoadLibrary: 'SkeletalMeshReduction' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/SkeletalReduction/Binaries/Win64/UnrealEditor-SkeletalMeshReduction.dll')
+[2026.11.16-18.50.42:774][  0]LogModuleManager: InternalLoadLibrary: 'MeshBoneReduction' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MeshBoneReduction.dll')
+[2026.11.16-18.50.42:774][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.11.16-18.50.42:774][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.11.16-18.50.42:774][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.11.16-18.50.42:774][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.11.16-18.50.42:774][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.11.16-18.50.42:774][  0]LogModuleManager: InternalLoadLibrary: 'StaticMeshDescription' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-StaticMeshDescription.dll')
+[2026.11.16-18.50.42:775][  0]LogModuleManager: InternalLoadLibrary: 'GeometryProcessingInterfaces' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GeometryProcessingInterfaces.dll')
+[2026.11.16-18.50.42:776][  0]LogModuleManager: InternalLoadLibrary: 'NaniteBuilder' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NaniteBuilder.dll')
+[2026.11.16-18.50.42:776][  0]LogModuleManager: InternalLoadLibrary: 'MeshBuilder' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MeshBuilder.dll')
+[2026.11.16-18.50.42:798][  0]LogModuleManager: InternalLoadLibrary: 'KismetCompiler' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-KismetCompiler.dll')
+[2026.11.16-18.50.42:798][  0]LogModuleManager: InternalLoadLibrary: 'MovieSceneTools' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneTools.dll')
+[2026.11.16-18.50.42:799][  0]LogModuleManager: InternalLoadLibrary: 'Sequencer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Sequencer.dll')
+[2026.11.16-18.50.42:812][  0]LogModuleManager: InternalLoadLibrary: 'AssetDefinition' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AssetDefinition.dll')
+[2026.11.16-18.50.42:929][  0]LogConfig: Applying CVar settings from Section [/Script/CQTest.CQTestSettings] File [Engine]
+[2026.11.16-18.50.42:953][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.11.16-18.50.42:953][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.11.16-18.50.42:954][  0]LogInit: Running DelayedAutoRegister Phase ObjectSystemReady
+[2026.11.16-18.50.42:955][  0]LogModuleManager: StartProcessingNewlyLoadedObjects
+[2026.11.16-18.50.42:955][  0]LogModuleManager: InternalLoadLibrary: 'Core' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Core.dll')
+[2026.11.16-18.50.42:955][  0]LogModuleManager: InternalLoadLibrary: 'Networking' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Networking.dll')
+[2026.11.16-18.50.42:955][  0]LogModuleManager: InternalLoadLibrary: 'LiveCoding' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-LiveCoding.dll')
+[2026.11.16-18.50.42:956][  0]LogModuleManager: InternalLoadLibrary: 'HeadMountedDisplay' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-HeadMountedDisplay.dll')
+[2026.11.16-18.50.42:956][  0]LogModuleManager: InternalLoadLibrary: 'SourceCodeAccess' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SourceCodeAccess.dll')
+[2026.11.16-18.50.42:956][  0]LogModuleManager: InternalLoadLibrary: 'Messaging' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Messaging.dll')
+[2026.11.16-18.50.42:957][  0]LogModuleManager: InternalLoadLibrary: 'MRMesh' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MRMesh.dll')
+[2026.11.16-18.50.42:959][  0]LogModuleManager: InternalLoadLibrary: 'UnrealEd' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-UnrealEd.dll')
+[2026.11.16-18.50.42:959][  0]LogModuleManager: InternalLoadLibrary: 'LandscapeEditorUtilities' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-LandscapeEditorUtilities.dll')
+[2026.11.16-18.50.42:959][  0]LogModuleManager: InternalLoadLibrary: 'SubobjectDataInterface' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SubobjectDataInterface.dll')
+[2026.11.16-18.50.42:959][  0]LogModuleManager: InternalLoadLibrary: 'SlateCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SlateCore.dll')
+[2026.11.16-18.50.42:960][  0]LogModuleManager: InternalLoadLibrary: 'Slate' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Slate.dll')
+[2026.11.16-18.50.42:960][  0]LogModuleManager: InternalLoadLibrary: 'SlateReflector' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SlateReflector.dll')
+[2026.11.16-18.50.42:961][  0]LogModuleManager: InternalLoadLibrary: 'EditorStyle' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-EditorStyle.dll')
+[2026.11.16-18.50.42:961][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.42:961][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.42:965][  0]LogModuleManager: InternalLoadLibrary: 'UMG' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-UMG.dll')
+[2026.11.16-18.50.42:966][  0]LogModuleManager: InternalLoadLibrary: 'UMGEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-UMGEditor.dll')
+[2026.11.16-18.50.42:966][  0]LogModuleManager: InternalLoadLibrary: 'ScriptableEditorWidgets' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ScriptableEditorWidgets.dll')
+[2026.11.16-18.50.42:967][  0]LogModuleManager: InternalLoadLibrary: 'CollisionAnalyzer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-CollisionAnalyzer.dll')
+[2026.11.16-18.50.42:968][  0]LogModuleManager: InternalLoadLibrary: 'WorkspaceMenuStructure' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WorkspaceMenuStructure.dll')
+[2026.11.16-18.50.42:968][  0]LogModuleManager: InternalLoadLibrary: 'FunctionalTesting' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-FunctionalTesting.dll')
+[2026.11.16-18.50.42:984][  0]LogModuleManager: InternalLoadLibrary: 'BehaviorTreeEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-BehaviorTreeEditor.dll')
+[2026.11.16-18.50.42:986][  0]LogModuleManager: InternalLoadLibrary: 'GameplayTasksEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GameplayTasksEditor.dll')
+[2026.11.16-18.50.42:986][  0]LogModuleManager: InternalLoadLibrary: 'StringTableEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-StringTableEditor.dll')
+[2026.11.16-18.50.42:987][  0]LogModuleManager: InternalLoadLibrary: 'AssetTools' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AssetTools.dll')
+[2026.11.16-18.50.42:987][  0]LogModuleManager: InternalLoadLibrary: 'VREditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-VREditor.dll')
+[2026.11.16-18.50.42:988][  0]LogModuleManager: InternalLoadLibrary: 'MaterialEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MaterialEditor.dll')
+[2026.11.16-18.50.42:989][  0]LogModuleManager: InternalLoadLibrary: 'Overlay' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Overlay.dll')
+[2026.11.16-18.50.42:990][  0]LogModuleManager: InternalLoadLibrary: 'OverlayEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-OverlayEditor.dll')
+[2026.11.16-18.50.42:990][  0]LogModuleManager: InternalLoadLibrary: 'MediaAssets' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MediaAssets.dll')
+[2026.11.16-18.50.42:990][  0]LogModuleManager: InternalLoadLibrary: 'ClothingSystemRuntimeNv' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ClothingSystemRuntimeNv.dll')
+[2026.11.16-18.50.42:991][  0]LogModuleManager: InternalLoadLibrary: 'ClothingSystemEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ClothingSystemEditor.dll')
+[2026.11.16-18.50.42:991][  0]LogModuleManager: InternalLoadLibrary: 'AnimationDataController' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AnimationDataController.dll')
+[2026.11.16-18.50.42:991][  0]LogModuleManager: InternalLoadLibrary: 'TimeManagement' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TimeManagement.dll')
+[2026.11.16-18.50.42:991][  0]LogModuleManager: InternalLoadLibrary: 'AnimGraph' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AnimGraph.dll')
+[2026.11.16-18.50.42:992][  0]LogModuleManager: InternalLoadLibrary: 'WorldBookmark' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WorldBookmark.dll')
+[2026.11.16-18.50.42:993][  0]LogModuleManager: InternalLoadLibrary: 'WorldPartitionEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-WorldPartitionEditor.dll')
+[2026.11.16-18.50.42:994][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.11.16-18.50.42:996][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 1.705 ms
+[2026.11.16-18.50.42:996][  0]LogModuleManager: InternalLoadLibrary: 'SceneOutliner' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SceneOutliner.dll')
+[2026.11.16-18.50.42:996][  0]LogModuleManager: InternalLoadLibrary: 'PacketHandler' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PacketHandler.dll')
+[2026.11.16-18.50.42:996][  0]LogModuleManager: InternalLoadLibrary: 'NetworkReplayStreaming' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NetworkReplayStreaming.dll')
+[2026.11.16-18.50.42:996][  0]LogModuleManager: InternalLoadLibrary: 'MassEntity' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MassEntity.dll')
+[2026.11.16-18.50.42:999][  0]LogModuleManager: InternalLoadLibrary: 'MassEntityTestSuite' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MassEntityTestSuite.dll')
+[2026.11.16-18.50.43:003][  0]LogModuleManager: InternalLoadLibrary: 'AndroidFileServer' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AndroidFileServer/Binaries/Win64/UnrealEditor-AndroidFileServer.dll')
+[2026.11.16-18.50.43:004][  0]LogModuleManager: InternalLoadLibrary: 'WebMMoviePlayer' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/WebMMoviePlayer/Binaries/Win64/UnrealEditor-WebMMoviePlayer.dll')
+[2026.11.16-18.50.43:004][  0]LogModuleManager: InternalLoadLibrary: 'WindowsMoviePlayer' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/WindowsMoviePlayer/Binaries/Win64/UnrealEditor-WindowsMoviePlayer.dll')
+[2026.11.16-18.50.43:004][  0]LogModuleManager: InternalLoadLibrary: 'BlueprintMaterialTextureNodes' ('D:/ue/UE_5.8/Engine/Plugins/Editor/BlueprintMaterialTextureNodes/Binaries/Win64/UnrealEditor-BlueprintMaterialTextureNodes.dll')
+[2026.11.16-18.50.43:005][  0]LogMoviePlayer: Initializing movie player
+[2026.11.16-18.50.43:005][  0]LogInit: XR: Instanced Stereo Rendering is Disabled
+[2026.11.16-18.50.43:006][  0]LogInit: XR: Mobile Multiview is Disabled
+[2026.11.16-18.50.43:009][  0]LogModuleManager: InternalLoadLibrary: 'EnhancedInput' ('D:/ue/UE_5.8/Engine/Plugins/EnhancedInput/Binaries/Win64/UnrealEditor-EnhancedInput.dll')
+[2026.11.16-18.50.43:013][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.11.16-18.50.43:014][  0]LogModuleManager: InternalLoadLibrary: 'InputBlueprintNodes' ('D:/ue/UE_5.8/Engine/Plugins/EnhancedInput/Binaries/Win64/UnrealEditor-InputBlueprintNodes.dll')
+[2026.11.16-18.50.43:016][  0]LogModuleManager: InternalLoadLibrary: 'BlueprintGraph' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-BlueprintGraph.dll')
+[2026.11.16-18.50.43:016][  0]LogModuleManager: InternalLoadLibrary: 'MutableRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Mutable/Binaries/Win64/UnrealEditor-MutableRuntime.dll')
+[2026.11.16-18.50.43:018][  0]LogModuleManager: InternalLoadLibrary: 'CustomizableObject' ('D:/ue/UE_5.8/Engine/Plugins/Mutable/Binaries/Win64/UnrealEditor-CustomizableObject.dll')
+[2026.11.16-18.50.43:022][  0]LogModuleManager: InternalLoadLibrary: 'MutableTools' ('D:/ue/UE_5.8/Engine/Plugins/Mutable/Binaries/Win64/UnrealEditor-MutableTools.dll')
+[2026.11.16-18.50.43:023][  0]LogModuleManager: InternalLoadLibrary: 'EngineCameras' ('D:/ue/UE_5.8/Engine/Plugins/Cameras/EngineCameras/Binaries/Win64/UnrealEditor-EngineCameras.dll')
+[2026.11.16-18.50.43:025][  0]LogModuleManager: InternalLoadLibrary: 'GameplayCameras' ('D:/ue/UE_5.8/Engine/Plugins/Cameras/GameplayCameras/Binaries/Win64/UnrealEditor-GameplayCameras.dll')
+[2026.11.16-18.50.43:036][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeNodes' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeNodes.dll')
+[2026.11.16-18.50.43:036][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeFactoryNodes' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeFactoryNodes.dll')
+[2026.11.16-18.50.43:036][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeImport' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeImport.dll')
+[2026.11.16-18.50.43:125][  0]LogModuleManager: InternalLoadLibrary: 'InterchangePipelines' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangePipelines.dll')
+[2026.11.16-18.50.43:128][  0]LogModuleManager: InternalLoadLibrary: 'NNERuntimeORT' ('D:/ue/UE_5.8/Engine/Plugins/NNE/NNERuntimeORT/Binaries/Win64/UnrealEditor-NNERuntimeORT.dll')
+[2026.11.16-18.50.43:134][  0]LogNNERuntimeORT: MakeRuntimeORTDml:
+[2026.11.16-18.50.43:134][  0]LogNNERuntimeORT:   DirectML:  yes
+[2026.11.16-18.50.43:135][  0]LogNNERuntimeORT:   RHI D3D12: yes
+[2026.11.16-18.50.43:135][  0]LogNNERuntimeORT:   D3D12:     n/a (checked in CanCreateModelGPU)
+[2026.11.16-18.50.43:135][  0]LogNNERuntimeORT: Interface availability:
+[2026.11.16-18.50.43:135][  0]LogNNERuntimeORT:   GPU: n/a (checked in CanCreateModelGPU)
+[2026.11.16-18.50.43:135][  0]LogNNERuntimeORT:   RDG: yes
+[2026.11.16-18.50.43:135][  0]LogModuleManager: InternalLoadLibrary: 'NNEEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NNEEditor.dll')
+[2026.11.16-18.50.43:135][  0]LogModuleManager: InternalLoadLibrary: 'AudioSynesthesiaCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioSynesthesia/Binaries/Win64/UnrealEditor-AudioSynesthesiaCore.dll')
+[2026.11.16-18.50.43:136][  0]LogModuleManager: InternalLoadLibrary: 'AudioSynesthesia' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioSynesthesia/Binaries/Win64/UnrealEditor-AudioSynesthesia.dll')
+[2026.11.16-18.50.43:137][  0]LogModuleManager: InternalLoadLibrary: 'AudioAnalyzer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioAnalyzer.dll')
+[2026.11.16-18.50.43:137][  0]LogModuleManager: InternalLoadLibrary: 'CableComponent' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/CableComponent/Binaries/Win64/UnrealEditor-CableComponent.dll')
+[2026.11.16-18.50.43:137][  0]LogModuleManager: InternalLoadLibrary: 'CustomMeshComponent' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/CustomMeshComponent/Binaries/Win64/UnrealEditor-CustomMeshComponent.dll')
+[2026.11.16-18.50.43:138][  0]LogModuleManager: InternalLoadLibrary: 'HairStrandsDeformer' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/HairStrands/Binaries/Win64/UnrealEditor-HairStrandsDeformer.dll')
+[2026.11.16-18.50.43:190][  0]LogModuleManager: InternalLoadLibrary: 'HairStrandsSolver' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/HairStrands/Binaries/Win64/UnrealEditor-HairStrandsSolver.dll')
+[2026.11.16-18.50.43:192][  0]LogModuleManager: InternalLoadLibrary: 'GeometryScriptingCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryScripting/Binaries/Win64/UnrealEditor-GeometryScriptingCore.dll')
+[2026.11.16-18.50.43:192][  0]LogModuleManager: InternalLoadLibrary: 'LocationServicesBPLibrary' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/LocationServicesBPLibrary/Binaries/Win64/UnrealEditor-LocationServicesBPLibrary.dll')
+[2026.11.16-18.50.43:193][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundGraphCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundGraphCore.dll')
+[2026.11.16-18.50.43:193][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundGenerator' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundGenerator.dll')
+[2026.11.16-18.50.43:196][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundFrontend' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundFrontend.dll')
+[2026.11.16-18.50.43:199][  0]LogModuleManager: InternalLoadLibrary: 'AudioChannelAgnosticCore' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioChannelAgnosticCore.dll')
+[2026.11.16-18.50.43:200][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundStandardNodes' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundStandardNodes.dll')
+[2026.11.16-18.50.43:210][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundEngine' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundEngine.dll')
+[2026.11.16-18.50.43:214][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.11.16-18.50.43:214][  0]LogModuleManager: InternalLoadLibrary: 'WaveTable' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/WaveTable/Binaries/Win64/UnrealEditor-WaveTable.dll')
+[2026.11.16-18.50.43:216][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.11.16-18.50.43:216][  0]LogMetaSound: MetaSound Engine Initialized
+[2026.11.16-18.50.43:216][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundEngineTest' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundEngineTest.dll')
+[2026.11.16-18.50.43:225][  0]LogModuleManager: InternalLoadLibrary: 'AudioWidgets' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioWidgets/Binaries/Win64/UnrealEditor-AudioWidgets.dll')
+[2026.11.16-18.50.43:225][  0]LogModuleManager: InternalLoadLibrary: 'AdvancedWidgets' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AdvancedWidgets.dll')
+[2026.11.16-18.50.43:225][  0]LogModuleManager: InternalLoadLibrary: 'MetasoundEditor' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Metasound/Binaries/Win64/UnrealEditor-MetasoundEditor.dll')
+[2026.11.16-18.50.43:227][  0]LogModuleManager: InternalLoadLibrary: 'ToolMenus' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ToolMenus.dll')
+[2026.11.16-18.50.43:228][  0]LogModuleManager: InternalLoadLibrary: 'MsQuicRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/MsQuic/Binaries/Win64/UnrealEditor-MsQuicRuntime.dll')
+[2026.11.16-18.50.43:228][  0]LogModuleManager: InternalLoadLibrary: 'ProceduralMeshComponent' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ProceduralMeshComponent/Binaries/Win64/UnrealEditor-ProceduralMeshComponent.dll')
+[2026.11.16-18.50.43:228][  0]LogModuleManager: InternalLoadLibrary: 'PropertyBindingUtils' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/PropertyBindingUtils/Binaries/Win64/UnrealEditor-PropertyBindingUtils.dll')
+[2026.11.16-18.50.43:231][  0]LogModuleManager: InternalLoadLibrary: 'PropertyBindingUtilsTestSuite' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/PropertyBindingUtils/Binaries/Win64/UnrealEditor-PropertyBindingUtilsTestSuite.dll')
+[2026.11.16-18.50.43:231][  0]LogModuleManager: InternalLoadLibrary: 'PropertyAccessEditor' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/PropertyAccess/Binaries/Win64/UnrealEditor-PropertyAccessEditor.dll')
+[2026.11.16-18.50.43:232][  0]LogModuleManager: InternalLoadLibrary: 'RigVM' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/RigVM/Binaries/Win64/UnrealEditor-RigVM.dll')
+[2026.11.16-18.50.43:232][  0]LogModuleManager: InternalLoadLibrary: 'RigVMDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/RigVM/Binaries/Win64/UnrealEditor-RigVMDeveloper.dll')
+[2026.11.16-18.50.43:232][  0]LogModuleManager: InternalLoadLibrary: 'ResonanceAudio' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ResonanceAudio/Binaries/Win64/UnrealEditor-ResonanceAudio.dll')
+[2026.11.16-18.50.43:232][  0]LogModuleManager: InternalLoadLibrary: 'SoundFields' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/SoundFields/Binaries/Win64/UnrealEditor-SoundFields.dll')
+[2026.11.16-18.50.43:233][  0]LogModuleManager: InternalLoadLibrary: 'SignificanceManager' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/SignificanceManager/Binaries/Win64/UnrealEditor-SignificanceManager.dll')
+[2026.11.16-18.50.43:233][  0]LogModuleManager: InternalLoadLibrary: 'StateTreeModule' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/StateTree/Binaries/Win64/UnrealEditor-StateTreeModule.dll')
+[2026.11.16-18.50.43:233][  0]LogModuleManager: InternalLoadLibrary: 'TraceServices' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TraceServices.dll')
+[2026.11.16-18.50.43:233][  0]LogModuleManager: InternalLoadLibrary: 'TraceAnalysis' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TraceAnalysis.dll')
+[2026.11.16-18.50.43:234][  0]LogModuleManager: InternalLoadLibrary: 'StateTreeTestSuite' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/StateTree/Binaries/Win64/UnrealEditor-StateTreeTestSuite.dll')
+[2026.11.16-18.50.43:236][  0]LogModuleManager: InternalLoadLibrary: 'Synthesis' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Synthesis/Binaries/Win64/UnrealEditor-Synthesis.dll')
+[2026.11.16-18.50.43:240][  0]LogModuleManager: InternalLoadLibrary: 'AnimationSharing' ('D:/ue/UE_5.8/Engine/Plugins/Developer/AnimationSharing/Binaries/Win64/UnrealEditor-AnimationSharing.dll')
+[2026.11.16-18.50.43:241][  0]LogModuleManager: InternalLoadLibrary: 'PropertyAccessNode' ('D:/ue/UE_5.8/Engine/Plugins/Developer/PropertyAccessNode/Binaries/Win64/UnrealEditor-PropertyAccessNode.dll')
+[2026.11.16-18.50.43:241][  0]LogModuleManager: InternalLoadLibrary: 'ChaosCaching' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/ChaosCaching/Binaries/Win64/UnrealEditor-ChaosCaching.dll')
+[2026.11.16-18.50.43:241][  0]LogModuleManager: InternalLoadLibrary: 'FullBodyIK' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/FullBodyIK/Binaries/Win64/UnrealEditor-FullBodyIK.dll')
+[2026.11.16-18.50.43:242][  0]LogModuleManager: InternalLoadLibrary: 'PBIK' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/FullBodyIK/Binaries/Win64/UnrealEditor-PBIK.dll')
+[2026.11.16-18.50.43:242][  0]LogModuleManager: InternalLoadLibrary: 'PythonScriptPlugin' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PythonScriptPlugin/Binaries/Win64/UnrealEditor-PythonScriptPlugin.dll')
+[2026.11.16-18.50.43:245][  0]LogModuleManager: InternalLoadLibrary: 'TcpMessaging' ('D:/ue/UE_5.8/Engine/Plugins/Messaging/TcpMessaging/Binaries/Win64/UnrealEditor-TcpMessaging.dll')
+[2026.11.16-18.50.43:245][  0]LogModuleManager: InternalLoadLibrary: 'UdpMessaging' ('D:/ue/UE_5.8/Engine/Plugins/Messaging/UdpMessaging/Binaries/Win64/UnrealEditor-UdpMessaging.dll')
+[2026.11.16-18.50.43:246][  0]LogModuleManager: InternalLoadLibrary: 'EnvironmentQueryEditor' ('D:/ue/UE_5.8/Engine/Plugins/AI/EnvironmentQueryEditor/Binaries/Win64/UnrealEditor-EnvironmentQueryEditor.dll')
+[2026.11.16-18.50.43:247][  0]LogModuleManager: InternalLoadLibrary: 'Paper2D' ('D:/ue/UE_5.8/Engine/Plugins/2D/Paper2D/Binaries/Win64/UnrealEditor-Paper2D.dll')
+[2026.11.16-18.50.43:257][  0]LogModuleManager: InternalLoadLibrary: 'AnimationData' ('D:/ue/UE_5.8/Engine/Plugins/Animation/AnimationData/Binaries/Win64/UnrealEditor-AnimationData.dll')
+[2026.11.16-18.50.43:257][  0]LogModuleManager: InternalLoadLibrary: 'AnimationModifierLibrary' ('D:/ue/UE_5.8/Engine/Plugins/Animation/AnimationModifierLibrary/Binaries/Win64/UnrealEditor-AnimationModifierLibrary.dll')
+[2026.11.16-18.50.43:258][  0]LogModuleManager: InternalLoadLibrary: 'OptimusCore' ('D:/ue/UE_5.8/Engine/Plugins/Animation/DeformerGraph/Binaries/Win64/UnrealEditor-OptimusCore.dll')
+[2026.11.16-18.50.43:259][  0]LogModuleManager: InternalLoadLibrary: 'OptimusDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Animation/DeformerGraph/Binaries/Win64/UnrealEditor-OptimusDeveloper.dll')
+[2026.11.16-18.50.43:259][  0]LogModuleManager: InternalLoadLibrary: 'ControlRig' ('D:/ue/UE_5.8/Engine/Plugins/Animation/ControlRig/Binaries/Win64/UnrealEditor-ControlRig.dll')
+[2026.11.16-18.50.43:262][  0]LogModuleManager: InternalLoadLibrary: 'Constraints' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Constraints.dll')
+[2026.11.16-18.50.43:262][  0]LogModuleManager: InternalLoadLibrary: 'ControlRigDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Animation/ControlRig/Binaries/Win64/UnrealEditor-ControlRigDeveloper.dll')
+[2026.11.16-18.50.43:271][  0]LogModuleManager: InternalLoadLibrary: 'RigLogicLib' ('D:/ue/UE_5.8/Engine/Plugins/Animation/RigLogic/Binaries/Win64/UnrealEditor-RigLogicLib.dll')
+[2026.11.16-18.50.43:271][  0]LogModuleManager: InternalLoadLibrary: 'RigLogicLibTest' ('D:/ue/UE_5.8/Engine/Plugins/Animation/RigLogic/Binaries/Win64/UnrealEditor-RigLogicLibTest.dll')
+[2026.11.16-18.50.43:276][  0]LogModuleManager: InternalLoadLibrary: 'RigLogicDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Animation/RigLogic/Binaries/Win64/UnrealEditor-RigLogicDeveloper.dll')
+[2026.11.16-18.50.43:278][  0]LogModuleManager: InternalLoadLibrary: 'AssetManagerEditor' ('D:/ue/UE_5.8/Engine/Plugins/Editor/AssetManagerEditor/Binaries/Win64/UnrealEditor-AssetManagerEditor.dll')
+[2026.11.16-18.50.43:280][  0]LogModuleManager: InternalLoadLibrary: 'TreeMap' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TreeMap.dll')
+[2026.11.16-18.50.43:280][  0]LogModuleManager: InternalLoadLibrary: 'FacialAnimation' ('D:/ue/UE_5.8/Engine/Plugins/Editor/FacialAnimation/Binaries/Win64/UnrealEditor-FacialAnimation.dll')
+[2026.11.16-18.50.43:281][  0]LogModuleManager: InternalLoadLibrary: 'GameplayTagsEditor' ('D:/ue/UE_5.8/Engine/Plugins/Editor/GameplayTagsEditor/Binaries/Win64/UnrealEditor-GameplayTagsEditor.dll')
+[2026.11.16-18.50.43:282][  0]LogModuleManager: InternalLoadLibrary: 'NiagaraCore' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraCore.dll')
+[2026.11.16-18.50.43:282][  0]LogModuleManager: InternalLoadLibrary: 'Niagara' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-Niagara.dll')
+[2026.11.16-18.50.43:282][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: FC5A0D0BBAFD45A98000000000001500 | Instance: 0F96380B417CD299862B4EAAB84E4272 (DESKTOP-HU9RGCA-19300).
+[2026.11.16-18.50.43:282][  0]LogModuleManager: InternalLoadLibrary: 'NiagaraEditor' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraEditor.dll')
+[2026.11.16-18.50.43:295][  0]LogModuleManager: InternalLoadLibrary: 'ContentBrowser' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ContentBrowser.dll')
+[2026.11.16-18.50.43:295][  0]LogModuleManager: InternalLoadLibrary: 'ContentBrowserData' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ContentBrowserData.dll')
+[2026.11.16-18.50.43:295][  0]LogModuleManager: InternalLoadLibrary: 'CollectionManager' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-CollectionManager.dll')
+[2026.11.16-18.50.43:296][  0]LogCollectionManager: Loaded 0 collections in 0.000398 seconds
+[2026.11.16-18.50.43:297][  0]LogFileCache: Scanning file cache for directory 'E:/gameset/Saved/Collections/' took 0.00s
+[2026.11.16-18.50.43:299][  0]LogFileCache: Scanning file cache for directory 'E:/gameset/Content/Developers/user/Collections/' took 0.00s
+[2026.11.16-18.50.43:300][  0]LogFileCache: Scanning file cache for directory 'E:/gameset/Content/Collections/' took 0.00s
+[2026.11.16-18.50.43:301][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000000 seconds (updated 0 objects)
+[2026.11.16-18.50.43:308][  0]LogModuleManager: InternalLoadLibrary: 'LevelSequence' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-LevelSequence.dll')
+[2026.11.16-18.50.43:309][  0]LogModuleManager: InternalLoadLibrary: 'NiagaraAnimNotifies' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraAnimNotifies.dll')
+[2026.11.16-18.50.43:309][  0]LogModuleManager: InternalLoadLibrary: 'NiagaraSimCaching' ('D:/ue/UE_5.8/Engine/Plugins/FX/NiagaraSimCaching/Binaries/Win64/UnrealEditor-NiagaraSimCaching.dll')
+[2026.11.16-18.50.43:310][  0]LogModuleManager: InternalLoadLibrary: 'ImgMediaEngine' ('D:/ue/UE_5.8/Engine/Plugins/Media/ImgMedia/Binaries/Win64/UnrealEditor-ImgMediaEngine.dll')
+[2026.11.16-18.50.43:311][  0]LogModuleManager: InternalLoadLibrary: 'ActorSequence' ('D:/ue/UE_5.8/Engine/Plugins/MovieScene/ActorSequence/Binaries/Win64/UnrealEditor-ActorSequence.dll')
+[2026.11.16-18.50.43:311][  0]LogModuleManager: InternalLoadLibrary: 'SQLiteCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Database/SQLiteCore/Binaries/Win64/UnrealEditor-SQLiteCore.dll')
+[2026.11.16-18.50.43:312][  0]LogModuleManager: InternalLoadLibrary: 'Concert' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertMain/Binaries/Win64/UnrealEditor-Concert.dll')
+[2026.11.16-18.50.43:314][  0]LogModuleManager: InternalLoadLibrary: 'ConcertClient' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertMain/Binaries/Win64/UnrealEditor-ConcertClient.dll')
+[2026.11.16-18.50.43:315][  0]LogModuleManager: InternalLoadLibrary: 'ConcertTransport' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertMain/Binaries/Win64/UnrealEditor-ConcertTransport.dll')
+[2026.11.16-18.50.43:315][  0]LogModuleManager: InternalLoadLibrary: 'ConcertServer' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertMain/Binaries/Win64/UnrealEditor-ConcertServer.dll')
+[2026.11.16-18.50.43:316][  0]LogModuleManager: InternalLoadLibrary: 'Scribble' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/Animation/Scribble/Binaries/Win64/UnrealEditor-Scribble.dll')
+[2026.11.16-18.50.43:316][  0]LogModuleManager: InternalLoadLibrary: 'ConcertSyncCore' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertSync/ConcertSyncCore/Binaries/Win64/UnrealEditor-ConcertSyncCore.dll')
+[2026.11.16-18.50.43:319][  0]LogModuleManager: InternalLoadLibrary: 'WorldCore' ('E:/gameset/Binaries/Win64/UnrealEditor-WorldCore.dll')
+[2026.11.16-18.50.43:319][  0]LogModuleManager: InternalLoadLibrary: 'FactorySim' ('E:/gameset/Binaries/Win64/UnrealEditor-FactorySim.dll')
+[2026.11.16-18.50.43:320][  0]LogModuleManager: InternalLoadLibrary: 'FactorySave' ('E:/gameset/Binaries/Win64/UnrealEditor-FactorySave.dll')
+[2026.11.16-18.50.43:320][  0]LogModuleManager: InternalLoadLibrary: 'FactoryUI' ('E:/gameset/Binaries/Win64/UnrealEditor-FactoryUI.dll')
+[2026.11.16-18.50.43:320][  0]LogModuleManager: InternalLoadLibrary: 'FactoryAudio' ('E:/gameset/Binaries/Win64/UnrealEditor-FactoryAudio.dll')
+[2026.11.16-18.50.43:321][  0]LogModuleManager: InternalLoadLibrary: 'FactoryGame' ('E:/gameset/Binaries/Win64/UnrealEditor-FactoryGame.dll')
+[2026.11.16-18.50.43:335][  0]LogModuleManager: InternalLoadLibrary: 'AudioInsightsRuntime' ('D:/ue/UE_5.8/Engine/Plugins/AudioInsightsRuntime/Binaries/Win64/UnrealEditor-AudioInsightsRuntime.dll')
+[2026.11.16-18.50.43:336][  0]LogModuleManager: InternalLoadLibrary: 'ChaosVDBlueprint' ('D:/ue/UE_5.8/Engine/Plugins/ChaosVD/Binaries/Win64/UnrealEditor-ChaosVDBlueprint.dll')
+[2026.11.16-18.50.43:337][  0]LogModuleManager: InternalLoadLibrary: 'DataflowEnginePlugin' ('D:/ue/UE_5.8/Engine/Plugins/Dataflow/Binaries/Win64/UnrealEditor-DataflowEnginePlugin.dll')
+[2026.11.16-18.50.43:337][  0]LogModuleManager: InternalLoadLibrary: 'DataflowEngine' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DataflowEngine.dll')
+[2026.11.16-18.50.43:337][  0]LogModuleManager: InternalLoadLibrary: 'DataflowSimulation' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-DataflowSimulation.dll')
+[2026.11.16-18.50.43:337][  0]LogModuleManager: InternalLoadLibrary: 'DataflowNodes' ('D:/ue/UE_5.8/Engine/Plugins/Dataflow/Binaries/Win64/UnrealEditor-DataflowNodes.dll')
+[2026.11.16-18.50.43:340][  0]LogModuleManager: InternalLoadLibrary: 'PCG' ('D:/ue/UE_5.8/Engine/Plugins/PCG/Binaries/Win64/UnrealEditor-PCG.dll')
+[2026.11.16-18.50.43:365][  0]LogConfig: Applying CVar settings from Section [/Script/PCG.PCGEngineSettings] File [Engine]
+[2026.11.16-18.50.43:371][  0]LogModuleManager: InternalLoadLibrary: 'CustomizableObjectEditor' ('D:/ue/UE_5.8/Engine/Plugins/Mutable/Binaries/Win64/UnrealEditor-CustomizableObjectEditor.dll')
+[2026.11.16-18.50.43:379][  0]LogMutable: Creating Mutable Customizable Object System.
+[2026.11.16-18.50.43:379][  0]LogModuleManager: InternalLoadLibrary: 'TraceUtilities' ('D:/ue/UE_5.8/Engine/Plugins/TraceUtilities/Binaries/Win64/UnrealEditor-TraceUtilities.dll')
+[2026.11.16-18.50.43:379][  0]LogModuleManager: InternalLoadLibrary: 'WorldMetricsCore' ('D:/ue/UE_5.8/Engine/Plugins/WorldMetrics/Binaries/Win64/UnrealEditor-WorldMetricsCore.dll')
+[2026.11.16-18.50.43:379][  0]LogModuleManager: InternalLoadLibrary: 'WorldMetricsTest' ('D:/ue/UE_5.8/Engine/Plugins/WorldMetrics/Binaries/Win64/UnrealEditor-WorldMetricsTest.dll')
+[2026.11.16-18.50.43:380][  0]LogModuleManager: InternalLoadLibrary: 'CsvMetrics' ('D:/ue/UE_5.8/Engine/Plugins/WorldMetrics/Binaries/Win64/UnrealEditor-CsvMetrics.dll')
+[2026.11.16-18.50.43:380][  0]LogModuleManager: InternalLoadLibrary: 'GameplayCamerasUncookedOnly' ('D:/ue/UE_5.8/Engine/Plugins/Cameras/GameplayCameras/Binaries/Win64/UnrealEditor-GameplayCamerasUncookedOnly.dll')
+[2026.11.16-18.50.43:381][  0]LogModuleManager: InternalLoadLibrary: 'GLTFCore' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-GLTFCore.dll')
+[2026.11.16-18.50.43:381][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeMessages' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeMessages.dll')
+[2026.11.16-18.50.43:381][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeExport' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeExport.dll')
+[2026.11.16-18.50.43:381][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeDispatcher' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeDispatcher.dll')
+[2026.11.16-18.50.43:381][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeCommon' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeCommon.dll')
+[2026.11.16-18.50.43:382][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeAnalytics' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeAnalytics.dll')
+[2026.11.16-18.50.43:382][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeCommonParser' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeCommonParser.dll')
+[2026.11.16-18.50.43:382][  0]LogModuleManager: InternalLoadLibrary: 'InterchangeFbxParser' ('D:/ue/UE_5.8/Engine/Plugins/Interchange/Runtime/Binaries/Win64/UnrealEditor-InterchangeFbxParser.dll')
+[2026.11.16-18.50.43:382][  0]LogModuleManager: InternalLoadLibrary: 'NNEDenoiser' ('D:/ue/UE_5.8/Engine/Plugins/NNE/NNEDenoiser/Binaries/Win64/UnrealEditor-NNEDenoiser.dll')
+[2026.11.16-18.50.43:383][  0]LogConfig: Applying CVar settings from Section [/Script/NNEDenoiser.NNEDenoiserSettings] File [Engine]
+[2026.11.16-18.50.43:384][  0]LogModuleManager: InternalLoadLibrary: 'MetaHumanSDKRuntime' ('D:/ue/UE_5.8/Engine/Plugins/MetaHuman/MetaHumanSDK/Binaries/Win64/UnrealEditor-MetaHumanSDKRuntime.dll')
+[2026.11.16-18.50.43:385][  0]LogModuleManager: InternalLoadLibrary: 'ActorLayerUtilities' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ActorLayerUtilities/Binaries/Win64/UnrealEditor-ActorLayerUtilities.dll')
+[2026.11.16-18.50.43:385][  0]LogModuleManager: InternalLoadLibrary: 'AndroidPermission' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AndroidPermission/Binaries/Win64/UnrealEditor-AndroidPermission.dll')
+[2026.11.16-18.50.43:385][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.11.16-18.50.43:385][  0]LogModuleManager: InternalLoadLibrary: 'AppleImageUtils' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AppleImageUtils/Binaries/Win64/UnrealEditor-AppleImageUtils.dll')
+[2026.11.16-18.50.43:385][  0]LogModuleManager: InternalLoadLibrary: 'AppleImageUtilsBlueprintSupport' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AppleImageUtils/Binaries/Win64/UnrealEditor-AppleImageUtilsBlueprintSupport.dll')
+[2026.11.16-18.50.43:386][  0]LogModuleManager: InternalLoadLibrary: 'AssetTags' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AssetTags/Binaries/Win64/UnrealEditor-AssetTags.dll')
+[2026.11.16-18.50.43:386][  0]LogModuleManager: InternalLoadLibrary: 'AudioCapture' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioCapture/Binaries/Win64/UnrealEditor-AudioCapture.dll')
+[2026.11.16-18.50.43:386][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.16-18.50.43:386][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.16-18.50.43:386][  0]LogModuleManager: InternalLoadLibrary: 'AudioCaptureWasapi' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AudioCaptureWasapi.dll')
+[2026.11.16-18.50.43:386][  0]LogModuleManager: InternalLoadLibrary: 'ArchVisCharacter' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ArchVisCharacter/Binaries/Win64/UnrealEditor-ArchVisCharacter.dll')
+[2026.11.16-18.50.43:387][  0]LogModuleManager: InternalLoadLibrary: 'AudioWidgetsCore' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioWidgets/Binaries/Win64/UnrealEditor-AudioWidgetsCore.dll')
+[2026.11.16-18.50.43:387][  0]LogModuleManager: InternalLoadLibrary: 'ComputeDataInterface' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ComputeFramework/Binaries/Win64/UnrealEditor-ComputeDataInterface.dll')
+[2026.11.16-18.50.43:387][  0]LogModuleManager: InternalLoadLibrary: 'EditableComputeGraph' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ComputeFramework/Binaries/Win64/UnrealEditor-EditableComputeGraph.dll')
+[2026.11.16-18.50.43:388][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCache' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryCache/Binaries/Win64/UnrealEditor-GeometryCache.dll')
+[2026.11.16-18.50.43:388][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCacheEd' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryCache/Binaries/Win64/UnrealEditor-GeometryCacheEd.dll')
+[2026.11.16-18.50.43:388][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCacheTracks' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryCache/Binaries/Win64/UnrealEditor-GeometryCacheTracks.dll')
+[2026.11.16-18.50.43:389][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCacheSequencer' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryCache/Binaries/Win64/UnrealEditor-GeometryCacheSequencer.dll')
+[2026.11.16-18.50.43:389][  0]LogModuleManager: InternalLoadLibrary: 'GeometryAlgorithms' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryProcessing/Binaries/Win64/UnrealEditor-GeometryAlgorithms.dll')
+[2026.11.16-18.50.43:389][  0]LogModuleManager: InternalLoadLibrary: 'DynamicMesh' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryProcessing/Binaries/Win64/UnrealEditor-DynamicMesh.dll')
+[2026.11.16-18.50.43:389][  0]LogModuleManager: InternalLoadLibrary: 'MeshFileUtils' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GeometryProcessing/Binaries/Win64/UnrealEditor-MeshFileUtils.dll')
+[2026.11.16-18.50.43:390][  0]LogModuleManager: InternalLoadLibrary: 'GooglePAD' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/GooglePAD/Binaries/Win64/UnrealEditor-GooglePAD.dll')
+[2026.11.16-18.50.43:390][  0]LogModuleManager: InternalLoadLibrary: 'HairStrandsRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/HairStrands/Binaries/Win64/UnrealEditor-HairStrandsRuntime.dll')
+[2026.11.16-18.50.43:390][  0]LogModuleManager: InternalLoadLibrary: 'InputDebugging' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/InputDebugging/Binaries/Win64/UnrealEditor-InputDebugging.dll')
+[2026.11.16-18.50.43:391][  0]LogModuleManager: InternalLoadLibrary: 'MeshModelingTools' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/MeshModelingToolset/Binaries/Win64/UnrealEditor-MeshModelingTools.dll')
+[2026.11.16-18.50.43:391][  0]LogModuleManager: InternalLoadLibrary: 'ModelingComponents' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/MeshModelingToolset/Binaries/Win64/UnrealEditor-ModelingComponents.dll')
+[2026.11.16-18.50.43:391][  0]LogModuleManager: InternalLoadLibrary: 'GeometryFramework' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GeometryFramework.dll')
+[2026.11.16-18.50.43:391][  0]LogModuleManager: InternalLoadLibrary: 'ModelingOperators' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/MeshModelingToolset/Binaries/Win64/UnrealEditor-ModelingOperators.dll')
+[2026.11.16-18.50.43:391][  0]LogModuleManager: InternalLoadLibrary: 'MobilePatchingUtils' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/MobilePatchingUtils/Binaries/Win64/UnrealEditor-MobilePatchingUtils.dll')
+[2026.11.16-18.50.43:393][  0]LogModuleManager: InternalLoadLibrary: 'ModelViewViewModel' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ModelViewViewModel/Binaries/Win64/UnrealEditor-ModelViewViewModel.dll')
+[2026.11.16-18.50.43:393][  0]LogModuleManager: InternalLoadLibrary: 'ModelViewViewModelBlueprint' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ModelViewViewModel/Binaries/Win64/UnrealEditor-ModelViewViewModelBlueprint.dll')
+[2026.11.16-18.50.43:395][  0]LogModuleManager: InternalLoadLibrary: 'ModelViewViewModelDebugger' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/ModelViewViewModel/Binaries/Win64/UnrealEditor-ModelViewViewModelDebugger.dll')
+[2026.11.16-18.50.43:397][  0]LogModuleManager: InternalLoadLibrary: 'SkeletalMerging' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/SkeletalMerging/Binaries/Win64/UnrealEditor-SkeletalMerging.dll')
+[2026.11.16-18.50.43:397][  0]LogModuleManager: InternalLoadLibrary: 'StateTreeDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/StateTree/Binaries/Win64/UnrealEditor-StateTreeDeveloper.dll')
+[2026.11.16-18.50.43:397][  0]LogModuleManager: InternalLoadLibrary: 'StateTreeEditorModule' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/StateTree/Binaries/Win64/UnrealEditor-StateTreeEditorModule.dll')
+[2026.11.16-18.50.43:397][  0]LogModuleManager: InternalLoadLibrary: 'CLionSourceCodeAccess' ('D:/ue/UE_5.8/Engine/Plugins/Developer/CLionSourceCodeAccess/Binaries/Win64/UnrealEditor-CLionSourceCodeAccess.dll')
+[2026.11.16-18.50.43:398][  0]LogModuleManager: InternalLoadLibrary: 'DumpGPUServices' ('D:/ue/UE_5.8/Engine/Plugins/Developer/DumpGPUServices/Binaries/Win64/UnrealEditor-DumpGPUServices.dll')
+[2026.11.16-18.50.43:398][  0]LogModuleManager: InternalLoadLibrary: 'NamingTokens' ('D:/ue/UE_5.8/Engine/Plugins/Developer/NamingTokens/Binaries/Win64/UnrealEditor-NamingTokens.dll')
+[2026.11.16-18.50.43:398][  0]LogModuleManager: InternalLoadLibrary: 'NamingTokensUI' ('D:/ue/UE_5.8/Engine/Plugins/Developer/NamingTokens/Binaries/Win64/UnrealEditor-NamingTokensUI.dll')
+[2026.11.16-18.50.43:399][  0]LogModuleManager: InternalLoadLibrary: 'NamingTokensUncookedOnly' ('D:/ue/UE_5.8/Engine/Plugins/Developer/NamingTokens/Binaries/Win64/UnrealEditor-NamingTokensUncookedOnly.dll')
+[2026.11.16-18.50.43:399][  0]LogModuleManager: InternalLoadLibrary: 'N10XSourceCodeAccess' ('D:/ue/UE_5.8/Engine/Plugins/Developer/N10XSourceCodeAccess/Binaries/Win64/UnrealEditor-N10XSourceCodeAccess.dll')
+[2026.11.16-18.50.43:399][  0]LogModuleManager: InternalLoadLibrary: 'SubversionSourceControl' ('D:/ue/UE_5.8/Engine/Plugins/Developer/SubversionSourceControl/Binaries/Win64/UnrealEditor-SubversionSourceControl.dll')
+[2026.11.16-18.50.43:399][  0]SourceControl: Revision control is disabled
+[2026.11.16-18.50.43:399][  0]LogModuleManager: InternalLoadLibrary: 'UObjectPlugin' ('D:/ue/UE_5.8/Engine/Plugins/Developer/UObjectPlugin/Binaries/Win64/UnrealEditor-UObjectPlugin.dll')
+[2026.11.16-18.50.43:399][  0]LogModuleManager: InternalLoadLibrary: 'VisualStudioSourceCodeAccess' ('D:/ue/UE_5.8/Engine/Plugins/Developer/VisualStudioSourceCodeAccess/Binaries/Win64/UnrealEditor-VisualStudioSourceCodeAccess.dll')
+[2026.11.16-18.50.43:400][  0]LogModuleManager: InternalLoadLibrary: 'HotReload' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-HotReload.dll')
+[2026.11.16-18.50.43:401][  0]LogModuleManager: InternalLoadLibrary: 'VisualStudioCodeSourceCodeAccess' ('D:/ue/UE_5.8/Engine/Plugins/Developer/VisualStudioCodeSourceCodeAccess/Binaries/Win64/UnrealEditor-VisualStudioCodeSourceCodeAccess.dll')
+[2026.11.16-18.50.43:402][  0]LogModuleManager: InternalLoadLibrary: 'AutomationUtils' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/AutomationUtils/Binaries/Win64/UnrealEditor-AutomationUtils.dll')
+[2026.11.16-18.50.43:402][  0]LogModuleManager: InternalLoadLibrary: 'BackChannel' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/BackChannel/Binaries/Win64/UnrealEditor-BackChannel.dll')
+[2026.11.16-18.50.43:403][  0]LogModuleManager: InternalLoadLibrary: 'ChaosNiagara' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/ChaosNiagara/Binaries/Win64/UnrealEditor-ChaosNiagara.dll')
+[2026.11.16-18.50.43:404][  0]LogModuleManager: InternalLoadLibrary: 'ChaosUserDataPT' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/ChaosUserDataPT/Binaries/Win64/UnrealEditor-ChaosUserDataPT.dll')
+[2026.11.16-18.50.43:404][  0]LogModuleManager: InternalLoadLibrary: 'ControlRigPhysics' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/ControlRigPhysics/Binaries/Win64/UnrealEditor-ControlRigPhysics.dll')
+[2026.11.16-18.50.43:411][  0]LogModuleManager: InternalLoadLibrary: 'TedsCore' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/EditorDataStorage/Binaries/Win64/UnrealEditor-TedsCore.dll')
+[2026.11.16-18.50.43:414][  0]LogModuleManager: InternalLoadLibrary: 'TypedElementFramework' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TypedElementFramework.dll')
+[2026.11.16-18.50.43:414][  0]LogModuleManager: InternalLoadLibrary: 'MassEntityEditor' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MassEntityEditor.dll')
+[2026.11.16-18.50.43:414][  0]LogModuleManager: InternalLoadLibrary: 'MassEntityDebugger' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MassEntityDebugger.dll')
+[2026.11.16-18.50.43:416][  0]LogModuleManager: InternalLoadLibrary: 'GeometryDataflowNodes' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryDataflow/Binaries/Win64/UnrealEditor-GeometryDataflowNodes.dll')
+[2026.11.16-18.50.43:416][  0]LogModuleManager: InternalLoadLibrary: 'DataflowMedialSkeleton' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryDataflow/Binaries/Win64/UnrealEditor-DataflowMedialSkeleton.dll')
+[2026.11.16-18.50.43:416][  0]LogModuleManager: InternalLoadLibrary: 'GeometryFlowCore' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryFlow/Binaries/Win64/UnrealEditor-GeometryFlowCore.dll')
+[2026.11.16-18.50.43:417][  0]LogModuleManager: InternalLoadLibrary: 'GeometryFlowMeshProcessing' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryFlow/Binaries/Win64/UnrealEditor-GeometryFlowMeshProcessing.dll')
+[2026.11.16-18.50.43:417][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCollectionTracks' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryCollectionPlugin/Binaries/Win64/UnrealEditor-GeometryCollectionTracks.dll')
+[2026.11.16-18.50.43:417][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCollectionSequencer' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryCollectionPlugin/Binaries/Win64/UnrealEditor-GeometryCollectionSequencer.dll')
+[2026.11.16-18.50.43:418][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCollectionEngine' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GeometryCollectionEngine.dll')
+[2026.11.16-18.50.43:418][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCollectionNodes' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryCollectionPlugin/Binaries/Win64/UnrealEditor-GeometryCollectionNodes.dll')
+[2026.11.16-18.50.43:439][  0]LogModuleManager: InternalLoadLibrary: 'GeometryCollectionDepNodes' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GeometryCollectionPlugin/Binaries/Win64/UnrealEditor-GeometryCollectionDepNodes.dll')
+[2026.11.16-18.50.43:440][  0]LogModuleManager: InternalLoadLibrary: 'GlobalConfigurationData' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GlobalConfigurationData/Binaries/Win64/UnrealEditor-GlobalConfigurationData.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'GlobalConfigurationDataCore' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/GlobalConfigurationData/Binaries/Win64/UnrealEditor-GlobalConfigurationDataCore.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'Landmass' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/Landmass/Binaries/Win64/UnrealEditor-Landmass.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'LocalizableMessage' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/LocalizableMessage/Binaries/Win64/UnrealEditor-LocalizableMessage.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'LocalizableMessageBlueprint' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/LocalizableMessage/Binaries/Win64/UnrealEditor-LocalizableMessageBlueprint.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'MeshModelingToolsExp' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/MeshModelingToolsetExp/Binaries/Win64/UnrealEditor-MeshModelingToolsExp.dll')
+[2026.11.16-18.50.43:441][  0]LogModuleManager: InternalLoadLibrary: 'ModelingUI' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/MeshModelingToolsetExp/Binaries/Win64/UnrealEditor-ModelingUI.dll')
+[2026.11.16-18.50.43:442][  0]LogModuleManager: InternalLoadLibrary: 'MutableAssetUserData' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/MutableAssetUserData/Binaries/Win64/UnrealEditor-MutableAssetUserData.dll')
+[2026.11.16-18.50.43:443][  0]LogModuleManager: InternalLoadLibrary: 'TakeMovieScene' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeMovieScene.dll')
+[2026.11.16-18.50.43:443][  0]LogModuleManager: InternalLoadLibrary: 'ControlRigSpline' ('D:/ue/UE_5.8/Engine/Plugins/Animation/ControlRigSpline/Binaries/Win64/UnrealEditor-ControlRigSpline.dll')
+[2026.11.16-18.50.43:444][  0]LogModuleManager: InternalLoadLibrary: 'RewindDebuggerRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Animation/GameplayInsights/Binaries/Win64/UnrealEditor-RewindDebuggerRuntime.dll')
+[2026.11.16-18.50.43:444][  0]LogModuleManager: InternalLoadLibrary: 'RewindDebuggerVLogRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Animation/GameplayInsights/Binaries/Win64/UnrealEditor-RewindDebuggerVLogRuntime.dll')
+[2026.11.16-18.50.43:445][  0]LogModuleManager: InternalLoadLibrary: 'IKRig' ('D:/ue/UE_5.8/Engine/Plugins/Animation/IKRig/Binaries/Win64/UnrealEditor-IKRig.dll')
+[2026.11.16-18.50.43:450][  0]LogModuleManager: InternalLoadLibrary: 'IKRigDeveloper' ('D:/ue/UE_5.8/Engine/Plugins/Animation/IKRig/Binaries/Win64/UnrealEditor-IKRigDeveloper.dll')
+[2026.11.16-18.50.43:450][  0]LogModuleManager: InternalLoadLibrary: 'PhysicsControl' ('D:/ue/UE_5.8/Engine/Plugins/Animation/PhysicsControl/Binaries/Win64/UnrealEditor-PhysicsControl.dll')
+[2026.11.16-18.50.43:451][  0]LogModuleManager: InternalLoadLibrary: 'PhysicsControlUncookedOnly' ('D:/ue/UE_5.8/Engine/Plugins/Animation/PhysicsControl/Binaries/Win64/UnrealEditor-PhysicsControlUncookedOnly.dll')
+[2026.11.16-18.50.43:451][  0]LogModuleManager: InternalLoadLibrary: 'RigLogicModule' ('D:/ue/UE_5.8/Engine/Plugins/Animation/RigLogic/Binaries/Win64/UnrealEditor-RigLogicModule.dll')
+[2026.11.16-18.50.43:451][  0]LogModuleManager: InternalLoadLibrary: 'TweeningUtils' ('D:/ue/UE_5.8/Engine/Plugins/Animation/TweeningUtils/Binaries/Win64/UnrealEditor-TweeningUtils.dll')
+[2026.11.16-18.50.43:451][  0]LogModuleManager: InternalLoadLibrary: 'ConsoleVariablesEditor' ('D:/ue/UE_5.8/Engine/Plugins/Editor/ConsoleVariablesEditor/Binaries/Win64/UnrealEditor-ConsoleVariablesEditor.dll')
+[2026.11.16-18.50.43:453][  0]LogModuleManager: InternalLoadLibrary: 'ConsoleVariablesEditorRuntime' ('D:/ue/UE_5.8/Engine/Plugins/Editor/ConsoleVariablesEditor/Binaries/Win64/UnrealEditor-ConsoleVariablesEditorRuntime.dll')
+[2026.11.16-18.50.43:453][  0]LogModuleManager: InternalLoadLibrary: 'OodleNetworkHandlerComponent' ('D:/ue/UE_5.8/Engine/Plugins/Compression/OodleNetwork/Binaries/Win64/UnrealEditor-OodleNetworkHandlerComponent.dll')
+[2026.11.16-18.50.43:453][  0]LogModuleManager: InternalLoadLibrary: 'NiagaraBlueprintNodes' ('D:/ue/UE_5.8/Engine/Plugins/FX/Niagara/Binaries/Win64/UnrealEditor-NiagaraBlueprintNodes.dll')
+[2026.11.16-18.50.43:454][  0]LogModuleManager: InternalLoadLibrary: 'ImgMedia' ('D:/ue/UE_5.8/Engine/Plugins/Media/ImgMedia/Binaries/Win64/UnrealEditor-ImgMedia.dll')
+[2026.11.16-18.50.43:457][  0]LogModuleManager: InternalLoadLibrary: 'MediaCompositing' ('D:/ue/UE_5.8/Engine/Plugins/Media/MediaCompositing/Binaries/Win64/UnrealEditor-MediaCompositing.dll')
+[2026.11.16-18.50.43:457][  0]LogModuleManager: InternalLoadLibrary: 'MediaPlate' ('D:/ue/UE_5.8/Engine/Plugins/Media/MediaPlate/Binaries/Win64/UnrealEditor-MediaPlate.dll')
+[2026.11.16-18.50.43:459][  0]LogModuleManager: InternalLoadLibrary: 'SequencerScripting' ('D:/ue/UE_5.8/Engine/Plugins/MovieScene/SequencerScripting/Binaries/Win64/UnrealEditor-SequencerScripting.dll')
+[2026.11.16-18.50.43:463][  0]LogModuleManager: InternalLoadLibrary: 'TemplateSequence' ('D:/ue/UE_5.8/Engine/Plugins/MovieScene/TemplateSequence/Binaries/Win64/UnrealEditor-TemplateSequence.dll')
+[2026.11.16-18.50.43:463][  0]LogModuleManager: InternalLoadLibrary: 'OnlineBase' ('D:/ue/UE_5.8/Engine/Plugins/Online/OnlineBase/Binaries/Win64/UnrealEditor-OnlineBase.dll')
+[2026.11.16-18.50.43:464][  0]LogModuleManager: InternalLoadLibrary: 'XInputDevice' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/Windows/XInputDevice/Binaries/Win64/UnrealEditor-XInputDevice.dll')
+[2026.11.16-18.50.43:464][  0]LogModuleManager: InternalLoadLibrary: 'FileSandboxCore' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Sandbox/FileSandbox/Binaries/Win64/UnrealEditor-FileSandboxCore.dll')
+[2026.11.16-18.50.43:465][  0]LogModuleManager: InternalLoadLibrary: 'ConcertSyncClient' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertSync/ConcertSyncClient/Binaries/Win64/UnrealEditor-ConcertSyncClient.dll')
+[2026.11.16-18.50.43:466][  0]LogModuleManager: InternalLoadLibrary: 'ConcertSharedSlate' ('D:/ue/UE_5.8/Engine/Plugins/Developer/Concert/ConcertUI/ConcertSharedSlate/Binaries/Win64/UnrealEditor-ConcertSharedSlate.dll')
+[2026.11.16-18.50.43:467][  0]LogModuleManager: InternalLoadLibrary: 'TakesCore' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakesCore.dll')
+[2026.11.16-18.50.43:469][  0]LogModuleManager: InternalLoadLibrary: 'TakeTrackRecorders' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeTrackRecorders.dll')
+[2026.11.16-18.50.43:470][  0]LogModuleManager: InternalLoadLibrary: 'TakeRecorderSources' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeRecorderSources.dll')
+[2026.11.16-18.50.43:474][  0]LogModuleManager: InternalLoadLibrary: 'TakeRecorder' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeRecorder.dll')
+[2026.11.16-18.50.43:474][  0]LogModuleManager: InternalLoadLibrary: 'TakeRecorderEditor' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeRecorderEditor.dll')
+[2026.11.16-18.50.43:482][  0]LogModuleManager: InternalLoadLibrary: 'CacheTrackRecorder' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-CacheTrackRecorder.dll')
+[2026.11.16-18.50.43:483][  0]LogModuleManager: InternalLoadLibrary: 'TakeRecorderNamingTokens' ('D:/ue/UE_5.8/Engine/Plugins/VirtualProduction/Takes/Binaries/Win64/UnrealEditor-TakeRecorderNamingTokens.dll')
+[2026.11.16-18.50.43:498][  0]LogUObjectArray: 48206 objects as part of root set at end of initial load.
+[2026.11.16-18.50.43:498][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.11.16-18.50.43:512][  0]LogModuleManager: InternalLoadLibrary: 'ProfileVisualizer' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ProfileVisualizer.dll')
+[2026.11.16-18.50.43:513][  0]LogModuleManager: InternalLoadLibrary: 'ImageWriteQueue' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ImageWriteQueue.dll')
+[2026.11.16-18.50.43:600][  0]LogTemp: Error test: UE::UnifiedErrorTest::Empty: [Empty error]
+[2026.11.16-18.50.43:600][  0]LogTemp: Error with param: UE::UnifiedErrorTest::WithInt: [Error with int -7]
+[2026.11.16-18.50.43:601][  0]LogTemp: Error with context: UE::UnifiedErrorTest::Empty: [Empty error]
+[2026.11.16-18.50.43:601][  0]LogTemp: FError that has been invalidated: ::: []
+[2026.11.16-18.50.43:602][  0]LogTemp: FError that has been moved from: ::: []
+[2026.11.16-18.50.43:639][  0]LogEngine: Initializing Engine...
+[2026.11.16-18.50.43:639][  0]LogModuleManager: InternalLoadLibrary: 'TypedElementRuntime' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TypedElementRuntime.dll')
+[2026.11.16-18.50.43:803][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+[2026.11.16-18.50.43:805][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.15.dll
+[2026.11.16-18.50.43:815][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.11.16-18.50.43:815][  0]LogInit: Texture streaming: Enabled
+[2026.11.16-18.50.43:860][  0]LogModuleManager: InternalLoadLibrary: 'MessagingRpc' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MessagingRpc.dll')
+[2026.11.16-18.50.43:861][  0]LogModuleManager: InternalLoadLibrary: 'PortalRpc' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PortalRpc.dll')
+[2026.11.16-18.50.43:862][  0]LogModuleManager: InternalLoadLibrary: 'PortalServices' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PortalServices.dll')
+[2026.11.16-18.50.43:864][  0]LogModuleManager: InternalLoadLibrary: 'StreamingPauseRendering' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-StreamingPauseRendering.dll')
+[2026.11.16-18.50.43:864][  0]LogModuleManager: InternalLoadLibrary: 'MovieScene' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieScene.dll')
+[2026.11.16-18.50.43:865][  0]LogModuleManager: InternalLoadLibrary: 'MovieSceneTracks' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneTracks.dll')
+[2026.11.16-18.50.43:865][  0]LogModuleManager: InternalLoadLibrary: 'CinematicCamera' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-CinematicCamera.dll')
+[2026.11.16-18.50.43:865][  0]LogModuleManager: InternalLoadLibrary: 'SparseVolumeTexture' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SparseVolumeTexture.dll')
+[2026.11.16-18.50.43:865][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.11.16-18.50.43:891][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled
+[2026.11.16-18.50.43:892][  0]LogWorldSim: Display: [S8] P1 services ready: techGate=1 s8Tick=1 research=TECH 0/50  IDLE  NEXT stone_processing cost=10  POINTS 0
+[2026.11.16-18.50.43:892][  0]LogWorldSim: Display: [S7] world services ready: seed=20261116 serial=1 ore=ore chunks=0 generated=0 cacheFull=0 extracted=0 depletedVeins=0 remaining=0 seed=20261116
+[2026.11.16-18.50.43:892][  0]LogWorldSim: Display: [S5] SimSubsystem initialized: seed=20261116 map=Untitled_0 worldType=1
+[2026.11.16-18.50.43:893][  0]LogModuleManager: InternalLoadLibrary: 'ChaosVDRuntime' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ChaosVDRuntime.dll')
+[2026.11.16-18.50.43:894][  0]LogModuleManager: InternalLoadLibrary: 'MovieSceneCapture' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneCapture.dll')
+[2026.11.16-18.50.43:895][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.16-18.50.43:895][  0]LogInit: Display: Game Engine Initialized.
+[2026.11.16-18.50.43:898][  0]LogNNEDenoiser: Ray Tracing is not enabled, therefore NNEDenoiser is not registered!
+[2026.11.16-18.50.43:899][  0]LogNiagaraEditor: GEditor isn't valid! Particle reset commands will not work for Niagara components!
+[2026.11.16-18.50.43:899][  0]LogModuleManager: InternalLoadLibrary: 'SessionServices' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SessionServices.dll')
+[2026.11.16-18.50.43:900][  0]LogPython: Python enabled via CVar 'Engine.Python.IsEnabledByDefault'
+[2026.11.16-18.50.43:900][  0]LogPython: Using Python 3.11.8
+[2026.11.16-18.50.43:919][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.11.16-18.50.44:087][  0]LogCsvProfiler: Display: Metadata set : raytracing="0"
+[2026.11.16-18.50.44:088][  0]LogModuleManager: InternalLoadLibrary: 'AudioCaptureEditor' ('D:/ue/UE_5.8/Engine/Plugins/Runtime/AudioCapture/Binaries/Win64/UnrealEditor-AudioCaptureEditor.dll')
+[2026.11.16-18.50.44:089][  0]LogModuleManager: InternalLoadLibrary: 'CharacterAI' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/CharacterAI/Binaries/Win64/UnrealEditor-CharacterAI.dll')
+[2026.11.16-18.50.44:089][  0]LogModuleManager: InternalLoadLibrary: 'FractureEngine' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/Fracture/Binaries/Win64/UnrealEditor-FractureEngine.dll')
+[2026.11.16-18.50.44:089][  0]LogModuleManager: InternalLoadLibrary: 'PlanarCut' ('D:/ue/UE_5.8/Engine/Plugins/Experimental/PlanarCutPlugin/Binaries/Win64/UnrealEditor-PlanarCut.dll')
+[2026.11.16-18.50.44:089][  0]LogModuleManager: InternalLoadLibrary: 'AvfMediaFactory' ('D:/ue/UE_5.8/Engine/Plugins/Media/AvfMedia/Binaries/Win64/UnrealEditor-AvfMediaFactory.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'ImgMediaFactory' ('D:/ue/UE_5.8/Engine/Plugins/Media/ImgMedia/Binaries/Win64/UnrealEditor-ImgMediaFactory.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'OpenExrWrapper' ('D:/ue/UE_5.8/Engine/Plugins/Media/ImgMedia/Binaries/Win64/UnrealEditor-OpenExrWrapper.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'TmvMedia' ('D:/ue/UE_5.8/Engine/Plugins/Media/TmvMedia/Binaries/Win64/UnrealEditor-TmvMedia.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'MP4Utilities' ('D:/ue/UE_5.8/Engine/Plugins/Media/MP4Utilities/Binaries/Win64/UnrealEditor-MP4Utilities.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'MP4Boxes' ('D:/ue/UE_5.8/Engine/Plugins/Media/MP4Utilities/Binaries/Win64/UnrealEditor-MP4Boxes.dll')
+[2026.11.16-18.50.44:090][  0]LogModuleManager: InternalLoadLibrary: 'MP4Muxer' ('D:/ue/UE_5.8/Engine/Plugins/Media/MP4Utilities/Binaries/Win64/UnrealEditor-MP4Muxer.dll')
+[2026.11.16-18.50.44:091][  0]LogModuleManager: InternalLoadLibrary: 'ApvMedia' ('D:/ue/UE_5.8/Engine/Plugins/Media/TmvMedia/Binaries/Win64/UnrealEditor-ApvMedia.dll')
+[2026.11.16-18.50.44:091][  0]LogModuleManager: InternalLoadLibrary: 'TmvMediaMp4Utils' ('D:/ue/UE_5.8/Engine/Plugins/Media/TmvMedia/Binaries/Win64/UnrealEditor-TmvMediaMp4Utils.dll')
+[2026.11.16-18.50.44:092][  0]LogModuleManager: InternalLoadLibrary: 'WebMMedia' ('D:/ue/UE_5.8/Engine/Plugins/Media/WebMMedia/Binaries/Win64/UnrealEditor-WebMMedia.dll')
+[2026.11.16-18.50.44:092][  0]LogModuleManager: InternalLoadLibrary: 'WebMMediaFactory' ('D:/ue/UE_5.8/Engine/Plugins/Media/WebMMedia/Binaries/Win64/UnrealEditor-WebMMediaFactory.dll')
+[2026.11.16-18.50.44:092][  0]LogModuleManager: InternalLoadLibrary: 'WmfMediaFactory' ('D:/ue/UE_5.8/Engine/Plugins/Media/WmfMedia/Binaries/Win64/UnrealEditor-WmfMediaFactory.dll')
+[2026.11.16-18.50.44:101][  0]LogEditorDataStorage: Initializing
+[2026.11.16-18.50.44:101][  0]LogEditorDataStorage: Initializing TEDS Core.
+[2026.11.16-18.50.44:101][  0]LogEditorDataStorage: Initialized TEDS Core.
+[2026.11.16-18.50.44:101][  0]LogEditorDataStorage: Initializing TEDS Compatibility.
+[2026.11.16-18.50.44:102][  0]LogEditorDataStorage: Initialized TEDS Compatibility.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ActorLayersWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertHeaderWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'UObjectLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'FolderCompatibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:103][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DiskSizeWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:104][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataItemTypeWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:104][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:104][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataVirtualPathWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:104][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetNameWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:104][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:105][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:105][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:105][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:105][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:105][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'StaticMeshTrianglesWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:106][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:107][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedHeaderConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:108][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'SocketWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:108][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'TypeInfoWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:108][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'VisibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.11.16-18.50.44:108][  0]LogEditorDataStorage: Initialized
+[2026.11.16-18.50.44:108][  0]LogInit: Display: Starting Game.
+[2026.11.16-18.50.44:108][  0]LogGlobalStatus: UEngine::Browse Started Browse: "/Engine/Maps/Templates/Template_Default?Name=Player"
+[2026.11.16-18.50.44:109][  0]LogNet: Browse: /Engine/Maps/Templates/Template_Default?Name=Player
+[2026.11.16-18.50.44:109][  0]LogLoad: LoadMap: /Engine/Maps/Templates/Template_Default?Name=Player
+[2026.11.16-18.50.44:109][  0]LogWorld: BeginTearingDown for /Temp/Untitled_0
+[2026.11.16-18.50.44:109][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.11.16-18.50.44:109][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.44:129][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.11.16-18.50.44:154][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2026.11.16-18.50.44:160][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Template_Default
+[2026.11.16-18.50.44:160][  0]LogWorldSim: Display: [S8] P1 services ready: techGate=1 s8Tick=1 research=TECH 0/50  IDLE  NEXT stone_processing cost=10  POINTS 0
+[2026.11.16-18.50.44:160][  0]LogWorldSim: Display: [S7] world services ready: seed=20261116 serial=1 ore=ore chunks=0 generated=0 cacheFull=0 extracted=0 depletedVeins=0 remaining=0 seed=20261116
+[2026.11.16-18.50.44:161][  0]LogWorldSim: Display: [S5] SimSubsystem initialized: seed=20261116 map=Template_Default worldType=1
+[2026.11.16-18.50.44:161][  0]LogModuleManager: InternalLoadLibrary: 'AIModule' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AIModule.dll')
+[2026.11.16-18.50.44:162][  0]LogModuleManager: InternalLoadLibrary: 'NavigationSystem' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-NavigationSystem.dll')
+[2026.11.16-18.50.44:162][  0]LogModuleManager: InternalLoadLibrary: 'AITestSuite' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AITestSuite.dll')
+[2026.11.16-18.50.44:162][  0]LogModuleManager: InternalLoadLibrary: 'GameplayDebugger' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-GameplayDebugger.dll')
+[2026.11.16-18.50.44:163][  0]LogLoad: Game class is 'FactoryGameMode'
+[2026.11.16-18.50.44:169][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Engine/MapTemplates/SM_Template_Map_Floor.SM_Template_Map_Floor being ready before playing
+[2026.11.16-18.50.44:169][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Engine/EngineSky/SM_SkySphere.SM_SkySphere being ready before playing
+[2026.11.16-18.50.44:170][  0]LogWorld: Bringing World /Engine/Maps/Templates/Template_Default.Template_Default up for play (max tick rate 0) at 2026.11.17-02.50.44
+[2026.11.16-18.50.44:170][  0]LogWorld: Bringing up level for play took: 0.000853
+[2026.11.16-18.50.44:171][  0]LogEnhancedInput: Warning: UEnhancedInputLocalPlayerSubsystem for Local Player 'LocalPlayer_0' does not have a valid PlayerInput object. Failed to load user settings.
+[2026.11.16-18.50.44:172][  0]LogModuleManager: InternalLoadLibrary: 'Voice' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Voice.dll')
+[2026.11.16-18.50.44:172][  0]LogWorldGameMode: Display: [S5] player logged in: pawn=DefaultPawn_0
+[2026.11.16-18.50.44:172][  0]LogWorldSim: Display: [S5] simulation began play (tick=0)
+[2026.11.16-18.50.44:173][  0]LogWorldSim: Display: [S8] P1 services ready: techGate=0 s8Tick=1 research=TECH 0/50  IDLE  NEXT stone_processing cost=10  POINTS 0
+[2026.11.16-18.50.44:174][  0]LogWorldSim: Display: [S7] world services ready: seed=20261116 serial=2 ore=ore chunks=0 generated=0 cacheFull=0 extracted=0 depletedVeins=0 remaining=0 seed=20261116
+[2026.11.16-18.50.44:174][  0]LogWorldSim: Display: [S6] simulation reset: seed=20261116 worldSerial=2
+[2026.11.16-18.50.44:174][  0]LogWorldSim: Display: [S7] starting kit: 0:iron_plate x60 1:iron_gear x40 2:copper_cable x30 3:stone x20 4:coal x50 5:coal x50 6:coal x50 7:coal x50 8:iron_ore x50
+[2026.11.16-18.50.44:175][  0]LogWorldSim: Display: [S7] S7 session started (clean world + starting kit)
+[2026.11.16-18.50.44:175][  0]LogWorldGameMode: Display: [S7] S7 mode (-s7): clean world + starting kit
+[2026.11.16-18.50.44:178][  0]LogWorldView: Display: [S10.1] terrain material: /Game/Art/Materials/MI_Ground.MI_Ground
+[2026.11.16-18.50.44:178][  0]LogWorldView: Display: [S12.5] terrain mesh material: /Game/Art/Materials/MI_GroundTerrain.MI_GroundTerrain
+[2026.11.16-18.50.44:224][  0]LogFactoryTerrainMesh: Display: [S12.5] terrain window: centerChunk=(0,0) side=3 chunks=9 tris=73728 pending=0 collision=9 stream=45.47ms immediate=1
+[2026.11.16-18.50.44:224][  0]LogWorldView: Display: [S10.3] artmap def=0 asset=/Game/Art/Machines/SM_Miner.SM_Miner meshLoaded=0 instances=0
+[2026.11.16-18.50.44:225][  0]LogWorldView: Display: [S10.3] artmap def=1 asset=/Game/Art/Machines/SM_Furnace.SM_Furnace meshLoaded=0 instances=0
+[2026.11.16-18.50.44:225][  0]LogWorldView: Display: [S10.3] artmap def=2 asset=/Game/Art/Machines/SM_Assembler.SM_Assembler meshLoaded=0 instances=0
+[2026.11.16-18.50.44:225][  0]LogWorldView: Display: [S10.3] artmap def=3 asset=/Game/Art/Machines/SM_Crusher.SM_Crusher meshLoaded=0 instances=0
+[2026.11.16-18.50.44:225][  0]LogWorldView: Display: [S10.3] artmap def=4 asset=/Game/Art/Machines/SM_Foundry.SM_Foundry meshLoaded=0 instances=0
+[2026.11.16-18.50.44:225][  0]LogWorldView: Display: [S10.3] artmap def=5 asset=/Game/Art/Machines/SM_ChemicalPlant.SM_ChemicalPlant meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=6 asset=/Game/Art/Machines/SM_BeltT1.SM_BeltT1 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=7 asset=/Game/Art/Machines/SM_BeltT2.SM_BeltT2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=8 asset=/Game/Art/Machines/SM_BeltT3.SM_BeltT3 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=9 asset=/Game/Art/Machines/SM_Inserter.SM_Inserter meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=10 asset=/Game/Art/Machines/SM_Generator.SM_Generator meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=11 asset=/Game/Art/Machines/SM_PowerPole.SM_PowerPole meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=12 asset=/Game/Art/Machines/SM_StorageTank.SM_StorageTank meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=13 asset=/Game/Art/Machines/SM_Chest.SM_Chest meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=14 asset=/Game/Art/Machines/SM_Lab.SM_Lab meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=15 asset=/Game/Art/Machines/SM_GunTurret.SM_GunTurret meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=16 asset=/Game/Art/Machines/SM_Wall.SM_Wall meshLoaded=0 instances=0
+[2026.11.16-18.50.44:226][  0]LogWorldView: Display: [S10.3] artmap def=17 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:227][  0]LogWorldView: Display: [S10.3] artmap def=18 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:227][  0]LogWorldView: Display: [S10.3] artmap def=19 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:227][  0]LogWorldView: Display: [S10.3] artmap def=20 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:227][  0]LogWorldView: Display: [S10.3] artmap def=21 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:227][  0]LogWorldView: Display: [S10.3] artmap def=22 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:228][  0]LogWorldView: Display: [S10.3] artmap def=23 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:228][  0]LogWorldView: Display: [S10.3] artmap def=24 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:228][  0]LogWorldView: Display: [S10.3] artmap def=25 asset=/Game/Art/Machines/SM_Assembler2.SM_Assembler2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:228][  0]LogWorldView: Display: [S10.3] artmap def=26 asset=/Game/Art/Machines/SM_Furnace2.SM_Furnace2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:228][  0]LogWorldView: Display: [S10.3] artmap def=27 asset=/Game/Art/Machines/SM_Crusher2.SM_Crusher2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=28 asset=/Game/Art/Machines/SM_StorageTank2.SM_StorageTank2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=29 asset=/Game/Art/Machines/SM_ChemicalPlant2.SM_ChemicalPlant2 meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=30 asset=/Game/Art/Machines/SM_Refinery.SM_Refinery meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=31 asset=/Game/Art/Machines/SM_Splitter.SM_Splitter meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=32 asset=/Game/Art/Machines/SM_Merger.SM_Merger meshLoaded=0 instances=0
+[2026.11.16-18.50.44:229][  0]LogWorldView: Display: [S10.3] artmap def=33 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:230][  0]LogWorldView: Display: [S10.3] artmap def=34 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:230][  0]LogWorldView: Display: [S10.3] artmap def=35 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:230][  0]LogWorldView: Display: [S10.3] artmap def=36 asset=<fallback BasicShapes> meshLoaded=0 instances=0
+[2026.11.16-18.50.44:230][  0]LogWorldView: Display: [S10.3] artmap summary: stagedTable=30 defs=37 defsWithArt=25 defsWithInstances=0 instances=0 loadedArtMeshes=0
+[2026.11.16-18.50.44:230][  0]LogWorldSceneContent: Display: [S10.8] content chunk (0,0): veins=2 nodes=2 props=6 1.57 ms
+[2026.11.16-18.50.44:230][  0]LogWorldSceneContent: Display: [S10.8] content chunk (-1,0): veins=6 nodes=6 props=5 1.56 ms
+[2026.11.16-18.50.44:231][  0]LogWorldSceneContent: Display: [S10.8] content chunk (0,-1): veins=2 nodes=2 props=4 1.57 ms
+[2026.11.16-18.50.44:231][  0]LogWorldSceneContent: Display: [S10.8] content chunk (-1,-1): veins=4 nodes=4 props=6 1.58 ms
+[2026.11.16-18.50.44:245][  0]LogWorldSceneContent: Display: [S10.8] node mesh loaded: /Game/Art/Nodes/SM_Node_IronOre.SM_Node_IronOre
+[2026.11.16-18.50.44:246][  0]LogWorldSceneContent: Display: [S10.8] node mesh loaded: /Game/Art/Nodes/SM_Node_Stone.SM_Node_Stone
+[2026.11.16-18.50.44:247][  0]LogWorldSceneContent: Display: [S10.8] prop mesh loaded: /Game/Art/Props/SM_Prop_FernCluster.SM_Prop_FernCluster
+[2026.11.16-18.50.44:248][  0]LogWorldSceneContent: Display: [S10.8] prop mesh loaded: /Game/Art/Props/SM_Prop_GrassTuft.SM_Prop_GrassTuft
+[2026.11.16-18.50.44:248][  0]LogWorldView: Display: [S10.8] scene content: nodes=2 props=2 chunks=4 meshes=4 build_ms=24.39
+[2026.11.16-18.50.44:248][  0]LogWorldView: Display: [S5] view synced: machines=0 belts=0 inserters=0 terrain=36864 tick=0
+[2026.11.16-18.50.44:249][  0]LogFactoryTerrainMesh: Display: [S12.5] terrain window: centerChunk=(0,0) side=3 chunks=9 tris=73728 pending=0 collision=9 stream=0.00ms immediate=1
+[2026.11.16-18.50.44:249][  0]LogWorldView: Display: [S10.8] scene content: nodes=2 props=2 chunks=4 meshes=4 build_ms=24.39
+[2026.11.16-18.50.44:249][  0]LogWorldView: Display: [S5] view synced: machines=0 belts=0 inserters=0 terrain=36864 tick=0
+[2026.11.16-18.50.44:249][  0]LogWorldGameMode: Display: [S5] world view spawned: machines=0 belts=0 inserters=0 terrain=36864
+[2026.11.16-18.50.44:250][  0]LogSceneLighting: Display: [S10.7] lighting: fully dynamic scene - force no precomputed lighting (runtime reflection captures are not 'unbuilt' baked data)
+[2026.11.16-18.50.44:250][  0]LogSceneLighting: Display: [S10.1] scene lighting took over: 8 duplicate light actor(s) off
+[2026.11.16-18.50.44:250][  0]LogSceneLighting: Display: [S10.1] lighting: sun=10.0/lux dir=(-9,-38) csm=2 fog=0.0350 sky=2.20 rtCapture(cvar=1,spheres=3) dupesOff=8 refreshes=0 (focus=(0,0,2283) span=2400cm)
+[2026.11.16-18.50.44:250][  0]LogWorldGameMode: Display: [S7] power overlay spawned
+[2026.11.16-18.50.44:251][  0]LogWorldCombatView: Display: [S10.8] enemy mesh loaded: /Game/Art/Enemies/SM_Enemy_Scavenger.SM_Enemy_Scavenger
+[2026.11.16-18.50.44:251][  0]LogWorldGameMode: Display: [S8] combat view spawned
+[2026.11.16-18.50.44:254][  0]LogWorldUITheme: Display: [S10.2] 中文字体已载入：Noto Sans SC（NotoSansSC-Regular_Font，runtime composite font）
+[2026.11.16-18.50.44:254][  0]LogWorldHud: Display: [S11] build palette built (24 chips)
+[2026.11.16-18.50.44:255][  0]LogWorldInventory: Display: [S7] inventory panel built (18 slots)
+[2026.11.16-18.50.44:260][  0]LogWorldTechTree: Display: [S11] tech tree built: 50 nodes (tech table 50)
+[2026.11.16-18.50.44:264][  0]LogWorldMachinePanel: Display: [S10.2] machine panel built
+[2026.11.16-18.50.44:264][  0]LogWorldHud: Display: [S10.2] HUD layout built (status/goal/toast/welcome/build/hotbar + 18-PanelSlot inventory + tech tree + machine panel)
+[2026.11.16-18.50.44:270][  0]LogWorldPC: Display: [S5] HUD widget created
+[2026.11.16-18.50.44:271][  0]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.11.16-18.50.44:271][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.11.16-18.50.44:271][  0]LogWorldSettings: Display: [S10.4] quality=高 screen=100% shadow=5 aa=4 bloom=5
+[2026.11.16-18.50.44:271][  0]LogWorldSettings: Display: [S10.4] master volume 80% -> 0.80 (Master Sound Class)
+[2026.11.16-18.50.44:272][  0]LogWorldSettings: Display: [S10.4] settings applied: 窗口 · 1600×900 · 画质高 · 音量80%
+[2026.11.16-18.50.44:272][  0]LogLoad: Took 0.166176 seconds to LoadMap(/Engine/Maps/Templates/Template_Default)
+[2026.11.16-18.50.44:272][  0]LogGlobalStatus: UEngine::LoadMap Load map complete /Engine/Maps/Templates/Template_Default
+[2026.11.16-18.50.44:272][  0]LogSlate: Display: Font face 'E:/gameset/Content/UI/Fonts/NotoSansSC-Regular.otf' subface index 0 successfully added to font face map in Game thread.
+[2026.11.16-18.50.44:280][  0]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Game thread.
+[2026.11.16-18.50.44:280][  0]LogSlate: Display: Took 0.000078 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Game thread.
+[2026.11.16-18.50.44:280][  0]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Game thread.
+[2026.11.16-18.50.44:280][  0]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.11.16-18.50.44:281][  0]LogModuleManager: InternalLoadLibrary: 'AutomationWorker' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AutomationWorker.dll')
+[2026.11.16-18.50.44:282][  0]LogModuleManager: InternalLoadLibrary: 'AutomationController' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AutomationController.dll')
+[2026.11.16-18.50.44:283][  0]LogModuleManager: InternalLoadLibrary: 'SequenceRecorder' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SequenceRecorder.dll')
+[2026.11.16-18.50.44:283][  0]LogModuleManager: InternalLoadLibrary: 'SequenceRecorderSections' ('D:/ue/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SequenceRecorderSections.dll')
+[2026.11.16-18.50.44:308][  0]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Render thread.
+[2026.11.16-18.50.44:308][  0]LogSlate: Display: Took 0.000085 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Render thread.
+[2026.11.16-18.50.44:309][  0]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Render thread.
+[2026.11.16-18.50.44:309][  0]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Render thread.
+[2026.11.16-18.50.44:362][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+[2026.11.16-18.50.44:362][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.11.16-18.50.44:363][  0]LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+[2026.11.16-18.50.44:363][  0]LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+[2026.11.16-18.50.44:432][  0]LogAssetRegistry: Display: Asset registry cache read as 118.7 MiB from E:/gameset/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_E655B42D4808CA3D2B6936B999D009F2.bin (memory-mapped=yes)
+[2026.11.16-18.50.44:433][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.071s loading caches from E:/gameset/Intermediate/CachedAssetRegistry.
+[2026.11.16-18.50.44:493][  0]LogAssetRegistry: AssetRegistryGather time 0.1127s: AssetDataDiscovery 0.0000s, AssetDataGather 0.0823s, StoreResults 0.0304s. Wall time 2.1200s.
+	NumCachedDirectories 1788. NumUncachedDirectories 44. NumCachedFiles 9121. NumUncachedFiles 12.
+	BackgroundTickInterruptions 0.
+[2026.11.16-18.50.44:495][  0]LogAssetRegistry: Display: Starting OnFilesLoaded.Broadcast
+[2026.11.16-18.50.44:496][  0]LogAssetRegistry: Display: Completed OnFilesLoaded.Broadcast: 0.002s
+[2026.11.16-18.50.44:497][  0]LogInit: Running DelayedAutoRegister Phase EndOfEngineInit
+[2026.11.16-18.50.44:551][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.11.16-18.50.44:551][  0]LogLoad: (Engine Initialization) Total time: 7.96 seconds
+[2026.11.16-18.50.44:552][  0]LogInit: Adding external input plugin.
+[2026.11.16-18.50.44:554][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.11.16-18.50.44:554][  0]LogCsvProfiler: Display: Metadata set : streamingpoolsizemb="1000"
+[2026.11.16-18.50.44:555][  0]LogRenderer: Forcing update for all mesh draw commands: SkyLight real-time capture change
+[2026.11.16-18.50.44:557][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/Art/Nodes/SM_Node_IronOre.SM_Node_IronOre being ready before playing
+[2026.11.16-18.50.44:558][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/Art/Nodes/SM_Node_Stone.SM_Node_Stone being ready before playing
+[2026.11.16-18.50.44:558][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/Art/Props/SM_Prop_FernCluster.SM_Prop_FernCluster being ready before playing
+[2026.11.16-18.50.44:558][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/Art/Props/SM_Prop_GrassTuft.SM_Prop_GrassTuft being ready before playing
+[2026.11.16-18.50.44:559][  0]LogStaticMesh: Display: Waiting on static mesh StaticMesh /Game/Art/Enemies/SM_Enemy_Scavenger.SM_Enemy_Scavenger being ready before playing
+[2026.11.16-18.50.44:563][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.44:563][  0]LogSlate: Display: Flushing composite font cache on Game thread. Clearing 2 entries in composite font map and 2 entries in font face map.
+[2026.11.16-18.50.44:659][  0]LogAutomationController: Ignoring very large delta of 16788848.69 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.11.16-18.50.44:659][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.44:660][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.16-18.50.44:660][  0]LogPython: Display: Running start-up script D:/ue/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... started...
+[2026.11.16-18.50.44:665][  0]LogPython: Display: Running start-up script D:/ue/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... took 5.472 ms
+[2026.11.16-18.50.44:665][  0]LogPython: Display: Running start-up script D:/ue/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2026.11.16-18.50.44:672][  0]LogPython: registering <class 'ControlRigWorkflows.workflow_deformation_rig_preset.provider'>
+
+[2026.11.16-18.50.44:681][  0]LogPython: Display: Running start-up script D:/ue/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 14.851 ms (total: 20.324 ms)
+[2026.11.16-18.50.44:681][  0]LogStreaming: Display: FlushAsyncLoading(199): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.16-18.50.44:713][  0]LogFreeModels: Display: [S13.1] model machine: asset=/Game/Imported/Free/Kenney/machine/StaticMeshes/SM_Kenney_Machine.SM_Kenney_Machine tris=267 verts=347 size_cm=(120.0,150.0,130.0) expected_h=130.0 material=/Game/Imported/Free/Kenney/machine/Materials/colormap.colormap loc=(750.0,-150.0,2131.0) rot_yaw=180.0 ground=sim
+[2026.11.16-18.50.44:717][  0]LogFreeModels: Display: [S13.1] model conveyor-long: asset=/Game/Imported/Free/Kenney/conveyor-long/StaticMeshes/SM_Kenney_ConveyorLong.SM_Kenney_ConveyorLong tris=196 verts=176 size_cm=(200.0,100.0,40.0) expected_h=40.0 material=/Game/Imported/Free/Kenney/conveyor-long/Materials/colormap.colormap loc=(750.0,50.0,2131.0) rot_yaw=90.0 ground=sim
+[2026.11.16-18.50.44:720][  0]LogFreeModels: Display: [S13.1] model scanner-high: asset=/Game/Imported/Free/Kenney/scanner-high/StaticMeshes/SM_Kenney_ScannerHigh.SM_Kenney_ScannerHigh tris=240 verts=268 size_cm=(48.4,177.4,127.0) expected_h=177.4 material=/Game/Imported/Free/Kenney/scanner-high/Materials/colormap.colormap loc=(750.0,250.0,2123.0) rot_yaw=180.0 ground=sim
+[2026.11.16-18.50.44:720][  1]LogFreeModels: Display: [S13.1] freemodels: player=(0,0,2583) forward=(1.00,0.00) distance=700cm row_center=(750.0,50.0) spawned=3/3 tris=703 RESULT=PASS
+[2026.11.16-18.50.44:721][  1]LogFreeModels: Display: [S13.1] freemodelshot: prefix=S13.1_FreeModels distance=700 dir=E:/gameset/Saved/Screenshots/S13.1 spawned=3 row_ground=2128 wide_ground=2175(sim) close_ground=2174(sim) wide_cam=(100,230,2475) close_cam=(330,10,2334)
+[2026.11.16-18.50.44:721][  1]LogEngine: Warning: UEngine::TickDeferredCommands took 40.18ms to execute 1 commands!
+[2026.11.16-18.50.44:721][  1]LogEngine: Warning: 	world.freemodelshot S13.1_FreeModels 700 1
+[2026.11.16-18.50.44:722][  1]LogWorldCombatView: Display: [S10.8] enemy view mesh: art=1 path=/Game/Art/Enemies/SM_Enemy_Scavenger.SM_Enemy_Scavenger cap=8
+[2026.11.16-18.50.44:725][  1]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Game thread.
+[2026.11.16-18.50.44:725][  1]LogSlate: Display: Took 0.000114 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Game thread.
+[2026.11.16-18.50.44:725][  1]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Game thread.
+[2026.11.16-18.50.44:725][  1]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.11.16-18.50.44:957][ 32]LogWorldPC: Display: [S7] build camera OFF
+[2026.11.16-18.50.44:957][ 32]LogFreeModels: Display: [S13.1] camera wide_prep: loc=(0,0,2583) rot=(pitch=0.0,yaw=0.0) fov=60.0 view_target=DefaultPawn_0 pawn=(100,230,2475) pawn_yaw=-15.5
+[2026.11.16-18.50.45:557][125]LogFreeModels: Display: [S13.1] camera wide_shot: loc=(100,230,2475) rot=(pitch=-22.0,yaw=-15.5) fov=60.0 view_target=DefaultPawn_0 pawn=(100,230,2475) pawn_yaw=-15.5
+[2026.11.16-18.50.45:557][125]LogFreeModels: Display: [S13.1] screenshot requested: E:/gameset/Saved/Screenshots/S13.1/S13.1_FreeModels_wide.png (ui=0)
+[2026.11.16-18.50.45:901][125]LogCore: Display: Tracing Screenshot "S13.1_FreeModels_wide" taken with size: 1920 x 1080
+[2026.11.16-18.50.46:382][174]LogWorldPC: Display: [S7] build camera OFF
+[2026.11.16-18.50.46:382][174]LogFreeModels: Display: [S13.1] camera close_prep: loc=(100,230,2475) rot=(pitch=-22.0,yaw=-15.5) fov=55.0 view_target=DefaultPawn_0 pawn=(330,10,2334) pawn_yaw=-1.4
+[2026.11.16-18.50.46:682][221]LogSceneLighting: Display: [S10.7] reflection captures: runtime=1 spheres=3 unbuilt=0 refreshes=1
+[2026.11.16-18.50.46:983][268]LogFreeModels: Display: [S13.1] camera close_shot: loc=(330,10,2334) rot=(pitch=-17.9,yaw=-1.4) fov=55.0 view_target=DefaultPawn_0 pawn=(330,10,2334) pawn_yaw=-1.4
+[2026.11.16-18.50.46:983][268]LogFreeModels: Display: [S13.1] screenshot requested: E:/gameset/Saved/Screenshots/S13.1/S13.1_FreeModels_close.png (ui=0)
+[2026.11.16-18.50.47:020][268]LogCore: Display: Tracing Screenshot "S13.1_FreeModels_close" taken with size: 1920 x 1080
+[2026.11.16-18.50.47:580][330]LogFreeModels: Display: [S13.1] shot files: wide=E:/gameset/Saved/Screenshots/S13.1/S13.1_FreeModels_wide.png close=E:/gameset/Saved/Screenshots/S13.1/S13.1_FreeModels_close.png
+[2026.11.16-18.50.48:480][471]LogFreeModels: Display: [S13.1] freemodelshot: auto quit
+[2026.11.16-18.50.48:494][471]LogWindows: FPlatformMisc::RequestExit(1, world.freemodelshot)
+[2026.11.16-18.50.48:494][471]LogWindows: FPlatformMisc::RequestExitWithStatus(1, 0, world.freemodelshot)
+[2026.11.16-18.50.48:494][471]LogCore: Engine exit requested (reason: Win RequestExit)

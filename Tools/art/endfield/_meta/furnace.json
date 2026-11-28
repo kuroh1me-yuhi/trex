@@ -1,0 +1,151 @@
+{
+  "id": "furnace",
+  "name": "熔炉",
+  "footprint": {
+    "width": 2,
+    "height": 2
+  },
+  "tile_m": 1.0,
+  "inset_m": 0.05,
+  "units": "metres, Z up, origin at bottom-centre, base at z=0",
+  "prototype": "S41b v2 (furnace / assembler only; T2 variants and the other six machines not built)",
+  "preview": "SM_furnace_preview.png",
+  "preview_render": "Cycles CPU 64 spp, 1024x1024, 3/4 view, 3-point area lights, grey background",
+  "build_script": "Tools/art/endfield/proto_build.py",
+  "verify_script": "Tools/art/endfield/proto_verify.py (re-import in separate Blender process)",
+  "verify_stats_file": "_stats/verify_v2.json",
+  "LOD0": {
+    "tris": 1720,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "components": 1,
+    "bbox_min": [
+      -0.95,
+      -0.95,
+      0.0
+    ],
+    "bbox_max": [
+      0.98,
+      0.95,
+      2.9
+    ],
+    "size": [
+      1.93,
+      1.9,
+      2.9
+    ],
+    "material_slots": 2,
+    "materials": [
+      {
+        "name": "MAT_A_PaintedMetal016",
+        "source_pack": "acg_PaintedMetal016_2K",
+        "files": [
+          "PaintedMetal016_2K-JPG_Color.jpg",
+          "PaintedMetal016_2K-JPG_NormalGL.jpg",
+          "PaintedMetal016_2K-JPG_Roughness.jpg",
+          "PaintedMetal016_2K-JPG_Metalness.jpg"
+        ]
+      },
+      {
+        "name": "MAT_B_Metal032",
+        "source_pack": "acg_Metal032_2K",
+        "files": [
+          "Metal032_2K-JPG_Color.jpg",
+          "Metal032_2K-JPG_NormalGL.jpg",
+          "Metal032_2K-JPG_Roughness.jpg",
+          "Metal032_2K-JPG_Metalness.jpg"
+        ]
+      }
+    ],
+    "signal_area_ratio": 0.0305,
+    "signal_mat": "MAT_A base colour = graded Color map x Color Attribute \"Signal\" (yellow mask)",
+    "file": "SM_furnace_LOD0.glb",
+    "bytes": 30836348,
+    "sha256": "ece1a31c7284e03093ca2f6393f918f75c54d0d3860d83c9bd516142241d1a9a",
+    "verify_reimport": {
+      "tris": 1720,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "material_slots": 2,
+      "bbox_min": [
+        -0.95,
+        -0.95,
+        0.0
+      ],
+      "bbox_max": [
+        0.98,
+        0.95,
+        2.9
+      ],
+      "signed_volume_world": 3.2544
+    }
+  },
+  "LOD1": {
+    "tris": 920,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "components": 1,
+    "bbox_min": [
+      -0.95,
+      -0.95,
+      0.0
+    ],
+    "bbox_max": [
+      0.98,
+      0.95,
+      2.9
+    ],
+    "size": [
+      1.93,
+      1.9,
+      2.9
+    ],
+    "material_slots": 2,
+    "materials": [
+      {
+        "name": "MAT_A_PaintedMetal016",
+        "source_pack": "acg_PaintedMetal016_2K",
+        "files": [
+          "PaintedMetal016_2K-JPG_Color.jpg",
+          "PaintedMetal016_2K-JPG_NormalGL.jpg",
+          "PaintedMetal016_2K-JPG_Roughness.jpg",
+          "PaintedMetal016_2K-JPG_Metalness.jpg"
+        ]
+      },
+      {
+        "name": "MAT_B_Metal032",
+        "source_pack": "acg_Metal032_2K",
+        "files": [
+          "Metal032_2K-JPG_Color.jpg",
+          "Metal032_2K-JPG_NormalGL.jpg",
+          "Metal032_2K-JPG_Roughness.jpg",
+          "Metal032_2K-JPG_Metalness.jpg"
+        ]
+      }
+    ],
+    "signal_area_ratio": 0.0306,
+    "signal_mat": "MAT_A base colour = graded Color map x Color Attribute \"Signal\" (yellow mask)",
+    "file": "SM_furnace_LOD1.glb",
+    "bytes": 30773184,
+    "sha256": "9511bbf5e870a443175f24797caacdd78e2935390a9eae902f8ab120adf1d090",
+    "verify_reimport": {
+      "tris": 920,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "material_slots": 2,
+      "bbox_min": [
+        -0.95,
+        -0.95,
+        0.0
+      ],
+      "bbox_max": [
+        0.98,
+        0.95,
+        2.9
+      ],
+      "signed_volume_world": 3.2093
+    }
+  }
+}

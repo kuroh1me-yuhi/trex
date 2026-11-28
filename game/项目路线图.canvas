@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# 项目路线图\n双击节点编辑；从节点边缘拖出新连线。","x":-160,"y":-280,"width":1900,"height":100,"color":"6"},
+		{"id":"m0","type":"text","text":"**M0 立项**\n2026-11 → 2027-02\n\n愿景 / 原型 / 预算\n\n退出：评审通过","x":-160,"y":0,"width":240,"height":160,"color":"1"},
+		{"id":"m1","type":"text","text":"**M1 垂直切片**\n2027-03 → 2027-11\n\n15 分钟可玩切片\n\n退出：盲测 70% 想继续","x":140,"y":0,"width":240,"height":160,"color":"2"},
+		{"id":"m2","type":"text","text":"**M2 生产就绪**\n2027-12 → 2028-06\n\n系统齐全 / 管线跑通\n\n退出：模板关卡可复制","x":440,"y":0,"width":240,"height":160,"color":"3"},
+		{"id":"m3","type":"text","text":"**M3 全面生产**\n2028-07 → 2030-03\n\n内容量产\n\n退出：内容 100% 完成","x":740,"y":0,"width":240,"height":160,"color":"4"},
+		{"id":"m4","type":"text","text":"**M4 Alpha**\n2030-06\n\n功能完整、可通关\n\n退出：无阻断 Bug","x":1040,"y":0,"width":240,"height":160,"color":"5"},
+		{"id":"m5","type":"text","text":"**M5 Beta**\n2031-01\n\n内容锁定、只修 Bug\n\n退出：崩溃率达标","x":1340,"y":0,"width":240,"height":160,"color":"2"},
+		{"id":"m6","type":"text","text":"**M6 发售**\n2031-03\n\nGold + 上线\n\n退出：认证通过","x":1640,"y":0,"width":240,"height":160,"color":"1"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"m0","fromSide":"right","toNode":"m1","toSide":"left"},
+		{"id":"e1","fromNode":"m1","fromSide":"right","toNode":"m2","toSide":"left"},
+		{"id":"e2","fromNode":"m2","fromSide":"right","toNode":"m3","toSide":"left"},
+		{"id":"e3","fromNode":"m3","fromSide":"right","toNode":"m4","toSide":"left"},
+		{"id":"e4","fromNode":"m4","fromSide":"right","toNode":"m5","toSide":"left"},
+		{"id":"e5","fromNode":"m5","fromSide":"right","toNode":"m6","toSide":"left"}
+	]
+}

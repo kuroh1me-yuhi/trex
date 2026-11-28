@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "startingUnlocks": {
+    "recipes": [
+      "iron_ingot",
+      "limonite_ingot",
+      "copper_ingot",
+      "iron_plate",
+      "copper_plate",
+      "iron_gear",
+      "copper_cable",
+      "furnace",
+      "assembler",
+      "lab_p1",
+      "research_pack_hand"
+    ]
+  },
+  "techs": [
+    {
+      "id": "power_basics",
+      "name": "电力基础",
+      "route": "power",
+      "cost": 10,
+      "prerequisites": [],
+      "unlocks": { "recipes": ["generator", "power_pole"] }
+    },
+    {
+      "id": "fuel_compaction",
+      "name": "燃料压制",
+      "route": "power",
+      "cost": 15,
+      "prerequisites": ["power_basics"],
+      "unlocks": { "recipes": ["solid_fuel"] }
+    },
+    {
+      "id": "grid_layout",
+      "name": "电网布局",
+      "route": "power",
+      "cost": 20,
+      "prerequisites": ["power_basics"],
+      "unlocks": { "recipes": ["generator_alt"] }
+    },
+    {
+      "id": "defense_basics",
+      "name": "基础防御",
+      "route": "power",
+      "cost": 25,
+      "prerequisites": ["power_basics"],
+      "unlocks": { "recipes": ["wall"] }
+    },
+    {
+      "id": "turret_automation",
+      "name": "自动炮塔",
+      "route": "power",
+      "cost": 30,
+      "prerequisites": ["defense_basics"],
+      "unlocks": { "recipes": ["gun_turret"] }
+    },
+    {
+      "id": "reinforced_armor",
+      "name": "强化装甲",
+      "route": "power",
+      "cost": 30,
+      "prerequisites": ["defense_basics"],
+      "unlocks": { "recipes": ["turret_alt"] }
+    },
+    {
+      "id": "efficient_burn",
+      "name": "高效燃烧",
+      "route": "power",
+      "cost": 30,
+      "prerequisites": ["fuel_compaction"],
+      "unlocks": { "recipes": ["solid_fuel_alt"] }
+    },
+    {
+      "id": "high_voltage",
+      "name": "高压输电",
+      "route": "power",
+      "cost": 35,
+      "prerequisites": ["grid_layout"],
+      "unlocks": { "recipes": ["power_pole_alt"] }
+    },
+    {
+      "id": "defense_network",
+      "name": "防御网络",
+      "route": "power",
+      "cost": 40,
+      "prerequisites": ["turret_automation", "high_voltage"],
+      "unlocks": { "recipes": ["wall_alt"] }
+    },
+
+    {
+      "id": "logistics_basics",
+      "name": "物流基础",
+      "route": "logistics",
+      "cost": 10,
+      "prerequisites": [],
+      "unlocks": { "recipes": ["miner", "belt_t1", "inserter"] }
+    },
+    {
+      "id": "belt_2",
+      "name": "高速传送带",
+      "route": "logistics",
+      "cost": 20,
+      "prerequisites": ["logistics_basics"],
+      "unlocks": { "recipes": ["belt_t2"] }
+    },
+    {
+      "id": "belt_3",
+      "name": "极速传送带",
+      "route": "logistics",
+      "cost": 35,
+      "prerequisites": ["belt_2"],
+      "unlocks": { "recipes": ["belt_t3"] }
+    },
+    {
+      "id": "storage_basics",
+      "name": "仓储基础",
+      "route": "logistics",
+      "cost": 15,
+      "prerequisites": ["logistics_basics"],
+      "unlocks": { "recipes": ["chest"] }
+    },
+    {
+      "id": "bulk_storage",
+      "name": "散装储存",
+      "route": "logistics",
+      "cost": 25,
+      "prerequisites": ["storage_basics"],
+      "unlocks": { "recipes": ["storage_tank"] }
+    },
+    {
+      "id": "belt_optimization",
+      "name": "传送带优化",
+      "route": "logistics",
+      "cost": 25,
+      "prerequisites": ["belt_2"],
+      "unlocks": { "recipes": ["belt_t2_alt"] }
+    },
+    {
+      "id": "high_speed_handling",
+      "name": "高速搬运",
+      "route": "logistics",
+      "cost": 35,
+      "prerequisites": ["belt_3"],
+      "unlocks": { "recipes": ["belt_t3_alt"] }
+    },
+    {
+      "id": "inserter_arms",
+      "name": "机械臂改良",
+      "route": "logistics",
+      "cost": 25,
+      "prerequisites": ["logistics_basics"],
+      "unlocks": { "recipes": ["inserter_alt"] }
+    },
+    {
+      "id": "storage_expansion",
+      "name": "仓储扩容",
+      "route": "logistics",
+      "cost": 30,
+      "prerequisites": ["storage_basics"],
+      "unlocks": { "recipes": ["chest_alt"] }
+    },
+    {
+      "id": "fluid_handling",
+      "name": "流体储运",
+      "route": "logistics",
+      "cost": 35,
+      "prerequisites": ["bulk_storage"],
+      "unlocks": { "recipes": ["storage_tank_alt"] }
+    },
+
+    {
+      "id": "stone_processing",
+      "name": "石料加工",
+      "route": "materials",
+      "cost": 10,
+      "prerequisites": [],
+      "unlocks": { "recipes": ["stone_brick"] }
+    },
+    {
+      "id": "ore_beneficiation",
+      "name": "选矿",
+      "route": "materials",
+      "cost": 20,
+      "prerequisites": ["stone_processing"],
+      "unlocks": { "recipes": ["iron_ingot_alt", "copper_ingot_alt"] }
+    },
+    {
+      "id": "metalworking",
+      "name": "金属加工",
+      "route": "materials",
+      "cost": 20,
+      "prerequisites": ["stone_processing"],
+      "unlocks": { "recipes": ["iron_gear_alt"] }
+    },
+    {
+      "id": "steel_processing",
+      "name": "炼钢",
+      "route": "materials",
+      "cost": 30,
+      "prerequisites": ["metalworking"],
+      "unlocks": { "recipes": ["foundry", "steel_ingot", "steel_plate"] }
+    },
+    {
+      "id": "alloy_smelting",
+      "name": "合金冶炼",
+      "route": "materials",
+      "cost": 35,
+      "prerequisites": ["steel_processing"],
+      "unlocks": { "recipes": ["steel_ingot_alt"] }
+    },
+    {
+      "id": "ore_crushing",
+      "name": "矿石破碎",
+      "route": "materials",
+      "cost": 30,
+      "prerequisites": ["metalworking"],
+      "unlocks": { "recipes": ["crusher", "rare_crystal"] }
+    },
+    {
+      "id": "circuitry",
+      "name": "电路",
+      "route": "materials",
+      "cost": 35,
+      "prerequisites": ["metalworking"],
+      "unlocks": { "recipes": ["circuit_board"] }
+    },
+    {
+      "id": "printed_circuits",
+      "name": "印刷电路",
+      "route": "materials",
+      "cost": 40,
+      "prerequisites": ["circuitry"],
+      "unlocks": { "recipes": ["circuit_board_alt"] }
+    },
+    {
+      "id": "electric_motors",
+      "name": "电动机",
+      "route": "materials",
+      "cost": 40,
+      "prerequisites": ["circuitry", "steel_processing"],
+      "unlocks": { "recipes": ["electric_motor"] }
+    },
+    {
+      "id": "advanced_circuits",
+      "name": "先进电路",
+      "route": "materials",
+      "cost": 45,
+      "prerequisites": ["printed_circuits", "ore_crushing"],
+      "unlocks": { "recipes": ["advanced_circuit"] }
+    },
+    {
+      "id": "chemistry_basics",
+      "name": "化学基础",
+      "route": "materials",
+      "cost": 40,
+      "prerequisites": ["steel_processing", "electric_motors"],
+      "unlocks": { "recipes": ["chemical_plant", "steam"] }
+    },
+    {
+      "id": "research_basics",
+      "name": "研究基础",
+      "route": "materials",
+      "cost": 35,
+      "prerequisites": ["circuitry", "electric_motors"],
+      "unlocks": { "recipes": ["lab", "research_pack"] }
+    },
+    {
+      "id": "advanced_automation",
+      "name": "高级自动化",
+      "route": "materials",
+      "cost": 50,
+      "prerequisites": ["research_basics", "electric_motors", "advanced_circuits"],
+      "unlocks": {
+        "recipes": ["assembler_alt", "assembler_2", "motor_assembly", "circuit_assembly"]
+      },
+      "notes": "S11 起接管 T2 组装线：组装机 II 与其两条量产配方（配方解锁上限 4 条已用满）。"
+    },
+    {
+      "id": "rocketry",
+      "name": "火箭学",
+      "route": "power",
+      "cost": 60,
+      "prerequisites": ["power_basics", "logistics_basics"],
+      "unlocks": { "recipes": ["launch_pad", "rocket_fuel"] },
+      "notes": "太空支线起点：同时挂电力基础与物流基础，避免单线卡死。"
+    },
+    {
+      "id": "orbital_platform",
+      "name": "轨道平台",
+      "route": "logistics",
+      "cost": 70,
+      "prerequisites": ["rocketry", "storage_basics"],
+      "unlocks": { "recipes": ["orbital_core"] }
+    },
+    {
+      "id": "satellite_power",
+      "name": "卫星供电",
+      "route": "power",
+      "cost": 75,
+      "prerequisites": ["orbital_platform", "grid_layout"],
+      "unlocks": { "recipes": ["solar_satellite", "satellite_part", "research_satellite"] }
+    },
+    {
+      "id": "asteroid_scan",
+      "name": "小行星探测",
+      "route": "materials",
+      "cost": 70,
+      "prerequisites": ["orbital_platform", "circuitry"],
+      "unlocks": { "recipes": ["asteroid_miner"] }
+    },
+    {
+      "id": "asteroid_mining",
+      "name": "小行星开采",
+      "route": "materials",
+      "cost": 80,
+      "prerequisites": ["asteroid_scan"],
+      "unlocks": { "recipes": ["titanium_ingot"] }
+    },
+    {
+      "id": "drone_logistics",
+      "name": "无人机物流",
+      "route": "logistics",
+      "cost": 85,
+      "prerequisites": ["orbital_platform", "belt_2"],
+      "unlocks": { "recipes": ["drone_port", "drone_part"] }
+    },
+    {
+      "id": "space_elevator",
+      "name": "太空电梯",
+      "route": "logistics",
+      "cost": 100,
+      "prerequisites": ["drone_logistics", "steel_processing"],
+      "unlocks": { "recipes": ["space_elevator", "elevator_cable"] }
+    },
+    {
+      "id": "orbital_alloy",
+      "name": "轨道合金",
+      "route": "materials",
+      "cost": 95,
+      "prerequisites": ["asteroid_mining", "steel_processing"],
+      "unlocks": { "recipes": ["orbital_alloy"] }
+    },
+    {
+      "id": "antimatter",
+      "name": "反物质",
+      "route": "materials",
+      "cost": 110,
+      "prerequisites": ["orbital_alloy", "chemistry_basics"],
+      "unlocks": { "recipes": ["antimatter", "particle_collider"] }
+    },
+    {
+      "id": "megastructure_engineering",
+      "name": "巨构工程",
+      "route": "power",
+      "cost": 120,
+      "prerequisites": ["space_elevator", "antimatter"],
+      "unlocks": { "recipes": ["megastructure_frame"] }
+    },
+    {
+      "id": "restart_array",
+      "name": "重启阵列",
+      "route": "power",
+      "cost": 140,
+      "prerequisites": ["megastructure_engineering", "research_basics"],
+      "unlocks": { "recipes": ["restart_array_node"] }
+    },
+    {
+      "id": "universe_reset",
+      "name": "宇宙重启",
+      "route": "power",
+      "cost": 160,
+      "prerequisites": ["restart_array", "advanced_automation"],
+      "unlocks": { "recipes": ["megastructure_frame_alt"] },
+      "notes": "终局节点；配方用反物质焊接巨构，Phase 2 再接真正的重启条件。"
+    },
+    {
+      "id": "advanced_smelting",
+      "name": "高级熔炼",
+      "route": "materials",
+      "cost": 50,
+      "prerequisites": ["steel_processing"],
+      "unlocks": { "recipes": ["furnace_2"] },
+      "notes": "S11 T2 熔炉：2× 速度，跑全部 smelting 配方。"
+    },
+    {
+      "id": "industrial_crushing",
+      "name": "工业破碎",
+      "route": "materials",
+      "cost": 55,
+      "prerequisites": ["ore_crushing", "steel_processing"],
+      "unlocks": { "recipes": ["crusher_2"] },
+      "notes": "S11 T2 破碎机：2× 速度，跑 crushing 配方。"
+    },
+    {
+      "id": "refining",
+      "name": "化学精炼",
+      "route": "materials",
+      "cost": 60,
+      "prerequisites": ["chemistry_basics", "steel_processing"],
+      "unlocks": { "recipes": ["refinery", "refined_steel"] },
+      "notes": "S11 T2 精炼厂 + 精炼钢板（钢锭+煤→钢板）；石油精炼留 P2。"
+    },
+    {
+      "id": "chemical_processing",
+      "name": "化工量产",
+      "route": "materials",
+      "cost": 65,
+      "prerequisites": ["chemistry_basics", "advanced_circuits"],
+      "unlocks": { "recipes": ["chemical_plant_2"] },
+      "notes": "S11 T2 化工厂：2× 速度，跑 chemistry 配方。"
+    },
+    {
+      "id": "flow_control",
+      "name": "流量控制",
+      "route": "logistics",
+      "cost": 30,
+      "prerequisites": ["belt_2", "circuitry"],
+      "unlocks": { "recipes": ["splitter", "merger"] },
+      "notes": "S11 只解锁可建造：分流器/合流器行为暂时按传送带直通，真正的逻辑 S12。"
+    },
+    {
+      "id": "bulk_fluid_storage",
+      "name": "大容量储运",
+      "route": "logistics",
+      "cost": 45,
+      "prerequisites": ["bulk_storage", "steel_processing"],
+      "unlocks": { "recipes": ["storage_tank_2"] },
+      "notes": "S11 T2 储罐：容量 20000。"
+    }
+  ]
+}

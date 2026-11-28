@@ -1,0 +1,3 @@
+﻿[2026.11.16-17.34.37:087][  0]LogWorldS8Test: Display: [S8][P1DEMO] result: s7Chest=3/3 techs=2 shots=6 kills=2/2 isolatedShots=0 shield=100->50 hp=2 saves=3 checksum=251c214bb0cba975
+[2026.11.16-17.34.37:087][  0]LogWorldS8Test: Display: [S8] RESULT: PASS (57 checks, 1 notes)
+[2026.11.16-17.34.37:087][  0]LogWorldS8Commandlet: Display: [S8] summary: S8 selftest: checks=57 notes=1 RESULT=PASS

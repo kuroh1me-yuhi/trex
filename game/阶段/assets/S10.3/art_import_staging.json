@@ -1,0 +1,1697 @@
+{
+  "generatedUtc": "2026-11-16T05:29:09Z",
+  "project": "E:/gameset",
+  "textures": {
+    "ok": [
+      {
+        "asset": "T_TrimSheet_BaseColor",
+        "channel": "basecolor",
+        "atlas": "trim",
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "path": "/Game/Art/Textures/T_TrimSheet_BaseColor"
+      },
+      {
+        "asset": "T_TrimSheet_Normal",
+        "channel": "normal",
+        "atlas": "trim",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+        "path": "/Game/Art/Textures/T_TrimSheet_Normal"
+      },
+      {
+        "asset": "T_TrimSheet_Roughness",
+        "channel": "roughness",
+        "atlas": "trim",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_TrimSheet_Roughness"
+      },
+      {
+        "asset": "T_TrimSheet_Metallic",
+        "channel": "metallic",
+        "atlas": "trim",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_TrimSheet_Metallic"
+      },
+      {
+        "asset": "T_TrimSheet_AO",
+        "channel": "ao",
+        "atlas": "trim",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_TrimSheet_AO"
+      },
+      {
+        "asset": "T_TrimSheet_Emissive",
+        "channel": "emissive",
+        "atlas": "trim",
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "path": "/Game/Art/Textures/T_TrimSheet_Emissive"
+      },
+      {
+        "asset": "T_DetailAtlas_BaseColor",
+        "channel": "basecolor",
+        "atlas": "detail",
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_BaseColor"
+      },
+      {
+        "asset": "T_DetailAtlas_Normal",
+        "channel": "normal",
+        "atlas": "detail",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_Normal"
+      },
+      {
+        "asset": "T_DetailAtlas_Roughness",
+        "channel": "roughness",
+        "atlas": "detail",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_Roughness"
+      },
+      {
+        "asset": "T_DetailAtlas_Metallic",
+        "channel": "metallic",
+        "atlas": "detail",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_Metallic"
+      },
+      {
+        "asset": "T_DetailAtlas_AO",
+        "channel": "ao",
+        "atlas": "detail",
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_AO"
+      },
+      {
+        "asset": "T_DetailAtlas_Emissive",
+        "channel": "emissive",
+        "atlas": "detail",
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "path": "/Game/Art/Textures/T_DetailAtlas_Emissive"
+      }
+    ],
+    "failed": []
+  },
+  "materials": {
+    "MI_SM_Trim_Accent": {
+      "path": "/Game/Art/Materials/MI_SM_Trim_Accent",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "trim",
+      "role": "Accent",
+      "flatBaseColor": [
+        0.02,
+        0.42,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.35,
+      "emissive": 18.0,
+      "flatten": 0.6
+    },
+    "MI_SM_Trim_Body": {
+      "path": "/Game/Art/Materials/MI_SM_Trim_Body",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "trim",
+      "role": "Body",
+      "flatBaseColor": [
+        0.8,
+        0.82,
+        0.85
+      ],
+      "metallic": 0.15,
+      "roughness": 0.62,
+      "emissive": 0.0,
+      "flatten": 0.86
+    },
+    "MI_SM_Trim_Dark": {
+      "path": "/Game/Art/Materials/MI_SM_Trim_Dark",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "trim",
+      "role": "Dark",
+      "flatBaseColor": [
+        0.055,
+        0.062,
+        0.07
+      ],
+      "metallic": 0.3,
+      "roughness": 0.55,
+      "emissive": 0.0,
+      "flatten": 0.85
+    },
+    "MI_SM_Trim_Metal": {
+      "path": "/Game/Art/Materials/MI_SM_Trim_Metal",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "trim",
+      "role": "Metal",
+      "flatBaseColor": [
+        0.455,
+        0.48,
+        0.52
+      ],
+      "metallic": 0.62,
+      "roughness": 0.38,
+      "emissive": 0.0,
+      "flatten": 0.8
+    },
+    "MI_SM_Detail_Stone": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Stone",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Stone",
+      "flatBaseColor": [
+        0.42,
+        0.4,
+        0.36
+      ],
+      "metallic": 0.0,
+      "roughness": 0.86,
+      "emissive": 0.0,
+      "flatten": 0.9
+    },
+    "MI_SM_Detail_Metal": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Metal",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Metal",
+      "flatBaseColor": [
+        0.44,
+        0.46,
+        0.5
+      ],
+      "metallic": 0.6,
+      "roughness": 0.42,
+      "emissive": 0.0,
+      "flatten": 0.82
+    },
+    "MI_SM_Detail_Dark": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Dark",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Dark",
+      "flatBaseColor": [
+        0.06,
+        0.065,
+        0.07
+      ],
+      "metallic": 0.25,
+      "roughness": 0.62,
+      "emissive": 0.0,
+      "flatten": 0.86
+    },
+    "MI_SM_Detail_Accent": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Accent",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Accent",
+      "flatBaseColor": [
+        0.02,
+        0.42,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.35,
+      "emissive": 14.0,
+      "flatten": 0.65
+    },
+    "MI_SM_Detail_Coal": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Coal",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Coal",
+      "flatBaseColor": [
+        0.045,
+        0.045,
+        0.05
+      ],
+      "metallic": 0.15,
+      "roughness": 0.8,
+      "emissive": 0.0,
+      "flatten": 0.88
+    },
+    "MI_SM_Detail_OreCopper": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_OreCopper",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "OreCopper",
+      "flatBaseColor": [
+        0.55,
+        0.28,
+        0.12
+      ],
+      "metallic": 0.45,
+      "roughness": 0.62,
+      "emissive": 0.0,
+      "flatten": 0.86
+    },
+    "MI_SM_Detail_Crystal": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Crystal",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Crystal",
+      "flatBaseColor": [
+        0.3,
+        0.62,
+        0.68
+      ],
+      "metallic": 0.1,
+      "roughness": 0.28,
+      "emissive": 3.0,
+      "flatten": 0.8
+    },
+    "MI_SM_Detail_Board": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Board",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Board",
+      "flatBaseColor": [
+        0.28,
+        0.2,
+        0.13
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "emissive": 0.0,
+      "flatten": 0.88
+    },
+    "MI_SM_Detail_OreIron": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_OreIron",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "OreIron",
+      "flatBaseColor": [
+        0.45,
+        0.24,
+        0.14
+      ],
+      "metallic": 0.45,
+      "roughness": 0.62,
+      "emissive": 0.0,
+      "flatten": 0.86
+    },
+    "MI_SM_Detail_Oil": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Oil",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Oil",
+      "flatBaseColor": [
+        0.03,
+        0.03,
+        0.035
+      ],
+      "metallic": 0.0,
+      "roughness": 0.35,
+      "emissive": 0.0,
+      "flatten": 0.85
+    },
+    "MI_SM_Detail_Rare": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Rare",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Rare",
+      "flatBaseColor": [
+        0.45,
+        0.3,
+        0.62
+      ],
+      "metallic": 0.3,
+      "roughness": 0.45,
+      "emissive": 2.5,
+      "flatten": 0.84
+    },
+    "MI_SM_Detail_Iron": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Iron",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Iron",
+      "flatBaseColor": [
+        0.38,
+        0.39,
+        0.41
+      ],
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "emissive": 0.0,
+      "flatten": 0.82
+    },
+    "MI_SM_Detail_Brick": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Brick",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Brick",
+      "flatBaseColor": [
+        0.4,
+        0.22,
+        0.16
+      ],
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "emissive": 0.0,
+      "flatten": 0.88
+    },
+    "MI_SM_Detail_Paper": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Paper",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Paper",
+      "flatBaseColor": [
+        0.72,
+        0.7,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "emissive": 0.0,
+      "flatten": 0.9
+    },
+    "MI_SM_Detail_Body": {
+      "path": "/Game/Art/Materials/MI_SM_Detail_Body",
+      "parent": "/Game/Art/Materials/M_SM_Atlas.M_SM_Atlas",
+      "atlas": "detail",
+      "role": "Body",
+      "flatBaseColor": [
+        0.78,
+        0.79,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.7,
+      "emissive": 0.0,
+      "flatten": 0.88
+    }
+  },
+  "machines": [
+    {
+      "asset": "SM_Assembler",
+      "id": "assembler",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Assembler",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        291.7,
+        390.0,
+        209.7
+      ]
+    },
+    {
+      "asset": "SM_Assembler2",
+      "id": "assembler_2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Assembler2",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        391.5,
+        536.0,
+        326.8
+      ]
+    },
+    {
+      "asset": "SM_BeltT1",
+      "id": "belt_t1",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_BeltT1",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        99.2,
+        152.5,
+        40.8
+      ]
+    },
+    {
+      "asset": "SM_BeltT2",
+      "id": "belt_t2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_BeltT2",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        99.2,
+        152.5,
+        40.8
+      ]
+    },
+    {
+      "asset": "SM_BeltT3",
+      "id": "belt_t3",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_BeltT3",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        99.2,
+        152.5,
+        40.8
+      ]
+    },
+    {
+      "asset": "SM_ChemicalPlant",
+      "id": "chemical_plant",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_ChemicalPlant",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        291.7,
+        390.0,
+        267.9
+      ]
+    },
+    {
+      "asset": "SM_ChemicalPlant2",
+      "id": "chemical_plant_2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_ChemicalPlant2",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9848,
+      "trisManifest": 9848,
+      "boundsCm": [
+        390.6,
+        526.5,
+        317.2
+      ]
+    },
+    {
+      "asset": "SM_Chest",
+      "id": "chest",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Chest",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        97.2,
+        116.5,
+        67.1
+      ]
+    },
+    {
+      "asset": "SM_Crusher",
+      "id": "crusher",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Crusher",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        192.7,
+        253.5,
+        171.6
+      ]
+    },
+    {
+      "asset": "SM_Crusher2",
+      "id": "crusher_2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Crusher2",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        291.7,
+        390.0,
+        203.6
+      ]
+    },
+    {
+      "asset": "SM_Foundry",
+      "id": "foundry",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Foundry",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        291.7,
+        390.0,
+        285.4
+      ]
+    },
+    {
+      "asset": "SM_Furnace",
+      "id": "furnace",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Furnace",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        192.7,
+        253.5,
+        226.3
+      ]
+    },
+    {
+      "asset": "SM_Furnace2",
+      "id": "furnace_2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Furnace2",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        291.7,
+        390.0,
+        308.2
+      ]
+    },
+    {
+      "asset": "SM_Generator",
+      "id": "generator",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Generator",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        305.0,
+        296.5,
+        211.7
+      ]
+    },
+    {
+      "asset": "SM_GunTurret",
+      "id": "gun_turret",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_GunTurret",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        135.6,
+        115.4,
+        74.9
+      ]
+    },
+    {
+      "asset": "SM_Inserter",
+      "id": "inserter",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Inserter",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        95.7,
+        115.4,
+        64.4
+      ]
+    },
+    {
+      "asset": "SM_Lab",
+      "id": "lab",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Lab",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        291.7,
+        390.0,
+        209.7
+      ]
+    },
+    {
+      "asset": "SM_MegaLab",
+      "id": "mega_lab",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_MegaLab",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        391.5,
+        526.5,
+        288.0
+      ]
+    },
+    {
+      "asset": "SM_MegaMiner",
+      "id": "mega_miner",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_MegaMiner",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        439.0,
+        526.5,
+        329.9
+      ]
+    },
+    {
+      "asset": "SM_Merger",
+      "id": "merger",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Merger",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        138.0,
+        117.0,
+        109.6
+      ]
+    },
+    {
+      "asset": "SM_Miner",
+      "id": "miner",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Miner",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9306,
+      "trisManifest": 9306,
+      "boundsCm": [
+        223.2,
+        253.5,
+        277.1
+      ]
+    },
+    {
+      "asset": "SM_PowerPole",
+      "id": "power_pole",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_PowerPole",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        95.7,
+        137.5,
+        475.1
+      ]
+    },
+    {
+      "asset": "SM_PowerTower",
+      "id": "power_tower",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_PowerTower",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9310,
+      "trisManifest": 9310,
+      "boundsCm": [
+        183.8,
+        295.0,
+        560.1
+      ]
+    },
+    {
+      "asset": "SM_Reactor",
+      "id": "reactor",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Reactor",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 11156,
+      "trisManifest": 11156,
+      "boundsCm": [
+        390.6,
+        526.5,
+        371.6
+      ]
+    },
+    {
+      "asset": "SM_Refinery",
+      "id": "refinery",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Refinery",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 8380,
+      "trisManifest": 8380,
+      "boundsCm": [
+        389.0,
+        426.5,
+        376.6
+      ]
+    },
+    {
+      "asset": "SM_Splitter",
+      "id": "splitter",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Splitter",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9304,
+      "trisManifest": 9304,
+      "boundsCm": [
+        138.0,
+        117.0,
+        109.6
+      ]
+    },
+    {
+      "asset": "SM_StorageTank",
+      "id": "storage_tank",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_StorageTank",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        201.2,
+        259.6,
+        255.1
+      ]
+    },
+    {
+      "asset": "SM_StorageTank2",
+      "id": "storage_tank_2",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_StorageTank2",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        302.9,
+        396.1,
+        309.6
+      ]
+    },
+    {
+      "asset": "SM_TrainLoader",
+      "id": "train_loader",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_TrainLoader",
+      "lods": 2,
+      "collisions": 2,
+      "collisionDetail": "box=0 convex=2 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9300,
+      "trisManifest": 9300,
+      "boundsCm": [
+        520.0,
+        463.0,
+        383.8
+      ]
+    },
+    {
+      "asset": "SM_Wall",
+      "id": "wall",
+      "category": "Machines",
+      "path": "/Game/Art/Machines/SM_Wall",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Trim_Metal->MI_SM_Trim_Metal",
+        "M_PBR_Trim_Dark->MI_SM_Trim_Dark",
+        "M_PBR_Trim_Body->MI_SM_Trim_Body",
+        "M_PBR_Trim_Accent->MI_SM_Trim_Accent",
+        "M_Metal->MI_SM_Trim_Metal",
+        "M_Dark->MI_SM_Trim_Dark",
+        "M_Body->MI_SM_Trim_Body",
+        "M_Accent->MI_SM_Trim_Accent"
+      ],
+      "trisLod0": 9308,
+      "trisManifest": 9308,
+      "boundsCm": [
+        100.2,
+        117.5,
+        151.6
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "asset": "SM_Node_AncientCache",
+      "id": "ancient_cache",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_AncientCache",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent"
+      ],
+      "trisLod0": 264,
+      "trisManifest": 264,
+      "boundsCm": [
+        112.0,
+        90.0,
+        76.0
+      ]
+    },
+    {
+      "asset": "SM_Node_Coal",
+      "id": "coal",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_Coal",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Coal->MI_SM_Detail_Coal"
+      ],
+      "trisLod0": 1656,
+      "trisManifest": 1656,
+      "boundsCm": [
+        164.2,
+        123.4,
+        95.7
+      ]
+    },
+    {
+      "asset": "SM_Node_CopperOre",
+      "id": "copper_ore",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_CopperOre",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_OreCopper->MI_SM_Detail_OreCopper"
+      ],
+      "trisLod0": 1612,
+      "trisManifest": 1612,
+      "boundsCm": [
+        157.2,
+        119.4,
+        102.2
+      ]
+    },
+    {
+      "asset": "SM_Node_CrystalGeode",
+      "id": "crystal_geode",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_CrystalGeode",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal"
+      ],
+      "trisLod0": 1912,
+      "trisManifest": 1912,
+      "boundsCm": [
+        154.6,
+        123.5,
+        126.0
+      ]
+    },
+    {
+      "asset": "SM_Node_Fungal",
+      "id": "fungal_node",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_Fungal",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Board->MI_SM_Detail_Board",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal"
+      ],
+      "trisLod0": 834,
+      "trisManifest": 834,
+      "boundsCm": [
+        88.9,
+        73.1,
+        92.5
+      ]
+    },
+    {
+      "asset": "SM_Node_IronOre",
+      "id": "iron_ore",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_IronOre",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_OreIron->MI_SM_Detail_OreIron"
+      ],
+      "trisLod0": 1568,
+      "trisManifest": 1568,
+      "boundsCm": [
+        160.4,
+        131.8,
+        93.9
+      ]
+    },
+    {
+      "asset": "SM_Node_OilSeep",
+      "id": "oil_seep",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_OilSeep",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Oil->MI_SM_Detail_Oil",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark"
+      ],
+      "trisLod0": 782,
+      "trisManifest": 782,
+      "boundsCm": [
+        150.8,
+        95.6,
+        57.5
+      ]
+    },
+    {
+      "asset": "SM_Node_RareOre",
+      "id": "rare_ore",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_RareOre",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Rare->MI_SM_Detail_Rare",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal"
+      ],
+      "trisLod0": 1856,
+      "trisManifest": 1856,
+      "boundsCm": [
+        168.3,
+        138.9,
+        124.7
+      ]
+    },
+    {
+      "asset": "SM_Node_ScrapHeap",
+      "id": "scrap_heap",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_ScrapHeap",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Iron->MI_SM_Detail_Iron"
+      ],
+      "trisLod0": 1840,
+      "trisManifest": 2096,
+      "boundsCm": [
+        149.6,
+        106.5,
+        71.5
+      ]
+    },
+    {
+      "asset": "SM_Node_Stone",
+      "id": "stone",
+      "category": "Nodes",
+      "path": "/Game/Art/Nodes/SM_Node_Stone",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone"
+      ],
+      "trisLod0": 1590,
+      "trisManifest": 1590,
+      "boundsCm": [
+        169.9,
+        122.3,
+        98.6
+      ]
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_Prop_AlienTree",
+      "id": "alien_tree",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_AlienTree",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Brick->MI_SM_Detail_Brick",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal",
+        "M_PBR_Detail_Board->MI_SM_Detail_Board"
+      ],
+      "trisLod0": 760,
+      "trisManifest": 760,
+      "boundsCm": [
+        173.9,
+        178.0,
+        292.6
+      ]
+    },
+    {
+      "asset": "SM_Prop_BoulderCluster",
+      "id": "boulder_cluster",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_BoulderCluster",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone"
+      ],
+      "trisLod0": 624,
+      "trisManifest": 624,
+      "boundsCm": [
+        168.4,
+        124.1,
+        94.9
+      ]
+    },
+    {
+      "asset": "SM_Prop_CrystalFormation",
+      "id": "crystal_formation",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_CrystalFormation",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal"
+      ],
+      "trisLod0": 754,
+      "trisManifest": 766,
+      "boundsCm": [
+        89.4,
+        68.2,
+        112.2
+      ]
+    },
+    {
+      "asset": "SM_Prop_FernCluster",
+      "id": "fern_cluster",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_FernCluster",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Board->MI_SM_Detail_Board"
+      ],
+      "trisLod0": 684,
+      "trisManifest": 684,
+      "boundsCm": [
+        110.3,
+        108.4,
+        48.0
+      ]
+    },
+    {
+      "asset": "SM_Prop_GrassTuft",
+      "id": "grass_tuft",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_GrassTuft",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Board->MI_SM_Detail_Board"
+      ],
+      "trisLod0": 1012,
+      "trisManifest": 1012,
+      "boundsCm": [
+        86.0,
+        76.5,
+        65.5
+      ]
+    },
+    {
+      "asset": "SM_Prop_MushroomCluster",
+      "id": "mushroom_cluster",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_MushroomCluster",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Paper->MI_SM_Detail_Paper",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal"
+      ],
+      "trisLod0": 888,
+      "trisManifest": 888,
+      "boundsCm": [
+        86.9,
+        69.5,
+        59.8
+      ]
+    },
+    {
+      "asset": "SM_Prop_PineTree",
+      "id": "pine_tree",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_PineTree",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Brick->MI_SM_Detail_Brick",
+        "M_PBR_Detail_Board->MI_SM_Detail_Board"
+      ],
+      "trisLod0": 392,
+      "trisManifest": 392,
+      "boundsCm": [
+        155.4,
+        155.4,
+        282.0
+      ]
+    },
+    {
+      "asset": "SM_Prop_RuinedPillar",
+      "id": "ruined_pillar",
+      "category": "Props",
+      "path": "/Game/Art/Props/SM_Prop_RuinedPillar",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Stone->MI_SM_Detail_Stone",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal"
+      ],
+      "trisLod0": 520,
+      "trisManifest": 520,
+      "boundsCm": [
+        112.0,
+        92.0,
+        214.0
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "asset": "SM_Enemy_Brute",
+      "id": "brute",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Brute",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent"
+      ],
+      "trisLod0": 888,
+      "trisManifest": 888,
+      "boundsCm": [
+        180.0,
+        75.0,
+        215.3
+      ]
+    },
+    {
+      "asset": "SM_Enemy_Drone",
+      "id": "drone",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Drone",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal"
+      ],
+      "trisLod0": 600,
+      "trisManifest": 600,
+      "boundsCm": [
+        202.8,
+        78.4,
+        54.7
+      ]
+    },
+    {
+      "asset": "SM_Enemy_Scavenger",
+      "id": "scavenger",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Scavenger",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent"
+      ],
+      "trisLod0": 712,
+      "trisManifest": 712,
+      "boundsCm": [
+        93.1,
+        46.0,
+        182.9
+      ]
+    },
+    {
+      "asset": "SM_Enemy_Sentinel",
+      "id": "sentinel",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Sentinel",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent"
+      ],
+      "trisLod0": 628,
+      "trisManifest": 628,
+      "boundsCm": [
+        152.0,
+        130.0,
+        157.0
+      ]
+    },
+    {
+      "asset": "SM_Enemy_Spitter",
+      "id": "spitter",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Spitter",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Crystal->MI_SM_Detail_Crystal",
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal"
+      ],
+      "trisLod0": 580,
+      "trisManifest": 580,
+      "boundsCm": [
+        166.2,
+        87.0,
+        100.1
+      ]
+    },
+    {
+      "asset": "SM_Enemy_Titan",
+      "id": "titan",
+      "category": "Enemies",
+      "path": "/Game/Art/Enemies/SM_Enemy_Titan",
+      "lods": 2,
+      "collisions": 1,
+      "collisionDetail": "box=0 convex=1 sphere=0 capsule=0",
+      "collisionSource": "UCX",
+      "materials": [
+        "M_PBR_Detail_Dark->MI_SM_Detail_Dark",
+        "M_PBR_Detail_Metal->MI_SM_Detail_Metal",
+        "M_PBR_Detail_Body->MI_SM_Detail_Body",
+        "M_PBR_Detail_Accent->MI_SM_Detail_Accent"
+      ],
+      "trisLod0": 1272,
+      "trisManifest": 1272,
+      "boundsCm": [
+        295.0,
+        108.0,
+        377.0
+      ]
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "Machines": 30,
+    "Nodes": 10,
+    "Props": 8,
+    "Enemies": 6
+  },
+  "expected": {
+    "Machines": 30,
+    "Nodes": 10,
+    "Props": 8,
+    "Enemies": 6
+  },
+  "textureCounts": {
+    "ok": 12,
+    "failed": 0
+  },
+  "ok": true
+}

@@ -1,0 +1,10 @@
+# Derived texture caches -- regenerate with _texcache.py / _tex_mr.py, never commit.
+_packs/
+_tex/
+_tex_clean/
+_tex_clean_lo/
+_tex_lo/
+__pycache__/
+
+# Throwaway scratch scripts.
+_t_smooth.py

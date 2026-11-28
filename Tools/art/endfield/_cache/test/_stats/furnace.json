@@ -1,0 +1,70 @@
+{
+ "id": "furnace",
+ "base_id": "furnace",
+ "name_cn": "熔炉",
+ "variant": "t1",
+ "footprint_cells": [
+  2,
+  2
+ ],
+ "tile_m": 1.0,
+ "inset_m": 0.05,
+ "footprint_xy_m": [
+  1.9,
+  1.9
+ ],
+ "lods": {
+  "LOD0": {
+   "tris": 1872,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -0.93,
+    0.95,
+    -0.93,
+    0.93,
+    0.0,
+    2.69
+   ],
+   "size_xyz": [
+    1.88,
+    1.86,
+    2.69
+   ],
+   "uv_present": true,
+   "material_slots": 1,
+   "file": "SM_furnace_LOD0.glb",
+   "bytes": 7724256,
+   "sha256": "46af1affad44ad11f5728d08b5cedae01a792aa3971c1ee31387e65900a86d8e",
+   "detail_parts_skipped": 0,
+   "budget_tris": 6000,
+   "within_budget": true
+  },
+  "LOD1": {
+   "tris": 1396,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -0.93,
+    0.95,
+    -0.93,
+    0.93,
+    0.0,
+    2.69
+   ],
+   "size_xyz": [
+    1.88,
+    1.86,
+    2.69
+   ],
+   "uv_present": true,
+   "material_slots": 1,
+   "file": "SM_furnace_LOD1.glb",
+   "bytes": 7697208,
+   "sha256": "b992d86f0ef46e3e1dde92d687898c0d450a191337a386eb2ee361d497d4c6ba",
+   "detail_parts_skipped": 12,
+   "budget_tris": 1500,
+   "within_budget": true
+  }
+ }
+}

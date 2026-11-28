@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://world.local/schemas/item.schema.json",
+  "title": "World item table",
+  "description": "物品静态定义。ID 为小写蛇形，运行时由 Tools/gen_data_header.py 映射为 uint16 索引。数值单位见 Data/README.md。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "items"],
+  "properties": {
+    "schemaVersion": {
+      "description": "数据结构版本；破坏性变更时 +1，并配 Save Migration。",
+      "const": 1
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/item" }
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{1,47}$"
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "category", "stackSize"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "category": {
+          "enum": ["ore", "ingot", "material", "part", "component", "fuel", "fluid", "research", "building"]
+        },
+        "stackSize": { "type": "integer", "minimum": 1, "maximum": 1000 },
+        "fuelValue": {
+          "description": "燃烧值，单位：10 Hz 模拟 tick（1 tick = 100 ms）。",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "oreType": {
+          "description": "矿物类型；仅 category=ore 可填，S2 矿脉生成按此分槽。",
+          "enum": ["magnetite", "chalcopyrite", "coal", "stone", "oilsands", "monazite", "limonite", "natural_gas", "sulfur", "bauxite", "spodumene", "pitchblende"]
+        },
+        "source": {
+          "description": "true = 环境直接来源（如水体），当前无对应配方。",
+          "type": "boolean"
+        },
+        "notes": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}

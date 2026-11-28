@@ -1,0 +1,14 @@
+﻿LogWorldHud: Display: [S11] build palette built (22 chips)
+LogWorldTechTree: Display: [S11] tech tree built: 50 nodes (tech table 50)
+LogWorldUI: Display: [S11] builddef[15/22] assembler_2 def=25 item=59 kind=2 belt=0 size=4x4 recipes=54 locked=1 reason="LOCKED: RESEARCH advanced_automation"
+LogWorldUI: Display: [S11] builddef[16/22] furnace_2 def=26 item=60 kind=1 belt=0 size=3x3 recipes=6 locked=1 reason="LOCKED: RESEARCH advanced_smelting"
+LogWorldUI: Display: [S11] builddef[17/22] crusher_2 def=27 item=61 kind=3 belt=0 size=3x3 recipes=1 locked=1 reason="LOCKED: RESEARCH industrial_crushing"
+LogWorldUI: Display: [S11] builddef[18/22] storage_tank_2 def=28 item=62 kind=10 belt=0 size=3x3 recipes=0 locked=1 reason="LOCKED: RESEARCH bulk_fluid_storage"
+LogWorldUI: Display: [S11] builddef[19/22] chemical_plant_2 def=29 item=63 kind=5 belt=0 size=4x4 recipes=2 locked=1 reason="LOCKED: RESEARCH chemical_processing"
+LogWorldUI: Display: [S11] builddef[20/22] refinery def=30 item=64 kind=5 belt=0 size=4x4 recipes=1 locked=1 reason="LOCKED: RESEARCH refining"
+LogWorldUI: Display: [S11] builddef[21/22] splitter def=31 item=65 kind=6 belt=1 size=1x1 recipes=0 locked=1 reason="LOCKED: RESEARCH flow_control"
+LogWorldUI: Display: [S11] builddef[22/22] merger def=32 item=66 kind=6 belt=1 size=1x1 recipes=0 locked=1 reason="LOCKED: RESEARCH flow_control"
+LogWorldUI: Display: [S11] verify: machines=8/8 lockedBefore=8 unlockedBefore=0 unlockedAfterResearch=8 errors=0 techs=50 recipes=80
+LogWorldUI: Display: [S11] tech tree header: nodes=50 unlocked=5 available=9 researching=0 locked=36
+LogWorldUI: Display: [S11] tech tree node0=解锁：石砖烧制 state0=可研究
+LogWorldUI: Display: [S11] build palette: palette=22 unlocked=19 locked=3 selected=1:1 采矿机

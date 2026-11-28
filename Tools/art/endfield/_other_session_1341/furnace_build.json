@@ -1,0 +1,94 @@
+{
+ "id": "furnace",
+ "name_cn": "熔炉",
+ "footprint_cells": [
+  2,
+  2
+ ],
+ "tile_m": 1.0,
+ "inset_m": 0.05,
+ "footprint_xy_m": [
+  1.9,
+  1.9
+ ],
+ "material_packs": [
+  [
+   "acg_Metal032_2K",
+   "Metal032_2K-JPG"
+  ],
+  [
+   "acg_Metal064_2K",
+   "Metal064_2K-JPG"
+  ]
+ ],
+ "lods": {
+  "LOD0": {
+   "tris": 2000,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -0.92,
+    0.92,
+    -0.94,
+    0.92,
+    0.0,
+    2.5
+   ],
+   "size_xyz": [
+    1.84,
+    1.86,
+    2.5
+   ],
+   "uv_present": true,
+   "material_slots": 2,
+   "material_names": [
+    "EF_Metal032",
+    "EF_Metal064"
+   ],
+   "yellow_area_ratio": 0.0259,
+   "color_attributes": [
+    "Col"
+   ],
+   "file": "SM_furnace_LOD0.glb",
+   "bytes": 26186012,
+   "sha256": "ea71976c8abc6f6bb1ca30d0e4707512c77be2fb1d27afc966f29b9b2fbac485",
+   "detail_parts_skipped": 0,
+   "budget_tris": 6000,
+   "within_budget": true
+  },
+  "LOD1": {
+   "tris": 676,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -0.92,
+    0.92,
+    -0.94,
+    0.92,
+    0.0,
+    2.5
+   ],
+   "size_xyz": [
+    1.84,
+    1.86,
+    2.5
+   ],
+   "uv_present": true,
+   "material_slots": 2,
+   "material_names": [
+    "EF_Metal032",
+    "EF_Metal064"
+   ],
+   "yellow_area_ratio": 0.0256,
+   "color_attributes": [
+    "Col"
+   ],
+   "file": "SM_furnace_LOD1.glb",
+   "bytes": 26126128,
+   "sha256": "b804701f7b6f0b9fcd6de675ce565325c20a860875f9c75ad79a26f5bf4ebbf8",
+   "detail_parts_skipped": 1,
+   "budget_tris": 1500,
+   "within_budget": true
+  }
+ }
+}

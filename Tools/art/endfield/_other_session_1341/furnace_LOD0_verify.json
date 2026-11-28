@@ -1,0 +1,30 @@
+{
+ "glb": "SM_furnace_LOD0.glb",
+ "mesh_objects": 1,
+ "tris": 2000,
+ "material_names": [
+  "EF_Metal032",
+  "EF_Metal064"
+ ],
+ "material_count": 2,
+ "uv_present": true,
+ "color_attributes": [
+  "Color",
+  "Color.001"
+ ],
+ "bbox_min_m": [
+  -0.92,
+  -0.94,
+  0.0
+ ],
+ "bbox_max_m": [
+  0.92,
+  0.92,
+  2.5
+ ],
+ "size_m": [
+  1.84,
+  1.86,
+  2.5
+ ]
+}

@@ -1,0 +1,5 @@
+[
+{"isl": 333, "axis": "z", "thr": 1.12, "lo": "pouch", "hi": "clothes"},
+{"isl": 255, "axis": "z", "thr": 0.86, "lo": "legs", "hi": "pouch"},
+{"isl": 363, "axis": "z", "thr": 1.12, "lo": "clothes", "hi": "pouch"}
+]

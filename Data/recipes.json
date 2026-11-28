@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "iron_ingot",
+      "name": "铁锭冶炼",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "magnetite_ore", "count": 2 }],
+      "outputs": [{ "item": "iron_ingot", "count": 1 }]
+    },
+    {
+      "id": "copper_ingot",
+      "name": "铜锭冶炼",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "chalcopyrite_ore", "count": 2 }],
+      "outputs": [{ "item": "copper_ingot", "count": 1 }]
+    },
+    {
+      "id": "iron_ingot_alt",
+      "name": "铁锭精选",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 45,
+      "inputs": [{ "item": "magnetite_ore", "count": 3 }],
+      "outputs": [{ "item": "iron_ingot", "count": 2 }],
+      "alternativeOf": "iron_ingot",
+      "notes": "选矿后用 3 矿换 2 锭，单位矿产出更高但耗时更长。"
+    },
+    {
+      "id": "copper_ingot_alt",
+      "name": "铜锭精选",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 45,
+      "inputs": [{ "item": "chalcopyrite_ore", "count": 3 }],
+      "outputs": [{ "item": "copper_ingot", "count": 2 }],
+      "alternativeOf": "copper_ingot"
+    },
+    {
+      "id": "stone_brick",
+      "name": "石砖烧制",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 25,
+      "inputs": [{ "item": "stone", "count": 2 }],
+      "outputs": [{ "item": "stone_brick", "count": 1 }]
+    },
+    {
+      "id": "steel_ingot",
+      "name": "炼钢",
+      "category": "casting",
+      "stations": ["foundry"],
+      "timeTicks": 60,
+      "inputs": [{ "item": "iron_ingot", "count": 1 }, { "item": "coal", "count": 1 }],
+      "outputs": [{ "item": "steel_ingot", "count": 1 }]
+    },
+    {
+      "id": "steel_ingot_alt",
+      "name": "合金炼钢",
+      "category": "casting",
+      "stations": ["foundry"],
+      "timeTicks": 90,
+      "inputs": [{ "item": "iron_ingot", "count": 2 }, { "item": "coal", "count": 1 }],
+      "outputs": [{ "item": "steel_ingot", "count": 2 }],
+      "alternativeOf": "steel_ingot"
+    },
+    {
+      "id": "steel_plate",
+      "name": "钢板铸造",
+      "category": "casting",
+      "stations": ["foundry"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "steel_ingot", "count": 1 }],
+      "outputs": [{ "item": "steel_plate", "count": 1 }]
+    },
+    {
+      "id": "rare_crystal",
+      "name": "稀有晶体破碎",
+      "category": "crushing",
+      "stations": ["crusher", "crusher_2"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "monazite_ore", "count": 2 }],
+      "outputs": [{ "item": "rare_crystal", "count": 1 }]
+    },
+    {
+      "id": "iron_plate",
+      "name": "铁板轧制",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 15,
+      "inputs": [{ "item": "iron_ingot", "count": 1 }],
+      "outputs": [{ "item": "iron_plate", "count": 1 }]
+    },
+    {
+      "id": "copper_plate",
+      "name": "铜板轧制",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 15,
+      "inputs": [{ "item": "copper_ingot", "count": 1 }],
+      "outputs": [{ "item": "copper_plate", "count": 1 }]
+    },
+    {
+      "id": "iron_gear",
+      "name": "铁齿轮",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "iron_plate", "count": 2 }],
+      "outputs": [{ "item": "iron_gear", "count": 1 }]
+    },
+    {
+      "id": "iron_gear_alt",
+      "name": "铁齿轮精加工",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "iron_plate", "count": 3 }],
+      "outputs": [{ "item": "iron_gear", "count": 2 }],
+      "alternativeOf": "iron_gear"
+    },
+    {
+      "id": "copper_cable",
+      "name": "铜线缆",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 15,
+      "inputs": [{ "item": "copper_plate", "count": 1 }],
+      "outputs": [{ "item": "copper_cable", "count": 2 }]
+    },
+    {
+      "id": "circuit_board",
+      "name": "电路板",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "iron_plate", "count": 1 }, { "item": "copper_cable", "count": 2 }],
+      "outputs": [{ "item": "circuit_board", "count": 1 }]
+    },
+    {
+      "id": "circuit_board_alt",
+      "name": "印刷电路",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "iron_plate", "count": 2 }, { "item": "copper_cable", "count": 3 }],
+      "outputs": [{ "item": "circuit_board", "count": 2 }],
+      "alternativeOf": "circuit_board"
+    },
+    {
+      "id": "advanced_circuit",
+      "name": "先进电路",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 45,
+      "inputs": [
+        { "item": "circuit_board", "count": 1 },
+        { "item": "rare_crystal", "count": 1 },
+        { "item": "copper_cable", "count": 2 }
+      ],
+      "outputs": [{ "item": "advanced_circuit", "count": 1 }]
+    },
+    {
+      "id": "electric_motor",
+      "name": "电动机",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [
+        { "item": "iron_gear", "count": 2 },
+        { "item": "copper_cable", "count": 1 },
+        { "item": "steel_plate", "count": 1 }
+      ],
+      "outputs": [{ "item": "electric_motor", "count": 1 }]
+    },
+    {
+      "id": "solid_fuel",
+      "name": "固体燃料压制",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "coal", "count": 3 }],
+      "outputs": [{ "item": "solid_fuel", "count": 1 }]
+    },
+    {
+      "id": "solid_fuel_alt",
+      "name": "固体燃料致密化",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 45,
+      "inputs": [{ "item": "coal", "count": 5 }],
+      "outputs": [{ "item": "solid_fuel", "count": 2 }],
+      "alternativeOf": "solid_fuel"
+    },
+    {
+      "id": "research_pack",
+      "name": "研究包",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "circuit_board", "count": 1 }, { "item": "iron_gear", "count": 1 }],
+      "outputs": [{ "item": "research_pack", "count": 1 }]
+    },
+    {
+      "id": "steam",
+      "name": "蒸汽发生",
+      "category": "chemistry",
+      "stations": ["chemical_plant", "chemical_plant_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "water", "count": 4 }],
+      "outputs": [{ "item": "steam", "count": 4 }],
+      "notes": "化工厂在 P1/P2 的唯一产物；水的来源（取水泵）留到 P2。"
+    },
+    {
+      "id": "miner",
+      "name": "采矿机",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 50,
+      "inputs": [
+        { "item": "iron_plate", "count": 3 },
+        { "item": "iron_gear", "count": 2 },
+        { "item": "copper_cable", "count": 1 }
+      ],
+      "outputs": [{ "item": "miner", "count": 1 }]
+    },
+    {
+      "id": "furnace",
+      "name": "熔炉",
+      "category": "assembly",
+      "stations": ["hand"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "stone", "count": 5 }],
+      "outputs": [{ "item": "furnace", "count": 1 }],
+      "notes": "只用石头，保证开局可手搓，不出现「熔炉需要锭」的死锁。"
+    },
+    {
+      "id": "assembler",
+      "name": "组装机",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 50,
+      "inputs": [
+        { "item": "iron_plate", "count": 2 },
+        { "item": "iron_gear", "count": 2 },
+        { "item": "copper_cable", "count": 1 }
+      ],
+      "outputs": [{ "item": "assembler", "count": 1 }]
+    },
+    {
+      "id": "assembler_alt",
+      "name": "组装机强化",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 70,
+      "inputs": [
+        { "item": "steel_plate", "count": 3 },
+        { "item": "electric_motor", "count": 2 },
+        { "item": "advanced_circuit", "count": 2 }
+      ],
+      "outputs": [{ "item": "assembler", "count": 1 }],
+      "alternativeOf": "assembler"
+    },
+    {
+      "id": "crusher",
+      "name": "破碎机",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 50,
+      "inputs": [
+        { "item": "iron_plate", "count": 3 },
+        { "item": "iron_gear", "count": 2 },
+        { "item": "stone_brick", "count": 2 }
+      ],
+      "outputs": [{ "item": "crusher", "count": 1 }]
+    },
+    {
+      "id": "foundry",
+      "name": "铸造厂",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "stone_brick", "count": 8 },
+        { "item": "iron_plate", "count": 6 },
+        { "item": "copper_cable", "count": 3 }
+      ],
+      "outputs": [{ "item": "foundry", "count": 1 }],
+      "notes": "刻意不用钢板/电动机，否则第一座铸造厂无法自举。"
+    },
+    {
+      "id": "chemical_plant",
+      "name": "化工厂",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "steel_plate", "count": 4 },
+        { "item": "circuit_board", "count": 3 },
+        { "item": "electric_motor", "count": 2 }
+      ],
+      "outputs": [{ "item": "chemical_plant", "count": 1 }]
+    },
+    {
+      "id": "belt_t1",
+      "name": "管道 I",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "iron_plate", "count": 1 }, { "item": "iron_gear", "count": 1 }],
+      "outputs": [{ "item": "belt_t1", "count": 2 }]
+    },
+    {
+      "id": "belt_t2",
+      "name": "管道 II",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "belt_t1", "count": 2 }, { "item": "iron_gear", "count": 2 }],
+      "outputs": [{ "item": "belt_t2", "count": 2 }]
+    },
+    {
+      "id": "belt_t2_alt",
+      "name": "管道 II 轻量化",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "belt_t1", "count": 1 },
+        { "item": "iron_gear", "count": 1 },
+        { "item": "copper_cable", "count": 1 }
+      ],
+      "outputs": [{ "item": "belt_t2", "count": 1 }],
+      "alternativeOf": "belt_t2"
+    },
+    {
+      "id": "belt_t3",
+      "name": "管道 III",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [
+        { "item": "belt_t2", "count": 2 },
+        { "item": "steel_plate", "count": 2 },
+        { "item": "electric_motor", "count": 1 }
+      ],
+      "outputs": [{ "item": "belt_t3", "count": 2 }]
+    },
+    {
+      "id": "belt_t3_alt",
+      "name": "管道 III 磁悬浮",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 45,
+      "inputs": [
+        { "item": "belt_t2", "count": 2 },
+        { "item": "electric_motor", "count": 1 },
+        { "item": "advanced_circuit", "count": 1 }
+      ],
+      "outputs": [{ "item": "belt_t3", "count": 2 }],
+      "alternativeOf": "belt_t3"
+    },
+    {
+      "id": "inserter",
+      "name": "机械臂",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "iron_plate", "count": 2 },
+        { "item": "iron_gear", "count": 1 },
+        { "item": "copper_cable", "count": 1 }
+      ],
+      "outputs": [{ "item": "inserter", "count": 1 }]
+    },
+    {
+      "id": "inserter_alt",
+      "name": "机械臂轻量化",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "iron_plate", "count": 1 },
+        { "item": "copper_cable", "count": 1 },
+        { "item": "circuit_board", "count": 1 }
+      ],
+      "outputs": [{ "item": "inserter", "count": 1 }],
+      "alternativeOf": "inserter"
+    },
+    {
+      "id": "generator",
+      "name": "发电机",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "iron_plate", "count": 4 },
+        { "item": "iron_gear", "count": 3 },
+        { "item": "copper_cable", "count": 2 }
+      ],
+      "outputs": [{ "item": "generator", "count": 1 }],
+      "notes": "基础发电机只用开局材料，电力路线不依赖炼钢即可起步。"
+    },
+    {
+      "id": "generator_alt",
+      "name": "发电机高效线圈",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "steel_plate", "count": 3 },
+        { "item": "circuit_board", "count": 2 },
+        { "item": "electric_motor", "count": 1 }
+      ],
+      "outputs": [{ "item": "generator", "count": 1 }],
+      "alternativeOf": "generator"
+    },
+    {
+      "id": "power_pole",
+      "name": "供电塔",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "iron_plate", "count": 1 }, { "item": "copper_cable", "count": 2 }],
+      "outputs": [{ "item": "power_pole", "count": 2 }]
+    },
+    {
+      "id": "power_pole_alt",
+      "name": "高压供电塔",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "steel_plate", "count": 1 }, { "item": "copper_cable", "count": 4 }],
+      "outputs": [{ "item": "power_pole", "count": 2 }],
+      "alternativeOf": "power_pole"
+    },
+    {
+      "id": "storage_tank",
+      "name": "储罐",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "iron_plate", "count": 4 }, { "item": "stone_brick", "count": 2 }],
+      "outputs": [{ "item": "storage_tank", "count": 1 }]
+    },
+    {
+      "id": "storage_tank_alt",
+      "name": "储罐强化",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "steel_plate", "count": 3 }, { "item": "stone_brick", "count": 2 }],
+      "outputs": [{ "item": "storage_tank", "count": 1 }],
+      "alternativeOf": "storage_tank"
+    },
+    {
+      "id": "chest",
+      "name": "箱子",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "iron_plate", "count": 3 }],
+      "outputs": [{ "item": "chest", "count": 1 }]
+    },
+    {
+      "id": "chest_alt",
+      "name": "箱子加固",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 25,
+      "inputs": [{ "item": "steel_plate", "count": 2 }, { "item": "iron_plate", "count": 2 }],
+      "outputs": [{ "item": "chest", "count": 1 }],
+      "alternativeOf": "chest"
+    },
+    {
+      "id": "lab",
+      "name": "研究所",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 90,
+      "inputs": [
+        { "item": "steel_plate", "count": 5 },
+        { "item": "circuit_board", "count": 4 },
+        { "item": "electric_motor", "count": 2 }
+      ],
+      "outputs": [{ "item": "lab", "count": 1 }]
+    },
+    {
+      "id": "gun_turret",
+      "name": "机枪塔",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "iron_plate", "count": 3 },
+        { "item": "iron_gear", "count": 3 },
+        { "item": "circuit_board", "count": 2 }
+      ],
+      "outputs": [{ "item": "gun_turret", "count": 1 }]
+    },
+    {
+      "id": "turret_alt",
+      "name": "机枪塔火控升级",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "iron_plate", "count": 3 },
+        { "item": "iron_gear", "count": 2 },
+        { "item": "advanced_circuit", "count": 1 },
+        { "item": "electric_motor", "count": 1 }
+      ],
+      "outputs": [{ "item": "gun_turret", "count": 1 }],
+      "alternativeOf": "gun_turret"
+    },
+    {
+      "id": "wall",
+      "name": "墙",
+      "category": "assembly",
+      "stations": ["hand", "assembler", "assembler_2"],
+      "timeTicks": 20,
+      "inputs": [{ "item": "stone_brick", "count": 4 }, { "item": "iron_plate", "count": 2 }],
+      "outputs": [{ "item": "wall", "count": 4 }]
+    },
+    {
+      "id": "wall_alt",
+      "name": "复合装甲墙",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "stone_brick", "count": 4 }, { "item": "steel_plate", "count": 3 }],
+      "outputs": [{ "item": "wall", "count": 6 }],
+      "alternativeOf": "wall"
+    },
+    {
+      "id": "lab_p1",
+      "name": "研究所（基础型）",
+      "category": "assembly",
+      "stations": ["hand"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "iron_plate", "count": 10 },
+        { "item": "copper_cable", "count": 8 },
+        { "item": "stone", "count": 10 }
+      ],
+      "outputs": [{ "item": "lab", "count": 1 }],
+      "alternativeOf": "lab",
+      "notes": "P1 启动配方：不依赖钢板/电路板，保证研究所在科技树自举前可造（S8）。"
+    },
+    {
+      "id": "research_pack_hand",
+      "name": "研究包（手工）",
+      "category": "assembly",
+      "stations": ["hand"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "iron_plate", "count": 1 }, { "item": "copper_plate", "count": 1 }],
+      "outputs": [{ "item": "research_pack", "count": 1 }],
+      "alternativeOf": "research_pack",
+      "notes": "P1 启动配方：研究包可由基础板材手搓，避免研究基础科技前的研究点死锁（S8）。"
+    },
+    {
+      "id": "titanium_ingot",
+      "name": "钛锭冶炼",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 45,
+      "inputs": [{ "item": "titanium_ore", "count": 2 }],
+      "outputs": [{ "item": "titanium_ingot", "count": 1 }]
+    },
+    {
+      "id": "rocket_fuel",
+      "name": "火箭燃料合成",
+      "category": "chemistry",
+      "stations": ["chemical_plant", "chemical_plant_2"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "helium3", "count": 1 },
+        { "item": "oilsands", "count": 2 }
+      ],
+      "outputs": [{ "item": "rocket_fuel", "count": 2 }],
+      "notes": "氦-3 + 原油；让 S1 预留的 oilsands 第一次进入配方依赖图。"
+    },
+    {
+      "id": "orbital_alloy",
+      "name": "轨道合金",
+      "category": "casting",
+      "stations": ["foundry"],
+      "timeTicks": 90,
+      "inputs": [
+        { "item": "titanium_ingot", "count": 2 },
+        { "item": "steel_ingot", "count": 2 }
+      ],
+      "outputs": [{ "item": "orbital_alloy", "count": 1 }]
+    },
+    {
+      "id": "satellite_part",
+      "name": "卫星组件",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 45,
+      "inputs": [
+        { "item": "circuit_board", "count": 2 },
+        { "item": "titanium_ingot", "count": 2 }
+      ],
+      "outputs": [{ "item": "satellite_part", "count": 1 }]
+    },
+    {
+      "id": "drone_part",
+      "name": "无人机组件",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 50,
+      "inputs": [
+        { "item": "circuit_board", "count": 2 },
+        { "item": "titanium_ingot", "count": 2 },
+        { "item": "electric_motor", "count": 1 }
+      ],
+      "outputs": [{ "item": "drone_part", "count": 1 }]
+    },
+    {
+      "id": "elevator_cable",
+      "name": "电梯缆",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 40,
+      "inputs": [
+        { "item": "orbital_alloy", "count": 2 },
+        { "item": "copper_cable", "count": 4 }
+      ],
+      "outputs": [{ "item": "elevator_cable", "count": 1 }]
+    },
+    {
+      "id": "megastructure_frame",
+      "name": "巨构件",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 120,
+      "inputs": [
+        { "item": "orbital_alloy", "count": 2 },
+        { "item": "advanced_circuit", "count": 1 }
+      ],
+      "outputs": [{ "item": "megastructure_frame", "count": 1 }]
+    },
+    {
+      "id": "megastructure_frame_alt",
+      "name": "反物质焊接巨构",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 90,
+      "inputs": [
+        { "item": "orbital_alloy", "count": 3 },
+        { "item": "antimatter", "count": 1 }
+      ],
+      "outputs": [{ "item": "megastructure_frame", "count": 1 }],
+      "alternativeOf": "megastructure_frame",
+      "notes": "终局替代配方：反物质焊接，用更贵的合金换掉先进电路。"
+    },
+    {
+      "id": "antimatter",
+      "name": "反物质生产",
+      "category": "chemistry",
+      "stations": ["particle_collider"],
+      "timeTicks": 120,
+      "inputs": [{ "item": "monazite_ore", "count": 4 }],
+      "outputs": [{ "item": "antimatter", "count": 1 }],
+      "notes": "由粒子对撞机运行，极高耗电。"
+    },
+    {
+      "id": "research_satellite",
+      "name": "研究卫星",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "satellite_part", "count": 1 },
+        { "item": "circuit_board", "count": 2 }
+      ],
+      "outputs": [{ "item": "research_satellite", "count": 1 }]
+    },
+    {
+      "id": "launch_pad",
+      "name": "发射台",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 120,
+      "inputs": [
+        { "item": "steel_plate", "count": 10 },
+        { "item": "titanium_ingot", "count": 6 },
+        { "item": "circuit_board", "count": 4 },
+        { "item": "electric_motor", "count": 2 }
+      ],
+      "outputs": [{ "item": "launch_pad", "count": 1 }]
+    },
+    {
+      "id": "orbital_core",
+      "name": "轨道核心",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 100,
+      "inputs": [
+        { "item": "orbital_alloy", "count": 4 },
+        { "item": "advanced_circuit", "count": 2 },
+        { "item": "satellite_part", "count": 1 }
+      ],
+      "outputs": [{ "item": "orbital_core", "count": 1 }]
+    },
+    {
+      "id": "solar_satellite",
+      "name": "太阳能卫星",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "satellite_part", "count": 1 },
+        { "item": "steel_plate", "count": 4 },
+        { "item": "copper_cable", "count": 4 }
+      ],
+      "outputs": [{ "item": "solar_satellite", "count": 1 }]
+    },
+    {
+      "id": "asteroid_miner",
+      "name": "小行星矿机",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 90,
+      "inputs": [
+        { "item": "titanium_ingot", "count": 4 },
+        { "item": "electric_motor", "count": 2 },
+        { "item": "steel_plate", "count": 6 }
+      ],
+      "outputs": [{ "item": "asteroid_miner", "count": 1 }]
+    },
+    {
+      "id": "drone_port",
+      "name": "无人机港",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 80,
+      "inputs": [
+        { "item": "drone_part", "count": 2 },
+        { "item": "steel_plate", "count": 6 },
+        { "item": "orbital_alloy", "count": 2 }
+      ],
+      "outputs": [{ "item": "drone_port", "count": 1 }]
+    },
+    {
+      "id": "space_elevator",
+      "name": "太空电梯",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 180,
+      "inputs": [
+        { "item": "elevator_cable", "count": 4 },
+        { "item": "orbital_alloy", "count": 8 },
+        { "item": "advanced_circuit", "count": 4 },
+        { "item": "electric_motor", "count": 4 }
+      ],
+      "outputs": [{ "item": "space_elevator", "count": 1 }]
+    },
+    {
+      "id": "particle_collider",
+      "name": "粒子对撞机",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 150,
+      "inputs": [
+        { "item": "advanced_circuit", "count": 4 },
+        { "item": "orbital_alloy", "count": 6 },
+        { "item": "steel_plate", "count": 10 }
+      ],
+      "outputs": [{ "item": "particle_collider", "count": 1 }]
+    },
+    {
+      "id": "restart_array_node",
+      "name": "重启阵列节点",
+      "category": "assembly",
+      "stations": ["assembler", "assembler_2"],
+      "timeTicks": 200,
+      "inputs": [
+        { "item": "megastructure_frame", "count": 4 },
+        { "item": "orbital_alloy", "count": 6 },
+        { "item": "advanced_circuit", "count": 4 }
+      ],
+      "outputs": [{ "item": "restart_array_node", "count": 1 }]
+    },
+    {
+      "id": "assembler_2",
+      "name": "组装机 II",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 90,
+      "inputs": [
+        { "item": "steel_plate", "count": 6 },
+        { "item": "electric_motor", "count": 2 },
+        { "item": "advanced_circuit", "count": 2 }
+      ],
+      "outputs": [{ "item": "assembler_2", "count": 1 }],
+      "notes": "S11 T2 建造配方：要钢锭/电路/电动机这一档的中间物。"
+    },
+    {
+      "id": "furnace_2",
+      "name": "熔炉 II",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 70,
+      "inputs": [
+        { "item": "steel_plate", "count": 4 },
+        { "item": "stone_brick", "count": 8 },
+        { "item": "electric_motor", "count": 1 }
+      ],
+      "outputs": [{ "item": "furnace_2", "count": 1 }]
+    },
+    {
+      "id": "crusher_2",
+      "name": "破碎机 II",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 70,
+      "inputs": [
+        { "item": "steel_plate", "count": 4 },
+        { "item": "iron_gear", "count": 4 },
+        { "item": "circuit_board", "count": 2 }
+      ],
+      "outputs": [{ "item": "crusher_2", "count": 1 }]
+    },
+    {
+      "id": "storage_tank_2",
+      "name": "储罐 II",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 60,
+      "inputs": [
+        { "item": "steel_plate", "count": 6 },
+        { "item": "stone_brick", "count": 4 },
+        { "item": "circuit_board", "count": 2 }
+      ],
+      "outputs": [{ "item": "storage_tank_2", "count": 1 }]
+    },
+    {
+      "id": "chemical_plant_2",
+      "name": "化工厂 II",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 100,
+      "inputs": [
+        { "item": "steel_plate", "count": 8 },
+        { "item": "electric_motor", "count": 4 },
+        { "item": "advanced_circuit", "count": 2 }
+      ],
+      "outputs": [{ "item": "chemical_plant_2", "count": 1 }]
+    },
+    {
+      "id": "refinery",
+      "name": "精炼厂",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 110,
+      "inputs": [
+        { "item": "steel_plate", "count": 10 },
+        { "item": "advanced_circuit", "count": 4 },
+        { "item": "electric_motor", "count": 4 }
+      ],
+      "outputs": [{ "item": "refinery", "count": 1 }]
+    },
+    {
+      "id": "splitter",
+      "name": "分流器",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "iron_plate", "count": 2 },
+        { "item": "steel_plate", "count": 1 },
+        { "item": "circuit_board", "count": 1 }
+      ],
+      "outputs": [{ "item": "splitter", "count": 1 }],
+      "notes": "S11 只登记为可建造；行为按传送带直通，S12 换成分流实体。"
+    },
+    {
+      "id": "merger",
+      "name": "合流器",
+      "category": "assembly",
+      "stations": ["assembler"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "iron_plate", "count": 2 },
+        { "item": "steel_plate", "count": 1 },
+        { "item": "circuit_board", "count": 1 }
+      ],
+      "outputs": [{ "item": "merger", "count": 1 }],
+      "notes": "S11 只登记为可建造；行为按传送带直通，S12 换成合流实体。"
+    },
+    {
+      "id": "refined_steel",
+      "name": "精炼钢板",
+      "category": "chemistry",
+      "stations": ["refinery"],
+      "timeTicks": 40,
+      "inputs": [{ "item": "steel_ingot", "count": 2 }, { "item": "coal", "count": 1 }],
+      "outputs": [{ "item": "steel_plate", "count": 3 }],
+      "notes": "S11 T2 精炼：吃钢锭这一档的中间物；比铸造厂钢板更快但耗煤。"
+    },
+    {
+      "id": "motor_assembly",
+      "name": "电动机量产",
+      "category": "assembly",
+      "stations": ["assembler_2"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "iron_gear", "count": 3 },
+        { "item": "copper_cable", "count": 2 },
+        { "item": "steel_plate", "count": 2 }
+      ],
+      "outputs": [{ "item": "electric_motor", "count": 2 }],
+      "notes": "S11 T2 组装：2× 产出、单周期更短，只有组装机 II 能跑。"
+    },
+    {
+      "id": "circuit_assembly",
+      "name": "电路量产",
+      "category": "assembly",
+      "stations": ["assembler_2"],
+      "timeTicks": 30,
+      "inputs": [
+        { "item": "circuit_board", "count": 2 },
+        { "item": "rare_crystal", "count": 1 },
+        { "item": "steel_plate", "count": 1 }
+      ],
+      "outputs": [{ "item": "advanced_circuit", "count": 2 }],
+      "notes": "S11 T2 组装：先进电路量产，只有组装机 II 能跑。"
+    },
+    {
+      "id": "limonite_ingot",
+      "name": "褐铁矿冶炼",
+      "category": "smelting",
+      "stations": ["furnace", "furnace_2"],
+      "timeTicks": 30,
+      "inputs": [{ "item": "limonite_ore", "count": 2 }],
+      "outputs": [{ "item": "iron_ingot", "count": 1 }],
+      "alternativeOf": "iron_ingot",
+      "notes": "清单第 4 项（GTNH）：褐铁矿与磁铁矿同族，两者都能炼铁锭（同族多矿兑现）。"
+    }
+  ]
+}

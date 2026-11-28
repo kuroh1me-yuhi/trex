@@ -1,0 +1,94 @@
+{
+ "id": "assembler",
+ "name_cn": "组装机",
+ "footprint_cells": [
+  3,
+  3
+ ],
+ "tile_m": 1.0,
+ "inset_m": 0.05,
+ "footprint_xy_m": [
+  2.9,
+  2.9
+ ],
+ "material_packs": [
+  [
+   "acg_Metal032_2K",
+   "Metal032_2K-JPG"
+  ],
+  [
+   "acg_Metal064_2K",
+   "Metal064_2K-JPG"
+  ]
+ ],
+ "lods": {
+  "LOD0": {
+   "tris": 2624,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -1.44,
+    1.44,
+    -1.4,
+    1.4,
+    0.0,
+    2.9475
+   ],
+   "size_xyz": [
+    2.88,
+    2.8,
+    2.9475
+   ],
+   "uv_present": true,
+   "material_slots": 2,
+   "material_names": [
+    "EF_Metal032",
+    "EF_Metal064"
+   ],
+   "yellow_area_ratio": 0.0038,
+   "color_attributes": [
+    "Col"
+   ],
+   "file": "SM_assembler_LOD0.glb",
+   "bytes": 26215996,
+   "sha256": "1b3e377e9737147677cf27494ff640298199e394ac8553d4fecbbcd559a35d72",
+   "detail_parts_skipped": 0,
+   "budget_tris": 6000,
+   "within_budget": true
+  },
+  "LOD1": {
+   "tris": 708,
+   "nonmanifold_edges": 0,
+   "boundary_edges": 0,
+   "bbox_min_max_xyz": [
+    -1.44,
+    1.44,
+    -1.4,
+    1.4,
+    0.0,
+    2.9424
+   ],
+   "size_xyz": [
+    2.88,
+    2.8,
+    2.9424
+   ],
+   "uv_present": true,
+   "material_slots": 2,
+   "material_names": [
+    "EF_Metal032",
+    "EF_Metal064"
+   ],
+   "yellow_area_ratio": 0.0038,
+   "color_attributes": [
+    "Col"
+   ],
+   "file": "SM_assembler_LOD1.glb",
+   "bytes": 26132320,
+   "sha256": "798eb45169106daa4cb0dae92b2e7e48d83ee9a2acbcf4f6a43c1e8c1b32a11f",
+   "detail_parts_skipped": 1,
+   "budget_tris": 1500,
+   "within_budget": true
+  }
+ }
+}

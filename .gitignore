@@ -1,0 +1,50 @@
+# ---- Unreal Engine 生成物 ----
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj/
+*.xcworkspace/
+.idea/
+
+# ---- 构建 / 打包产物 ----
+/build/
+/out/
+/dist/
+/artifacts/
+/cmake-build-*/
+/s8-test/
+
+# ---- 资产与二进制：本仓库不收录（见 README「仓库范围」）----
+/Content/
+/Plugins/
+/Art/
+/ArtStaging/
+*.uasset
+*.umap
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.obj
+*.usdc
+*.psd
+*.tga
+
+# ---- 本地工具 / 凭据 ----
+.gh-token
+*.user
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store

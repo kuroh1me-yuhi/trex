@@ -1,0 +1,6 @@
+﻿record_id,tester_id,date,scenario,build,pc,experience,start_time,end_time,duration_min,completed_15,first_confusion_min,milestones_done,assisted,console_used,fallback_used,crashes,p0_count,p1_count,p2_count,log_path,screenshot_path,q_response_id,notes
+R-01,PT-01,,A,,,,,,,,,,,,,,,,,,Q-01,
+R-02,PT-02,,A,,,,,,,,,,,,,,,,,,Q-02,
+R-03,PT-03,,A,,,,,,,,,,,,,,,,,,Q-03,
+R-04,PT-04,,A,,,,,,,,,,,,,,,,,,Q-04,
+R-05,PT-05,,A,,,,,,,,,,,,,,,,,,Q-05,

@@ -1,0 +1,113 @@
+/* ============================================================
+   原创 UI 概念稿 · 共用样式（"遥测粗野主义 / Telemetry Brutalism"）
+   仅用于设计稿渲染（Edge 无头截图）。落地时映射到
+   Source/FactoryGame/Public/FactoryUITheme.h 与 UFactorySciFiFrame。
+   ============================================================ */
+@font-face { font-family: "NotoCN"; src: url("file:///E:/gameset/Content/UI/Fonts/NotoSansSC-Regular.otf"); }
+
+:root {
+  --bg: #05090E;
+  --edge: #1FD9F0;               /* 主强调：工业青 */
+  --edge-dim: rgba(31, 217, 240, .32);
+  --text: #E8F6FA;
+  --dim: #93AAB6;
+  --faint: #5C7180;
+  --signal: #FFC242;             /* 调度黄：提醒 / 研究中 */
+  --alert: #FF3D7F;              /* 故障品红：停机 / 危险（只用于异常） */
+  --ok: #5CFFA8;                 /* 产出绿：运行 / 已解锁 */
+  --violet: #9C8BFF;             /* 研究紫：科技相关 */
+  --power: #FFA338;              /* 电力路线 */
+  --logi: #4DE6B2;               /* 物流路线 */
+  --mat: #94ADFF;                /* 材料路线 */
+  --cut: 14px;                   /* 切角尺寸：所有面板统一 */
+  --disp: "Bahnschrift", "Barlow Condensed", "NotoCN", sans-serif;
+  --cn: "NotoCN", "Noto Sans SC", sans-serif;
+  --mono: "Consolas", "JetBrains Mono", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); color: var(--text); font-family: var(--cn); }
+.screen { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+.bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.abs { position: absolute; }
+.row { display: flex; align-items: center; gap: 10px; }
+.col { display: flex; flex-direction: column; }
+.grow { flex: 1; }
+.center { display: flex; align-items: center; justify-content: center; }
+
+/* 扫描线：整屏或面板局部 */
+.scan::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 60;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px); }
+
+/* 切角面板（左上、右下切角）。外层 = 1px 描边色；内层 = 填充 */
+.panel { position: absolute; background: var(--edge-dim);
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
+.panel > .in { position: absolute; inset: 1px; padding: 12px 14px; overflow: hidden;
+  background: rgba(9, 16, 22, .90);
+  clip-path: polygon(calc(var(--cut) - 1px) 0, 100% 0, 100% calc(100% - var(--cut) + 1px), calc(100% - var(--cut) + 1px) 100%, 0 100%, 0 calc(var(--cut) - 1px)); }
+.panel.solid > .in { background: #0A1219; }
+.panel.hot { background: var(--signal); }
+.panel.hot > .in { background: rgba(20, 16, 6, .92); }
+
+/* 字体语法（每个面板最多 3 种字重；标题一律显示体大写） */
+.h-xl { font-family: var(--disp); font-weight: 700; font-size: 150px; line-height: .86; letter-spacing: .02em; text-transform: uppercase; }
+.h-l  { font-family: var(--disp); font-weight: 700; font-size: 32px; letter-spacing: .06em; text-transform: uppercase; line-height: 1.05; }
+.h-m  { font-family: var(--disp); font-weight: 600; font-size: 20px; letter-spacing: .08em; text-transform: uppercase; }
+.h-s  { font-family: var(--disp); font-weight: 600; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+.lbl  { font-family: var(--disp); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+.body { font-size: 14px; line-height: 1.5; color: var(--text); }
+.small { font-size: 12px; line-height: 1.45; color: var(--dim); }
+.micro { font-size: 10px; letter-spacing: .06em; color: var(--faint); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.num { font-family: var(--mono); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.c-edge { color: var(--edge); } .c-sig { color: var(--signal); } .c-alert { color: var(--alert); }
+.c-ok { color: var(--ok); } .c-dim { color: var(--dim); } .c-faint { color: var(--faint); } .c-violet { color: var(--violet); }
+
+/* 信号条：斜切分段（体现"仪表盘"语法） */
+.seg { display: flex; gap: 3px; }
+.seg i { flex: 1; height: 10px; background: rgba(147, 170, 182, .14); transform: skewX(-18deg); }
+.seg i.on { background: var(--c, var(--edge)); box-shadow: 0 0 10px -3px var(--c, var(--edge)); }
+.seg i.warn { background: var(--alert); }
+
+/* 细进度条 */
+.bar { position: relative; height: 6px; background: rgba(147, 170, 182, .16); }
+.bar > b { position: absolute; left: 0; top: 0; bottom: 0; background: var(--c, var(--edge)); }
+
+/* 键帽（按键提示的唯一形态；只出现在动作发生处） */
+.key { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 22px; padding: 0 6px;
+  border: 1px solid var(--dim); font: 12px/1 var(--mono); color: var(--text);
+  clip-path: polygon(5px 0, 100% 0, 100% calc(100% - 5px), calc(100% - 5px) 100%, 0 100%, 0 5px); }
+.key.lit { border-color: var(--edge); color: var(--edge); }
+
+/* 标签（状态贴纸） */
+.tag { display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 8px;
+  font: 12px/1 var(--cn); color: var(--c, var(--edge)); background: rgba(9, 16, 22, .92);
+  border: 1px solid var(--c, var(--edge)); white-space: nowrap; }
+.tag.fill { background: var(--c, var(--edge)); color: #05090E; }
+
+/* 警示条纹（只用于停机 / 故障 / 严重提示） */
+.hazard { background: repeating-linear-gradient(-45deg, var(--signal) 0 10px, #0b0f14 10px 20px); }
+.hazard-line { height: 6px; background: repeating-linear-gradient(-45deg, var(--signal) 0 8px, transparent 8px 16px); }
+
+/* 状态灯：形状 + 颜色 + 文字三重编码（色盲友好） */
+.st { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 var(--cn); }
+.st::before { content: ""; width: 9px; height: 9px; display: inline-block; background: var(--c); }
+.st.run { --c: var(--ok); }    .st.run::before { border-radius: 50%; }
+.st.lack { --c: var(--signal); } .st.lack::before { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.st.stop { --c: var(--alert); } .st.stop::before { transform: rotate(45deg); }
+.st.idle { --c: var(--faint); } .st.idle::before { background: none; border: 1px solid var(--c); }
+
+/* 斜纹 / 锁定格 */
+.hatch { background: repeating-linear-gradient(45deg, rgba(147, 170, 182, .20) 0 1px, transparent 1px 8px); }
+
+/* 文字错层（仅用于大标题的"信号故障"感，克制使用） */
+.glitch { text-shadow: -2px 0 rgba(255, 61, 127, .85), 2px 0 rgba(31, 217, 240, .85); }
+
+/* 格子（物品 / 快捷栏） */
+.cell { position: relative; background: rgba(18, 30, 38, .92); }
+.cell.sel { background: rgba(31, 217, 240, .16); }
+.cell.sel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--edge); }
+
+/* 星图 / 信号线 */
+.dash { stroke-dasharray: 6 6; }

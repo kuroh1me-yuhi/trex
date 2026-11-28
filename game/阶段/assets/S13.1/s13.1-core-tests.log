@@ -1,0 +1,472 @@
+[==========] 119 test(s) registered
+[ RUN      ] world.coords
+[       OK ] world.coords
+[ RUN      ] world.terrain_deterministic
+[       OK ] world.terrain_deterministic
+[ RUN      ] world.biome_coverage
+[world] biome coverage over 1024 chunks (4194304 tiles):
+  plains     29.07%  (1219180 tiles)
+  forest     26.12%  (1095663 tiles)
+  desert     23.77%  (997092 tiles)
+  volcano     8.85%  (371099 tiles)
+  ocean      12.19%  (511270 tiles)
+[       OK ] world.biome_coverage
+[ RUN      ] world.ore_generation
+[world] ore sample: 576 chunks (565 land / 11 ocean), 2067 veins, avg 3.66/chunk, max 6
+  iron     534 veins
+  copper   441 veins
+  coal     279 veins
+  stone    426 veins
+  oil      207 veins
+  rare     180 veins
+[       OK ] world.ore_generation
+[ RUN      ] world.tile_diff
+[       OK ] world.tile_diff
+[ RUN      ] world.chunk_container
+[       OK ] world.chunk_container
+[ RUN      ] world.worldgen_version
+[       OK ] world.worldgen_version
+[ RUN      ] world.archetype_distribution
+[world] archetype coverage over 1024 chunks (4194304 tiles):
+  plains   28.54%  h=[-879..6000] mean=1567 cm  biome-match=1189337
+  forest   25.82%  h=[-333..4943] mean=1903 cm  biome-match=1076223
+  desert   23.74%  h=[-500..6500] mean=2325 cm  biome-match=986738
+  volcano   8.90%  h=[1979..7800] mean=5466 cm  biome-match=370610
+  ocean    13.00%  h=[-3500..1822] mean=-1386 cm  biome-match=494510
+[       OK ] world.archetype_distribution
+[ RUN      ] world.sample_tile_api
+[       OK ] world.sample_tile_api
+[ RUN      ] world.determinism_v2
+[       OK ] world.determinism_v2
+[ RUN      ] world.seams_v2
+[world] seam: boundary cliffs 67/4096, interior cliffs 90/4096
+[       OK ] world.seams_v2
+[ RUN      ] world.rivers_lakes
+[world] rivers/lakes: land 438459, channel 2107 (0.48%), lake-like 69, depth [140..600] cm, runs 1597 median 1 p90 2
+[       OK ] world.rivers_lakes
+[ RUN      ] world.terraces
+[world] terraces: desert 131240 (bad 0), volcano 52266 (bad 0), desert cliff pairs 7103/129180
+[       OK ] world.terraces
+[ RUN      ] world.volcano_crater
+[world] volcano: tiles 162975, max 7800 cm, >=60m 86222, crater-basin tiles 36
+[       OK ] world.volcano_crater
+[ RUN      ] world.archetype_transitions
+[world] transitions: 403200 pairs, hard jumps(>25m) 0, ecotone pairs 2168 hard 0
+[       OK ] world.archetype_transitions
+[ RUN      ] world.settings_and_checksum
+[       OK ] world.settings_and_checksum
+[ RUN      ] space.launch_arrival
+[       OK ] space.launch_arrival
+[ RUN      ] space.launch_flight_time
+[       OK ] space.launch_flight_time
+[ RUN      ] space.drone_throughput
+[       OK ] space.drone_throughput
+[ RUN      ] space.link_capacity
+[       OK ] space.link_capacity
+[ RUN      ] space.launch_power
+[       OK ] space.launch_power
+[ RUN      ] space.storage_capacity
+[       OK ] space.storage_capacity
+[ RUN      ] space.solar_orbit
+[       OK ] space.solar_orbit
+[ RUN      ] space.megastructure_power_pause
+[       OK ] space.megastructure_power_pause
+[ RUN      ] space.megastructure_feed_pause
+[       OK ] space.megastructure_feed_pause
+[ RUN      ] space.deterministic_replay
+[       OK ] space.deterministic_replay
+[ RUN      ] space.command_validation
+[       OK ] space.command_validation
+[ RUN      ] space.advance_timing
+[       OK ] space.advance_timing
+[ RUN      ] smoke.arithmetic
+[       OK ] smoke.arithmetic
+[ RUN      ] smoke.standard_library
+[       OK ] smoke.standard_library
+[ RUN      ] smoke.require_aborts_test
+[       OK ] smoke.require_aborts_test
+[ RUN      ] sim.fixed_step
+[       OK ] sim.fixed_step
+[ RUN      ] sim.random
+[       OK ] sim.random
+[ RUN      ] sim.machine_recipe
+[       OK ] sim.machine_recipe
+[ RUN      ] sim.belt_throughput
+[       OK ] sim.belt_throughput
+[ RUN      ] sim.belt_blocking
+[       OK ] sim.belt_blocking
+[ RUN      ] sim.power_outage
+[       OK ] sim.power_outage
+[ RUN      ] sim.inserter
+[       OK ] sim.inserter
+[ RUN      ] sim.tech_research
+[       OK ] sim.tech_research
+[ RUN      ] sim.commands
+[       OK ] sim.commands
+[ RUN      ] sim.deterministic_replay
+[       OK ] sim.deterministic_replay
+[ RUN      ] save.crc32
+[       OK ] save.crc32
+[ RUN      ] save.rle
+[       OK ] save.rle
+[ RUN      ] save.roundtrip
+[       OK ] save.roundtrip
+[ RUN      ] save.dictionary_reorder
+[       OK ] save.dictionary_reorder
+[ RUN      ] save.backup_rotation_and_fallback
+[       OK ] save.backup_rotation_and_fallback
+[ RUN      ] save.migration_v1_to_v2
+[       OK ] save.migration_v1_to_v2
+[ RUN      ] save.rejects_future_and_truncated
+[       OK ] save.rejects_future_and_truncated
+[ RUN      ] save.migration_v2_belts_to_pipes
+  save.migration_v2: belts=4 -> pipes=4 items=3 transfers=0
+[       OK ] save.migration_v2_belts_to_pipes
+[ RUN      ] save.pipe_roundtrip
+  save.pipe_roundtrip: 8 pipes, 6 items, 29 transfers, checksum=1f88b203a7787be1
+[       OK ] save.pipe_roundtrip
+[ RUN      ] s9.play_reference_factory
+s9.play_reference_factory: tech: granted 5 node(s) for scenario REFERENCE
+s9.play_reference_factory: plan: ore=iron spot=(-23,17) oreTiles=4 reserve=11128
+s9.play_reference_factory: build generator  at (-23, 14) rot=0 entity=0 cost=9
+s9.play_reference_factory: build power_pole at (-20, 15) rot=0 entity=1 cost=3
+s9.play_reference_factory: build power_pole at (-13, 16) rot=0 entity=2 cost=3
+s9.play_reference_factory: build miner      at (-23, 17) rot=0 entity=3 cost=6
+s9.play_reference_factory: build inserter   at (-21, 17) rot=1 entity=4 cost=4
+s9.play_reference_factory: build furnace    at (-20, 17) rot=0 entity=5 cost=5
+s9.play_reference_factory: build inserter   at (-18, 17) rot=1 entity=6 cost=4
+s9.play_reference_factory: build assembler  at (-17, 17) rot=0 entity=7 cost=5
+s9.play_reference_factory: build inserter   at (-14, 18) rot=1 entity=8 cost=4
+s9.play_reference_factory: build pipe_t1    at (-13, 18) rot=1 entity=0 cost=2
+s9.play_reference_factory: build pipe_t1    at (-12, 18) rot=1 entity=1 cost=2
+s9.play_reference_factory: build pipe_t1    at (-11, 18) rot=1 entity=2 cost=2
+s9.play_reference_factory: build pipe_t1    at (-10, 18) rot=1 entity=3 cost=2
+s9.play_reference_factory: build inserter   at ( -9, 18) rot=1 entity=9 cost=4
+s9.play_reference_factory: build chest      at ( -8, 18) rot=0 entity=10 cost=3
+s9.play_reference_factory: recipes: furnace=iron_ingot assembler=iron_plate, line generator 100 coal
+s9.play_reference_factory: build lab at (-15,27) entity=11
+s9.play_reference_factory: build pole at (-14,26) entity=12
+s9.play_reference_factory: build generator at (-14,24) entity=13 (200 coal + 40 packs)
+s9.play_reference_factory: lab: 40 research packs loaded (T starts the next node)
+s9.play_reference_factory: build gun_turret at (-15,26) entity=14 (grid via pole)
+s9.play_reference_factory: build gun_turret at (-13,26) entity=15 (grid via pole)
+s9.play_reference_factory: build wall at (-15,25) entity=16
+s9.play_reference_factory: build wall at (-12,26) entity=17
+s9.play_reference_factory: ready: scenario=ref anchor=(-23,17) machines=18 pipes=4 turrets=2 labSupply=100% power=100% (1000kW/520kW) playerSpawn=(-15,5 yaw 90)
+s9.play_reference_factory: produced=78 pipeTransfers=57 oreExtracted=40 tick=1229
+[       OK ] s9.play_reference_factory
+[ RUN      ] s9.play_combat_scenario
+s9.play_combat_scenario: tech: granted 5 node(s) for scenario COMBAT
+s9.play_combat_scenario: build generator at (0,0) entity=0
+s9.play_combat_scenario: build pole at (2,2) entity=1
+s9.play_combat_scenario: build gun_turret at (1,2) entity=2 (grid via pole)
+s9.play_combat_scenario: build gun_turret at (3,2) entity=3 (grid via pole)
+s9.play_combat_scenario: build wall at (0,2) entity=4
+s9.play_combat_scenario: build wall at (3,1) entity=5
+s9.play_combat_scenario: ready: scenario=combat anchor=(2,2) machines=6 pipes=0 turrets=2 labSupply=0% power=100% (500kW/20kW) playerSpawn=(2,-10 yaw 90)
+s9.play_combat_scenario: shots=18 kills=6 alive=0
+[       OK ] s9.play_combat_scenario
+[ RUN      ] s9.play_clean_scenario
+s9.play_clean_scenario: tech: granted 3 node(s) for scenario CLEAN
+s9.play_clean_scenario: scenario CLEAN: no machines built
+[       OK ] s9.play_clean_scenario
+[ RUN      ] s9.play_reference_deterministic
+[       OK ] s9.play_reference_deterministic
+[ RUN      ] s9.play_scenario_parse
+[       OK ] s9.play_scenario_parse
+[ RUN      ] s8.tech_slice
+[       OK ] s8.tech_slice
+[ RUN      ] s8.tech_gate
+[       OK ] s8.tech_gate
+[ RUN      ] s8.build_gate
+[       OK ] s8.build_gate
+[ RUN      ] s8.research_lab
+[       OK ] s8.research_lab
+[ RUN      ] s8.research_all_ten
+[       OK ] s8.research_all_ten
+[ RUN      ] s8.combat_patrol_chase
+[       OK ] s8.combat_patrol_chase
+[ RUN      ] s8.turret_power
+[       OK ] s8.turret_power
+[ RUN      ] s8.player_survival
+[       OK ] s8.player_survival
+[ RUN      ] s8.p1_demo
+s8.p1_demo: kit: 0:research_pack x40 1:circuit_board x20 2:steel_plate x10 3:electric_motor x6 4:stone_brick x20 5:copper_plate x20 6:iron_plate x80 7:iron_gear x60 8:copper_cable x50 9:stone x50 10:stone x10 11:coal x50 12:coal x50 13:coal x50 14:coal x50 15:coal x50 16:coal x50 17:iron_ore x50
+s8.p1_demo: tech: TECH 3/50  IDLE  NEXT stone_processing cost=10  POINTS 0
+s8.p1_demo: [S7] plan: ore=iron spot=(-23,17) oreTiles=4 reserve=11128 layout=17x7
+s8.p1_demo: [S7] build generator  at (-23, 14) rot=0 entity=0 cost=9
+s8.p1_demo: [S7] build power_pole at (-20, 15) rot=0 entity=1 cost=3
+s8.p1_demo: [S7] build power_pole at (-13, 16) rot=0 entity=2 cost=3
+s8.p1_demo: [S7] build miner      at (-23, 17) rot=0 entity=3 cost=6
+s8.p1_demo: [S7] build inserter   at (-21, 17) rot=1 entity=4 cost=4
+s8.p1_demo: [S7] build furnace    at (-20, 17) rot=0 entity=5 cost=5
+s8.p1_demo: [S7] build inserter   at (-18, 17) rot=1 entity=6 cost=4
+s8.p1_demo: [S7] build assembler  at (-17, 17) rot=0 entity=7 cost=5
+s8.p1_demo: [S7] build inserter   at (-14, 18) rot=1 entity=8 cost=4
+s8.p1_demo: [S7] build pipe_t1    at (-13, 18) rot=1 entity=0 cost=2
+s8.p1_demo: [S7] build pipe_t1    at (-12, 18) rot=1 entity=1 cost=2
+s8.p1_demo: [S7] build pipe_t1    at (-11, 18) rot=1 entity=2 cost=2
+s8.p1_demo: [S7] build pipe_t1    at (-10, 18) rot=1 entity=3 cost=2
+s8.p1_demo: [S7] build inserter   at ( -9, 18) rot=1 entity=9 cost=4
+s8.p1_demo: [S7] build chest      at ( -8, 18) rot=0 entity=10 cost=3
+s8.p1_demo: [S7] recipes: furnace=iron_ingot assembler=iron_plate
+s8.p1_demo: [S7] fuel: generator loaded with 100 coal
+s8.p1_demo: [S7] phase MINING   : first ore extracted, oreLeft=11127
+s8.p1_demo: [S7] phase SMELTING : items produced=2 (ore -> ingot)
+s8.p1_demo: [S7] phase LOGISTICS: pipe transfers=1
+s8.p1_demo: [S7] phase CHEST    : chest received 1 iron_plate
+s8.p1_demo: [S7] tick=200 produced=10 chest=2/3 oreLeft=11122 supply=100%
+s8.p1_demo: [S7] result: chest=3/3 oreExtracted=8 produced=14 pipeTransfers=9 power=500kW/350kW supply=100% unpowered=0 wires=20 tick=247 checksum=a6945f2d90f7648b
+s8.p1_demo: phase TECH     : turret locked before research = 1 (LOCKED: RESEARCH turret_automation)
+s8.p1_demo: phase BUILD    : lab at (-15,27) entity=11 cost=28
+s8.p1_demo: phase BUILD    : pole at (-14,26) entity=12
+s8.p1_demo: phase BUILD    : generator at (-14,24) entity=13
+s8.p1_demo: phase BUILD    : lab powered (100%), grid load=500 kW
+s8.p1_demo: phase RESEARCH : fed 20 research packs to the lab
+s8.p1_demo: phase RESEARCH : start defense_basics cost=25
+s8.p1_demo: phase RESEARCH : RESEARCHED defense_basics unlocks wall
+s8.p1_demo: phase RESEARCH : start turret_automation cost=30
+s8.p1_demo: phase RESEARCH : RESEARCHED turret_automation unlocks gun_turret
+s8.p1_demo: phase TECH     : researched=2 (turret_automation), turret unlocked=1 wall unlocked=1 points=5
+s8.p1_demo: phase BUILD    : wall at (-16,28) entity=14 (defense_basics)
+s8.p1_demo: phase BUILD    : gun turret at (-12,28) entity=15 (turret_automation)
+s8.p1_demo: phase BUILD    : isolated turret at (15,27) entity=16 (no grid)
+s8.p1_demo: phase DEFENSE  : powered turret supply=100%, isolated turret supply=0%
+s8.p1_demo: phase DEFENSE  : isolated turret shots after 40 ticks = 0 (enemies in range=3)
+s8.p1_demo: phase DEFENSE  : spawned 2 fixed targets near (-12,28) (turret range 12, aggro 6, hp 12)
+s8.p1_demo: phase DEFENSE  : powered turret shots=6 kills=2/2 player hp=3 shield=100 tick=21
+s8.p1_demo: phase SURVIVAL : shield broken=1 slowed=1 power=0
+s8.p1_demo: phase SURVIVAL : 60 ticks away from the grid -> hp=2 drained=1
+s8.p1_demo: phase SURVIVAL : 100 ticks near the powered lab -> shield=50 recharged=1
+s8.p1_demo: phase SAVE     : cycle 1/3 -> OK bytes=4209 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_demo: phase SAVE     : cycle 2/3 -> OK bytes=4209 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_demo: phase SAVE     : cycle 3/3 -> OK bytes=4209 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_demo: phase SAVE     : 3 consecutive save/load cycles ok, checksum=7338158b089d2cc9
+s8.p1_demo: result: s7Chest=3/3 techs=2 shots=6 kills=2/2 isolatedShots=0 shield=100->50 hp=2 saves=3 checksum=7338158b089d2cc9
+[       OK ] s8.p1_demo
+[ RUN      ] s8.p1_legacy_belt_control
+s8.p1_control: kit: 0:research_pack x40 1:circuit_board x20 2:steel_plate x10 3:electric_motor x6 4:stone_brick x20 5:copper_plate x20 6:iron_plate x80 7:iron_gear x60 8:copper_cable x50 9:stone x50 10:stone x10 11:coal x50 12:coal x50 13:coal x50 14:coal x50 15:coal x50 16:coal x50 17:iron_ore x50
+s8.p1_control: tech: TECH 3/50  IDLE  NEXT stone_processing cost=10  POINTS 0
+s8.p1_control: [S7] plan: ore=iron spot=(-23,17) oreTiles=4 reserve=11128 layout=17x7
+s8.p1_control: [S7] build generator  at (-23, 14) rot=0 entity=0 cost=9
+s8.p1_control: [S7] build power_pole at (-20, 15) rot=0 entity=1 cost=3
+s8.p1_control: [S7] build power_pole at (-13, 16) rot=0 entity=2 cost=3
+s8.p1_control: [S7] build miner      at (-23, 17) rot=0 entity=3 cost=6
+s8.p1_control: [S7] build inserter   at (-21, 17) rot=1 entity=4 cost=4
+s8.p1_control: [S7] build furnace    at (-20, 17) rot=0 entity=5 cost=5
+s8.p1_control: [S7] build inserter   at (-18, 17) rot=1 entity=6 cost=4
+s8.p1_control: [S7] build assembler  at (-17, 17) rot=0 entity=7 cost=5
+s8.p1_control: [S7] build inserter   at (-14, 18) rot=1 entity=8 cost=4
+s8.p1_control: [S7] build pipe_t1    at (-13, 18) rot=1 entity=0 cost=2
+s8.p1_control: [S7] build pipe_t1    at (-12, 18) rot=1 entity=1 cost=2
+s8.p1_control: [S7] build pipe_t1    at (-11, 18) rot=1 entity=2 cost=2
+s8.p1_control: [S7] build pipe_t1    at (-10, 18) rot=1 entity=3 cost=2
+s8.p1_control: [S7] build inserter   at ( -9, 18) rot=1 entity=9 cost=4
+s8.p1_control: [S7] build chest      at ( -8, 18) rot=0 entity=10 cost=3
+s8.p1_control: [S7] recipes: furnace=iron_ingot assembler=iron_plate
+s8.p1_control: [S7] fuel: generator loaded with 100 coal
+s8.p1_control: [S7] phase MINING   : first ore extracted, oreLeft=11127
+s8.p1_control: [S7] phase SMELTING : items produced=2 (ore -> ingot)
+s8.p1_control: [S7] phase LOGISTICS: pipe transfers=1
+s8.p1_control: [S7] phase CHEST    : chest received 1 iron_plate
+s8.p1_control: [S7] tick=200 produced=10 chest=2/3 oreLeft=11122 supply=100%
+s8.p1_control: [S7] result: chest=3/3 oreExtracted=8 produced=14 pipeTransfers=9 power=500kW/350kW supply=100% unpowered=0 wires=20 tick=247 checksum=a6945f2d90f7648b
+s8.p1_control: phase TECH     : turret locked before research = 1 (LOCKED: RESEARCH turret_automation)
+s8.p1_control: phase BUILD    : lab at (-15,27) entity=11 cost=28
+s8.p1_control: phase BUILD    : pole at (-14,26) entity=12
+s8.p1_control: phase BUILD    : generator at (-14,24) entity=13
+s8.p1_control: phase BUILD    : lab powered (100%), grid load=500 kW
+s8.p1_control: phase RESEARCH : fed 20 research packs to the lab
+s8.p1_control: phase RESEARCH : start defense_basics cost=25
+s8.p1_control: phase RESEARCH : RESEARCHED defense_basics unlocks wall
+s8.p1_control: phase RESEARCH : start turret_automation cost=30
+s8.p1_control: phase RESEARCH : RESEARCHED turret_automation unlocks gun_turret
+s8.p1_control: phase TECH     : researched=2 (turret_automation), turret unlocked=1 wall unlocked=1 points=5
+s8.p1_control: phase BUILD    : wall at (-16,28) entity=14 (defense_basics)
+s8.p1_control: phase BUILD    : gun turret at (-12,28) entity=15 (turret_automation)
+s8.p1_control: phase BUILD    : isolated turret at (15,27) entity=16 (no grid)
+s8.p1_control: phase DEFENSE  : powered turret supply=100%, isolated turret supply=0%
+s8.p1_control: phase DEFENSE  : isolated turret shots after 40 ticks = 0 (enemies in range=3)
+s8.p1_control: phase DEFENSE  : spawned 2 fixed targets near (-12,28) (turret range 12, aggro 6, hp 12)
+s8.p1_control: phase DEFENSE  : powered turret shots=6 kills=2/2 player hp=3 shield=100 tick=21
+s8.p1_control: phase SURVIVAL : shield broken=1 slowed=1 power=0
+s8.p1_control: phase SURVIVAL : 60 ticks away from the grid -> hp=2 drained=1
+s8.p1_control: phase SURVIVAL : 100 ticks near the powered lab -> shield=50 recharged=1
+s8.p1_control: phase SAVE     : cycle 1/3 -> OK bytes=4204 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_control: phase SAVE     : cycle 2/3 -> OK bytes=4204 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_control: phase SAVE     : cycle 3/3 -> OK bytes=4204 backup=0 checksumMatch=1 machines=17 techs=2 slots=18
+s8.p1_control: phase SAVE     : 3 consecutive save/load cycles ok, checksum=7338158b089d2cc9
+s8.p1_control: result: s7Chest=3/3 techs=2 shots=6 kills=2/2 isolatedShots=0 shield=100->50 hp=2 saves=3 checksum=7338158b089d2cc9
+s8.p1_control: belt=0x251c214bb0cba975 pipe=0x7338158b089d2cc9 chest=3 techs=2 saves=3
+[       OK ] s8.p1_legacy_belt_control
+[ RUN      ] s7.inventory_basics
+[       OK ] s7.inventory_basics
+[ RUN      ] s7.inventory_interaction
+[       OK ] s7.inventory_interaction
+[ RUN      ] s7.inventory_costs_and_packing
+[       OK ] s7.inventory_costs_and_packing
+[ RUN      ] s7.ore_field_generation
+  ore spot=(-17,-5) type=stone tiles=4 reserve=16240 chunks=25
+  ocean sample=(208,208)
+[       OK ] s7.ore_field_generation
+[ RUN      ] s7.miner_consumes_vein
+  miner produced, ore extracted=1
+[       OK ] s7.miner_consumes_vein
+[ RUN      ] s7.miner_without_provider_is_unlimited
+[       OK ] s7.miner_without_provider_is_unlimited
+[ RUN      ] s7.build_ghost_validation
+[       OK ] s7.build_ghost_validation
+[ RUN      ] s7.build_and_demolish
+[       OK ] s7.build_and_demolish
+[ RUN      ] s7.power_overlay
+  power nodes=3 components=1 gen=500kW load=90kW minSupply=100% powered=1 unpowered=0 pips=3 wires=2 warning=""
+  power nodes=4 components=2 gen=500kW load=180kW minSupply=0% powered=1 unpowered=1 pips=4 wires=2 warning="NO POWER: 1 MACHINE(S) STOPPED"
+[       OK ] s7.power_overlay
+[ RUN      ] s7.feed_machine
+[       OK ] s7.feed_machine
+[ RUN      ] s7.demo_production_line
+  [demo] plan: ore=iron spot=(-23,17) oreTiles=4 reserve=11128 layout=17x7
+  [demo] build generator  at (-23, 14) rot=0 entity=0 cost=9
+  [demo] build power_pole at (-20, 15) rot=0 entity=1 cost=3
+  [demo] build power_pole at (-13, 16) rot=0 entity=2 cost=3
+  [demo] build miner      at (-23, 17) rot=0 entity=3 cost=6
+  [demo] build inserter   at (-21, 17) rot=1 entity=4 cost=4
+  [demo] build furnace    at (-20, 17) rot=0 entity=5 cost=5
+  [demo] build inserter   at (-18, 17) rot=1 entity=6 cost=4
+  [demo] build assembler  at (-17, 17) rot=0 entity=7 cost=5
+  [demo] build inserter   at (-14, 18) rot=1 entity=8 cost=4
+  [demo] build pipe_t1    at (-13, 18) rot=1 entity=0 cost=2
+  [demo] build pipe_t1    at (-12, 18) rot=1 entity=1 cost=2
+  [demo] build pipe_t1    at (-11, 18) rot=1 entity=2 cost=2
+  [demo] build pipe_t1    at (-10, 18) rot=1 entity=3 cost=2
+  [demo] build inserter   at ( -9, 18) rot=1 entity=9 cost=4
+  [demo] build chest      at ( -8, 18) rot=0 entity=10 cost=3
+  [demo] recipes: furnace=iron_ingot assembler=iron_plate
+  [demo] fuel: generator loaded with 100 coal
+  [demo] phase MINING   : first ore extracted, oreLeft=11127
+  [demo] phase SMELTING : items produced=2 (ore -> ingot)
+  [demo] phase LOGISTICS: pipe transfers=1
+  [demo] phase CHEST    : chest received 1 iron_plate
+  [demo] tick=200 produced=10 chest=2/3 oreLeft=11122 supply=100%
+  [demo] result: chest=3/3 oreExtracted=8 produced=14 pipeTransfers=9 power=500kW/350kW supply=100% unpowered=0 wires=20 tick=247 checksum=ee55db3bc43e8291
+  determinism: checksum=ee55db3bc43e8291 chest=3 tick=247
+[       OK ] s7.demo_production_line
+[ RUN      ] s12.splitter_round_robin
+[       OK ] s12.splitter_round_robin
+[ RUN      ] s12.splitter_blocked_output_skip
+[       OK ] s12.splitter_blocked_output_skip
+[ RUN      ] s12.splitter_all_blocked_backpressure
+[       OK ] s12.splitter_all_blocked_backpressure
+[ RUN      ] s12.splitter_deterministic
+  s12.splitter_deterministic: checksum=be247f20cc73d20e branches=9/8/8
+[       OK ] s12.splitter_deterministic
+[ RUN      ] s12.flow_four_rotations
+[       OK ] s12.flow_four_rotations
+[ RUN      ] s12.merger_fair_round_robin
+  s12.merger_fair: actual seq: 9 10 11 9 10 11 9 10 11 9 10 11 (A=9 B=10 C=11)
+  s12.merger_fair: inputs a=0 b=0 c=0
+  s12.merger_fair: out=12 transfers=27
+[       OK ] s12.merger_fair_round_robin
+[ RUN      ] s12.merger_output_blocked_backpressure
+[       OK ] s12.merger_output_blocked_backpressure
+[ RUN      ] s12.flow_inserter_handoff
+[       OK ] s12.flow_inserter_handoff
+[ RUN      ] s12.flow_inserter_blocked_boundary
+[       OK ] s12.flow_inserter_blocked_boundary
+[ RUN      ] s12.t2_200_vs_t1_tick_ratio
+  s12.t2_speed: t1=30 tick t2=15 tick progress=1600 duration=3000
+[       OK ] s12.t2_200_vs_t1_tick_ratio
+[ RUN      ] s12.t2_150_refinery_tick_count
+  s12.t2_150: refinery first plate at tick=26 speed=150 duration=4000
+[       OK ] s12.t2_150_refinery_tick_count
+[ RUN      ] s12.t2_status_and_progress_consistent
+[       OK ] s12.t2_status_and_progress_consistent
+[ RUN      ] s12.t2_line_end_to_end
+  s12.t2demo: layout: origin found by land scan
+  s12.t2demo: crafters: m1 status=missing_input supply=100% progress=0/3000 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: m2 status=missing_input supply=100% progress=0/3000 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: refinery status=missing_input supply=100% progress=0/4000 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: i3 status=blocked supply=100% progress=0/0 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: i5 status=blocked supply=100% progress=0/0 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: splitter status=missing_input supply=0% progress=0/0 plates=0 motors=0 circuits=0
+  s12.t2demo: crafters: merger status=missing_input supply=0% progress=0/0 plates=0 motors=0 circuits=0
+  s12.t2demo: origin=(0,0) tick=1600 plates=36 overflow=12 motors=12 circuits=24 itemsProduced=72 rejected=0 checksum=98e04ae060005cd
+  s12.t2demo: PASS: fixed layout + fixed feed + deterministic checksum
+  s12.t2demo: plates=36 overflow=12 motors=12 circuits=24 items=72 checksum=98e04ae060005cd
+[       OK ] s12.t2_line_end_to_end
+[ RUN      ] s12.t2_legacy_belt_control
+  s12.t2_control: legacy=0x9e2fd4c16674cedd pipe=0x98e04ae060005cd | plates 36/36 motors 12/12 circuits 24/24
+[       OK ] s12.t2_legacy_belt_control
+[ RUN      ] s12.t2_line_checksum_stable
+  s12.t2_checksum: 98e04ae060005cd -> 98e04ae060005cd
+[       OK ] s12.t2_line_checksum_stable
+[ RUN      ] s11.data_counts
+[       OK ] s11.data_counts
+[ RUN      ] s11.machines_registered
+[       OK ] s11.machines_registered
+[ RUN      ] s11.build_defs
+[       OK ] s11.build_defs
+[ RUN      ] s11.build_costs_t2
+[       OK ] s11.build_costs_t2
+[ RUN      ] s11.recipe_stations
+  s11: assembler_2 runs 54 recipes
+[       OK ] s11.recipe_stations
+[ RUN      ] s11.tech_unlocks
+[       OK ] s11.tech_unlocks
+[ RUN      ] s11.tech_gate_eight_machines
+[       OK ] s11.tech_gate_eight_machines
+[ RUN      ] s11.tech_research_all
+[       OK ] s11.tech_research_all
+[ RUN      ] s11.tech_tree_budget
+  s11.tech_tree: route=0 nodes=14 columns=7 maxRows=4
+  s11.tech_tree: route=1 nodes=15 columns=5 maxRows=5
+  s11.tech_tree: route=2 nodes=21 columns=7 maxRows=6
+[       OK ] s11.tech_tree_budget
+[ RUN      ] s11.splitter_merger_buildable
+[       OK ] s11.splitter_merger_buildable
+[ RUN      ] pipe.data_tiers
+  pipe.data: t1=10/s t2=20/s t3=40/s pump=20/s
+[       OK ] pipe.data_tiers
+[ RUN      ] pipe.flow_tier_rates
+  pipe.flow tier=1 A=3 B=1 transfers=1
+  pipe.flow tier=2 A=2 B=2 transfers=2
+  pipe.flow tier=3 A=0 B=4 transfers=4
+[       OK ] pipe.flow_tier_rates
+[ RUN      ] pipe.chain_conservation
+[       OK ] pipe.chain_conservation
+[ RUN      ] pipe.backpressure
+[       OK ] pipe.backpressure
+[ RUN      ] pipe.inserter_interface
+  pipe.inserter: first=5 tick second=+11 tick
+[       OK ] pipe.inserter_interface
+[ RUN      ] pipe.pump_boost
+[       OK ] pipe.pump_boost
+[ RUN      ] pipe.pump_pressure_is_per_network
+[       OK ] pipe.pump_pressure_is_per_network
+[ RUN      ] pipe.node_kinds
+  pipe.kinds: machine_port / joint / pump
+[       OK ] pipe.node_kinds
+[ RUN      ] pipe.determinism_and_snapshot
+[       OK ] pipe.determinism_and_snapshot
+[ RUN      ] pipe.remove_and_rebuild
+[       OK ] pipe.remove_and_rebuild
+[ RUN      ] pipe.stats
+  pipe.stats: pipes=3 items=4 transfers=8
+[       OK ] pipe.stats
+[ RUN      ] pipe.junction_splitter_fairness
+  pipe.splitter: front=4 south=4 north=4
+[       OK ] pipe.junction_splitter_fairness
+[ RUN      ] pipe.junction_splitter_backpressure
+[       OK ] pipe.junction_splitter_backpressure
+[ RUN      ] pipe.junction_merger_fairness
+  pipe.merger: A=4 B=4 C=4 order0..6=9,10,11,9,10,11
+[       OK ] pipe.junction_merger_fairness
+[ RUN      ] pipe.junction_merger_backpressure
+[       OK ] pipe.junction_merger_backpressure
+[ RUN      ] data.tables_smoke
+[       OK ] data.tables_smoke
+[ RUN      ] data.tables_lookup
+[       OK ] data.tables_lookup
+[ RUN      ] data.tech_routes
+[       OK ] data.tech_routes
+[==========] 119 test(s) ran, 119 passed, 0 failed
